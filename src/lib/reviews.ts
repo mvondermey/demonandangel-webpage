@@ -40,7 +40,7 @@ export const GOOGLE_REVIEW_COUNT = data.userRatingCount
  * Grenze der API, keine Einstellung. Mehr gaebe es nur ueber die
  * Business-Profile-API (separates Freischaltungsverfahren).
  */
-export const GOOGLE_REVIEWS = data.reviews as GoogleReview[]
+export const GOOGLE_REVIEWS = (data.reviews ?? []) as unknown as GoogleReview[]
 
 /** true, sobald die Daten aus der Places API stammen (statt aus Handpruefung). */
 export const GOOGLE_REVIEWS_ARE_LIVE = data.source === 'places-api'

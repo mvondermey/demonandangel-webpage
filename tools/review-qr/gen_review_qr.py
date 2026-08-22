@@ -29,7 +29,9 @@ ACCENT = "#7c3aed"
 def qr_svg_data_uri(url: str) -> str:
     qr = segno.make(url, error="q")
     buf = io.BytesIO()
-    qr.save(buf, kind="svg", scale=10, border=0, dark=INK, light=None)
+    # border=4 Module Ruhezone laut QR-Spezifikation - macht das Scannen
+    # unabhaengig davon, wie eng die Karte spaeter beschnitten wird.
+    qr.save(buf, kind="svg", scale=10, border=4, dark=INK, light=None)
     return "data:image/svg+xml;base64," + base64.b64encode(buf.getvalue()).decode()
 
 

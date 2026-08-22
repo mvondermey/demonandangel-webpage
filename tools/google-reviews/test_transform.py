@@ -50,6 +50,13 @@ SAMPLE = {
             "text": {"text": "   ", "languageCode": "de"},
             "authorAttribution": {"displayName": "Nur Sterne", "uri": "", "photoUri": ""},
         },
+        {
+            "name": "places/X/reviews/ohnewertung",
+            "publishTime": "2026-08-22T08:30:00Z",
+            "relativePublishTimeDescription": "vor Stunden",
+            "text": {"text": "Rezension ohne Sternewertung.", "languageCode": "de"},
+            "authorAttribution": {"displayName": "Ohne Rating", "uri": "", "photoUri": ""},
+        },
     ],
 }
 
@@ -61,7 +68,7 @@ def main() -> int:
     if payload["rating"] != 5.0 or payload["userRatingCount"] != 24:
         problems.append("Bewertung/Anzahl falsch uebernommen")
     if len(payload["reviews"]) != 2:
-        problems.append("Rezension ohne Text wurde nicht aussortiert")
+        problems.append("Rezension ohne Text oder ohne Sternewertung wurde nicht aussortiert")
     elif payload["reviews"][0]["authorName"] != "Testperson B":
         problems.append("Sortierung: neueste Rezension steht nicht oben")
     elif not payload["reviews"][0]["reviewUri"]:

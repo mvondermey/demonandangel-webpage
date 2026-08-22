@@ -28,7 +28,16 @@ case "$status" in
       echo "[$STAMP] DRY_RUN=1: Deployment uebersprungen."
       exit 0
     fi
-    bash "$DEPLOY"
+    if bash "$DEPLOY"; then
+      echo "[$STAMP] Deployment erfolgreich."
+      exit 0
+    fi
+    # Wichtig: die frischen Daten wieder zuruecknehmen. Sonst gilt der Stand
+    # beim naechsten Lauf als "unveraendert" und die Rezension wuerde nie
+    # deployt - der Fehler bliebe unbemerkt.
+    echo "[$STAMP] FEHLER: Deployment fehlgeschlagen - Datenstand wird zurueckgesetzt, naechster Lauf versucht es erneut." >&2
+    git -C "$REPO" checkout -- src/data/google-reviews.json
+    exit 1
     ;;
   10)
     echo "[$STAMP] Keine Aenderung - nichts zu tun."

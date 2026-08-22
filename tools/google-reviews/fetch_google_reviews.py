@@ -100,7 +100,9 @@ def build_payload(data: dict, place_id: str) -> dict:
         raise ValueError("Unplausible Bewertungszahl von Google: %r" % (count,))
 
     reviews = [normalise_review(r) for r in data.get("reviews", [])]
-    reviews = [r for r in reviews if r["text"] and r["authorName"]]
+    reviews = [r for r in reviews
+               if r["text"] and r["authorName"]
+               and isinstance(r["rating"], (int, float)) and 0 < r["rating"] <= 5]
     # Neueste zuerst - "neue Rezension erscheint oben" ist so auch sichtbar wahr.
     reviews.sort(key=lambda r: r["publishTime"], reverse=True)
 
