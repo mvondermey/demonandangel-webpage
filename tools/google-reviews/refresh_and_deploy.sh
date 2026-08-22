@@ -30,6 +30,12 @@ case "$status" in
     fi
     if bash "$DEPLOY"; then
       echo "[$STAMP] Deployment erfolgreich."
+      # Datenstand und Export mitcommitten, damit im Repo steht, was live ist
+      # und kein unaufgeraeumter Arbeitsstand liegen bleibt.
+      git -C "$REPO" add src/data/google-reviews.json
+      git -C "$REPO" add -f out
+      git -C "$REPO" -c user.name='Demon and Angel Bot' -c user.email='mvondermey@gmail.com' \
+        commit -q -m "Google-Rezensionen aktualisiert ($STAMP)" || true
       exit 0
     fi
     # Wichtig: die frischen Daten wieder zuruecknehmen. Sonst gilt der Stand
