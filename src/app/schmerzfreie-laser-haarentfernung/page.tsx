@@ -185,36 +185,36 @@ export default function SchmerzfreiPage() {
         </div>
       </section>
 
-      {/* Behandlungsgefühl */}
+      {/* Behandlungsgefuehl - sachliche Beschreibung statt Kundenzitat */}
       <section className="py-16 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Wie fühlt sich die Behandlung an?</h2>
             <p className="text-white/60">
-              Ehrliche Beschreibung unseres Kunden.
+              Was Sie während der Sitzung tatsächlich spüren.
             </p>
           </div>
-          
+
           <div className="card bg-gradient-to-br from-purple-600/20 to-demon-600/20">
-            <div className="text-center mb-8">
-              <div className="inline-flex items-center gap-2 mb-4">
-                {[1, 2, 3, 4, 5].map((star) => (
-                  <Star key={star} className="h-6 w-6 text-yellow-400 fill-current" />
-                ))}
-              </div>
-              <p className="text-2xl font-bold text-white mb-2">"Überraschend angenehm!"</p>
-              <p className="text-white/60">- Sarah K., Frankfurt</p>
-            </div>
-            
             <div className="space-y-4 text-white/70">
               <p>
-                "Ich hatte große Angst vor Schmerzen, aber es war wirklich nichts. 
-                Man fühlt nur eine leichte Wärme, fast wie eine warme Massage. 
-                Die Kühlung macht einen riesigen Unterschied."
+                Der Laserimpuls wird meist als kurze, warme Welle wahrgenommen -
+                vergleichbar mit einem sanften Druck auf der Haut. Die integrierte
+                Kontaktkühlung senkt die Hauttemperatur unmittelbar vor und nach
+                jedem Impuls und nimmt dem Impuls damit die Spitze.
               </p>
               <p>
-                "Nach 15 Minuten war die Behandlung vorbei und ich konnte direkt 
-                wieder einkaufen gehen. Keine Rötung, kein Schmerz - einfach perfekt!"
+                Wie empfindlich eine Zone ist, hängt von Hautareal, Haardichte und
+                Ihrer persönlichen Schmerzschwelle ab: Achseln und Bikinizone
+                reagieren typischerweise deutlicher als Beine oder Arme. Sagen Sie
+                uns während der Behandlung jederzeit Bescheid - wir passen die
+                Energie an, statt sie durchzuziehen.
+              </p>
+              <p>
+                Eine kleine Zone dauert nur wenige Minuten. Danach können Sie
+                direkt weiter durch den Tag; sichtbare Rötungen klingen in der
+                Regel innerhalb weniger Stunden ab. Was für Sie realistisch ist,
+                klären wir vorab in der Beratung.
               </p>
             </div>
           </div>

@@ -4,7 +4,7 @@ import { ArrowRight, Star, Shield, Clock, Zap, CheckCircle, Phone, MapPin, Spark
 import HeroGallery from '@/components/HeroGallery'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { GOOGLE_RATING, googleReviewCountLabel } from '@/lib/reviews'
+import GoogleReviews from '@/components/GoogleReviews'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',
@@ -753,98 +753,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Kundenstimmen */}
-      <section className="py-24">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="section-heading">Das sagen unsere Kunden</h2>
-            <p className="text-white/60 max-w-2xl mx-auto">
-              Echte Bewertungen von zufriedenen Kunden aus Frankfurt und Umgebung
-            </p>
-            <div className="flex items-center justify-center gap-2 mt-4">
-              <div className="flex">
-                {[1,2,3,4,5].map((i) => (
-                  <Star key={i} className="h-6 w-6 text-yellow-400 fill-yellow-400" />
-                ))}
-              </div>
-              <span className="text-white/80 font-semibold">5.0 auf Google</span>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="card">
-              <div className="flex items-center gap-1 mb-4">
-                {[1,2,3,4,5].map((i) => (
-                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-yellow-400" />
-                ))}
-              </div>
-              <p className="text-white/80 mb-4 italic">
-                "Beste Entscheidung! Nach 5 Behandlungen bin ich fast komplett haarfrei. 
-                Das Team ist super professionell und die Behandlung war viel angenehmer als erwartet."
-              </p>
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-demon-500 to-angel-500 flex items-center justify-center">
-                  <span className="text-white font-semibold">M</span>
-                </div>
-                <div>
-                  <div className="text-white font-semibold">Maria S.</div>
-                  <div className="text-white/60 text-sm">Beine & Achseln</div>
-                </div>
-              </div>
-            </div>
-
-            <div className="card">
-              <div className="flex items-center gap-1 mb-4">
-                {[1,2,3,4,5].map((i) => (
-                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-yellow-400" />
-                ))}
-              </div>
-              <p className="text-white/80 mb-4 italic">
-                "Als Mann war ich erst skeptisch, aber die Rückenbehandlung hat mein Leben verändert. 
-                Endlich keine lästigen Haare mehr. Sehr zu empfehlen!"
-              </p>
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-demon-500 to-angel-500 flex items-center justify-center">
-                  <span className="text-white font-semibold">T</span>
-                </div>
-                <div>
-                  <div className="text-white font-semibold">Thomas K.</div>
-                  <div className="text-white/60 text-sm">Rücken</div>
-                </div>
-              </div>
-            </div>
-
-            <div className="card">
-              <div className="flex items-center gap-1 mb-4">
-                {[1,2,3,4,5].map((i) => (
-                  <Star key={i} className="h-5 w-5 text-yellow-400 fill-yellow-400" />
-                ))}
-              </div>
-              <p className="text-white/80 mb-4 italic">
-                "Ich habe schon viele Studios ausprobiert, aber hier stimmt einfach alles: 
-                moderne Technik, faire Preise und ein tolles Ergebnis. Absolut empfehlenswert!"
-              </p>
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-demon-500 to-angel-500 flex items-center justify-center">
-                  <span className="text-white font-semibold">S</span>
-                </div>
-                <div>
-                  <div className="text-white font-semibold">Sandra M.</div>
-                  <div className="text-white/60 text-sm">Bikinizone</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="text-center mt-12">
-            <Link href="/bewertungen" className="btn-secondary inline-flex items-center gap-2">
-              Alle Bewertungen lesen
-              <ArrowRight className="h-5 w-5" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* Lokale Verfügbarkeit */}
       <section className="py-24 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
@@ -941,55 +849,13 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* Google Reviews - Teaser */}
-      <section className="py-16 bg-white/5">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-3 mb-4">
-              <svg className="h-8 w-8" viewBox="0 0 24 24">
-                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
-                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
-              </svg>
-              <span className="text-2xl font-bold text-white">{GOOGLE_RATING.toFixed(1)}</span>
-              <div className="flex gap-1">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <span className="text-white/60">({googleReviewCountLabel})</span>
-            </div>
-            <h2 className="section-heading">Was unsere Kunden sagen</h2>
-          </div>
-          
-          <div className="grid md:grid-cols-3 gap-6 mb-8">
-            {[
-              { name: 'Julia M.', text: 'Nach nur 4 Behandlungen sind meine Beine komplett glatt. Absolute Empfehlung!' },
-              { name: 'Thomas K.', text: 'Endlich eine dauerhafte Lösung. Die Behandlung war schmerzfrei.' },
-              { name: 'Sarah L.', text: 'Sehr diskret und professionell. Ich fühle mich so viel wohler.' },
-            ].map((review, i) => (
-              <div key={i} className="card">
-                <div className="flex gap-1 mb-3">
-                  {[...Array(5)].map((_, j) => (
-                    <Star key={j} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-white/80 mb-4 italic">&quot;{review.text}&quot;</p>
-                <p className="font-semibold text-white">{review.name}</p>
-              </div>
-            ))}
-          </div>
-          
-          <div className="text-center">
-            <Link href="/bewertungen" className="btn-secondary inline-flex items-center gap-2">
-              Alle Bewertungen lesen
-              <ArrowRight className="h-5 w-5" />
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* Google Reviews - Teaser (Daten aus src/lib/reviews.ts) */}
+      <GoogleReviews limit={3}>
+        <Link href="/bewertungen" className="btn-secondary inline-flex items-center gap-2">
+          Alle Bewertungen lesen
+          <ArrowRight className="h-5 w-5" />
+        </Link>
+      </GoogleReviews>
 
       </div>
 

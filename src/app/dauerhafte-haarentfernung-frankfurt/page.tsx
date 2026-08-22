@@ -4,28 +4,7 @@ import { Phone, CheckCircle, Shield, Clock, Zap, Star, ArrowRight, AlertCircle, 
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-
-// Customer Reviews
-const customerReviews = [
-  {
-    name: 'Maria S.',
-    rating: 5,
-    text: 'Beste Entscheidung! Nach 5 Behandlungen bin ich fast komplett haarfrei. Das Team ist super professionell und die Behandlung war viel angenehmer als erwartet.',
-    area: 'Beine & Achseln'
-  },
-  {
-    name: 'Thomas K.',
-    rating: 5,
-    text: 'Als Mann war ich erst skeptisch, aber die Rückenbehandlung hat mein Leben verändert. Endlich keine lästigen Haare mehr. Sehr zu empfehlen!',
-    area: 'Rücken'
-  },
-  {
-    name: 'Sandra M.',
-    rating: 5,
-    text: 'Ich habe schon viele Studios ausprobiert, aber hier stimmt einfach alles: moderne Technik, faire Preise und ein tolles Ergebnis. Danke!',
-    area: 'Bikinizone'
-  },
-]
+import GoogleReviews from '@/components/GoogleReviews'
 
 // Contraindications
 const contraindications = [
@@ -1163,52 +1142,16 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
         </div>
       </section>
 
-      {/* Kundenbewertungen */}
-      <section className="py-20">
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              <span className="gradient-text">Das sagen unsere Kunden</span>
-            </h2>
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="flex">
-                {[1,2,3,4,5].map((i) => (
-                  <Star key={i} className="h-6 w-6 text-yellow-400 fill-yellow-400" />
-                ))}
-              </div>
-              <span className="text-white/80 font-semibold">5.0 auf Google</span>
-            </div>
-            <p className="text-white/60">Über 50 verifizierte Bewertungen</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {customerReviews.map((review, index) => (
-              <div key={index} className="bg-white/5 backdrop-blur-lg rounded-2xl p-6 border border-white/10">
-                <div className="flex items-center gap-1 mb-3">
-                  {[1,2,3,4,5].map((i) => (
-                    <Star key={i} className="h-4 w-4 text-yellow-400 fill-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-white/80 mb-4 italic">"{review.text}"</p>
-                <div className="flex items-center justify-between">
-                  <span className="text-white font-semibold">{review.name}</span>
-                  <span className="text-white/50 text-sm">{review.area}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="text-center mt-8">
-            <Link 
-              href="/bewertungen" 
-              className="text-purple-400 hover:text-purple-300 inline-flex items-center gap-2"
-            >
-              Alle Bewertungen ansehen
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* Kundenbewertungen - Daten aus dem Google-Profil, siehe src/lib/reviews.ts */}
+      <GoogleReviews limit={3} heading="Das sagen unsere Kunden" withSection={false}>
+        <Link
+          href="/bewertungen"
+          className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300"
+        >
+          Alle Bewertungen ansehen
+          <ArrowRight className="h-4 w-4" />
+        </Link>
+      </GoogleReviews>
 
       {/* Kontraindikationen */}
       <section className="py-20 bg-white/5">
