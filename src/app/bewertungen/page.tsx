@@ -5,6 +5,7 @@ import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createAggregateRatingSchema, createBreadcrumbSchema } from '@/lib/schema'
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/bewertungen',
@@ -76,8 +77,8 @@ const reviews = [
   },
 ]
 
-const averageRating = 5.0
-const totalReviews = 47
+const averageRating = GOOGLE_RATING
+const totalReviews = GOOGLE_REVIEW_COUNT
 const breadcrumbSchema = createBreadcrumbSchema([
   { name: 'Startseite', path: '/' },
   { name: 'Bewertungen', path: '/bewertungen' },
@@ -104,7 +105,7 @@ export default function BewertungenPage() {
         eyebrow="Vertrauen durch echte Stimmen"
         title="Kundenbewertungen aus Frankfurt"
         description="Lesen Sie, wie Kundinnen und Kunden unsere Beratung, Diskretion, Ergebnisse und Studioatmosphaere erlebt haben."
-        highlights={['5.0 Sterne', `${totalReviews} Google Bewertungen`, 'Echte Erfahrungsberichte']}
+        highlights={[`${averageRating.toFixed(1)} Sterne`, `${totalReviews} Google Bewertungen`, 'Echte Erfahrungsberichte']}
         primaryAction={{ label: 'Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
         align="center"

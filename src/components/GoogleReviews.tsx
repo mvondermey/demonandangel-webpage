@@ -1,6 +1,7 @@
 'use client'
 
 import { Star, ExternalLink } from 'lucide-react'
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews'
 
 const reviews = [
   {
@@ -48,8 +49,8 @@ const reviews = [
 ]
 
 export default function GoogleReviews() {
-  const averageRating = 5.0
-  const totalReviews = 47
+  const averageRating = GOOGLE_RATING
+  const totalReviews = GOOGLE_REVIEW_COUNT
 
   return (
     <section className="py-24 bg-white/5">
