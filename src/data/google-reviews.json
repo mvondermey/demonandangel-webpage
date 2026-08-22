@@ -1,9 +1,252 @@
 {
-  "source": "manual",
-  "fetchedAt": "2026-08-22T17:58:00Z",
+  "source": "business-profile",
+  "fetchedAt": "2026-08-22T19:50:00Z",
   "placeId": "ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "rating": 5.0,
   "userRatingCount": 23,
   "googleMapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJjeSPbBBkFkcRpF1LLwOHGCE",
-  "reviews": []
+  "reviews": [
+    {
+      "id": "bp-melli",
+      "rating": 5,
+      "text": "Ich bin nun seit etwas mehr als einem Jahr bei Anja und absolut zufrieden – ich bin so glücklich, dass ich sie gefunden habe! 🙏 Ich hatte früher oft Probleme mit eingewachsenen Haaren, doch seit der Laser-Haarentfernung sind diese komplett verschwunden. Vor allem im Sommer ist das für mich ein absoluter Game Changer. Anja selbst ist ein Goldschatz: herzlich, sympathisch und einfach ein toller Mensch. Man fühlt sich bei ihr sofort wohl, die Behandlungen sind super angenehm und gleichzeitig genieße ich jedes Mal die Gespräche mit ihr. Auch das Preis-Leistungs-Verhältnis ist absolut unschlagbar. Eine absolute Herzensempfehlung! 🤍",
+      "publishTime": "2025-09-20T00:00:00Z",
+      "relativeTime": "vor 11 Monaten",
+      "authorName": "Melli",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/105212522504974376958/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-yasmine-luqman",
+      "rating": 5,
+      "text": "Anja was exceptional. I've been doing laser treatments for quite some time, and I had my first full session with her recently. She was incredibly attentive, ensured I was comfortable throughout, and remained wonderfully friendly the entire time. I wish I lived in Frankfurt so I could continue with her more consistently — if you're here, take advantage! I highly recommend. Thank you!",
+      "publishTime": "2025-08-10T00:00:00Z",
+      "relativeTime": "vor einem Jahr",
+      "authorName": "Yasmine Luqman",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/110340580779514838806/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-mariokuhnert",
+      "rating": 5,
+      "text": "Es ist sehr sauber und gemütlich dort. Ich freue mich schon auf meinen nächsten Besuch.",
+      "publishTime": "2024-06-20T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "MarioKuhnert",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/106860453934753106316/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-ines-scherer",
+      "rating": 5,
+      "text": "Die Beratung und Behandlung waren äußerst professionell und kompetent! Die Ergebnisse sind beeindruckend und das in sehr kurzer Zeit. Nach einigen schlechten Erfahrungen zuvor, habe ich hier endlich ein Gefühl des Wohlbefindens gefunden. Vielen Dank dafür!",
+      "publishTime": "2024-06-18T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Ines Scherer",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/114809373901339099480/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-paul-wagner",
+      "rating": 5,
+      "text": "Ich bin überglücklich! Bereits nach kurzer Zeit bin ich zu 85% haarfrei, was wirklich beeindruckende Ergebnisse nach nur wenigen Behandlungen zeigt. Das Beste daran ist, dass die Behandlungen komplett schmerzfrei sind und ich dennoch fantastische Ergebnisse erzielen konnte.",
+      "publishTime": "2024-06-17T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Paul Wagner",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/100701781969265600929/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-karla-james",
+      "rating": 5,
+      "text": "Die Mitarbeiter hier sind die besten, fürsorglichsten und freundlichsten, denen ich je begegnet bin. Ich fühle mich bei diesen Menschen sehr wohl und möchte niemand anderen für meine Laser-Haarentfernung.",
+      "publishTime": "2024-06-16T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Karla James",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/106635530124675445325/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-rosemarie",
+      "rating": 5,
+      "text": "Mit jeder Sitzung verbessern sich die Ergebnisse sichtbar, und die Haare werden weniger. Die Behandlungen sind vollkommen schmerzfrei. Das Personal ist ausgesprochen freundlich, Termine lassen sich schnell vereinbaren, und es gibt so gut wie keine Wartezeiten. Ich bin rundum zufrieden und empfehle es uneingeschränkt weiter.",
+      "publishTime": "2024-06-14T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Rosemarie",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/117117501620871219912/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-veronika-sass",
+      "rating": 5,
+      "text": "Von Beginn an war ich von der Atmosphäre und dem Team begeistert. Jeder ist ausgesprochen freundlich, und die Behandlungen werden in sauberen, angenehmen Räumen durchgeführt. Das Personal nimmt sich ausreichend Zeit, um auf die individuelle Wünsche und Fragen einzugehen. Ich bin rundum zufrieden und empfehle dieses Erlebnis definitiv weiter!",
+      "publishTime": "2024-06-13T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Veronika Sass",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/105581312126176976482/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-linda-marten",
+      "rating": 5,
+      "text": "Ich hatte eine ausgezeichnete Erfahrung bei Demon and angel gemacht! Ich bin sehr zufrieden und würde das Studio in Frankfurt definitiv weiterempfehlen. Alle Mitarbeiter waren äußerst freundlich und haben ihren Job großartig gemacht! Absolut top!",
+      "publishTime": "2024-06-11T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Linda Marten",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/100008229895573059840/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-natascha-klein",
+      "rating": 5,
+      "text": "Ausgezeichneter Service und professionelle Behandlung. Ich fühle mich sehr wohl und bin sowohl mit dem Ablauf der Behandlung als auch mit dem erzielten Ergebnis äußerst zufrieden.",
+      "publishTime": "2024-06-08T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Natascha klein",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/113340129843776637963/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-basti",
+      "rating": 5,
+      "text": "Seit ungefähr drei Monaten besuche ich dieses Studio für Laser-Haarentfernungen und ich kann diesen Service nur wärmstens empfehlen! Die erste Beratung war ausgezeichnet, und ich bin weiterhin in Behandlung. Sie kümmern sich so gut um mein Wohlbefinden und stellen sicher, dass es mir während und nach der Behandlung gut geht.",
+      "publishTime": "2024-06-08T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Basti",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/101446214624091919995/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-toni-rosi",
+      "rating": 5,
+      "text": "Ich habe von einem anderen Laserstudio zu diesem gewechselt und bemerkte sofort einen gewaltigen Unterschied. Sie haben sich im Erstgespräch und bei der Aufklärung viel Zeit genommen, ein Service, den ich im vorherigen Studio nie erlebt hatte.",
+      "publishTime": "2024-06-07T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Toni Rosi",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/111161211822973743173/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-lisa-wilk",
+      "rating": 5,
+      "text": "Absolut fantastisch! Die Beratung ist detailliert, präzise und stets freundlich. Das Team empfängt einen mit großer Herzlichkeit, sodass man sich sofort wohl fühlt. Die Behandlungen sind größtenteils schmerzfrei, was besonders für jemanden wie mich, der ängstlich ist, beruhigend ist. Mir wurde schnell die Angst genommen. Ich kann diese Erfahrung nur weiterempfehlen und würde sie jederzeit wiederholen.",
+      "publishTime": "2024-06-06T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Lisa Wilk",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/116788588638302198463/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-sandra-kuhn",
+      "rating": 5,
+      "text": "Der Besuch bei Demon and Angel verläuft äußerst professionell. Die vorherige Beratung war sehr informativ, und auf Fragen wurde stets eingegangen. Zudem kann man sich absolut wohl fühlen. Die Ergebnisse sprechen ebenfalls für sich. Ich kann Demon and Angel wirklich weiterempfehlen!",
+      "publishTime": "2024-06-05T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Sandra Kuhn",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/108326697213717605905/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-enzo",
+      "rating": 5,
+      "text": "Ich bin absolut beeindruckt von meiner Erfahrung im Studio! Nach nur wenigen Laser-Haarentfernungssitzungen bin ich von den Ergebnissen überwältigt.",
+      "publishTime": "2024-06-03T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Enzo",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/114310234625978913242/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-cindy-kraus",
+      "rating": 5,
+      "text": "Sehr freundliches und kompetentes Personal. Es wird sich viel Zeit für die Kunden genommen. Ich war von der Betreuung vor und während der Behandlung total begeistert. Herzlichen Dank, ich besuche Sie immer wieder gerne.",
+      "publishTime": "2024-06-02T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Cindy Kraus",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/111361645811284838863/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-lisa",
+      "rating": 5,
+      "text": "Mein Feedback ist durchweg positiv. Die Einrichtung des Studios ist ausgezeichnet, und das Personal ist ausgesprochen herzlich und zuvorkommend. Ich würde sie definitiv weiterempfehlen!",
+      "publishTime": "2024-06-01T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Lisa",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/104792680571021510728/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-maria-adeline",
+      "rating": 5,
+      "text": "Ich hatte eine tolle Erfahrung bei Demon and Angel! Die Mitarbeiter waren echt freundlich und haben sich Zeit genommen, um alles zu erklären, was ich wissen wollte. Man fühlt sich dort nicht nur gut aufgehoben, sondern auch richtig willkommen. Die Behandlung selbst war super angenehm, und die Ergebnisse sprechen für sich. Ich freue mich schon auf meinen nächsten Termin!",
+      "publishTime": "2024-05-31T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Maria Adeline",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/109592220679128243310/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-jimmykate",
+      "rating": 5,
+      "text": "Ich hatte eine fantastische Erfahrung bei Demon and angel mit meiner Ganzkörper-Haarentfernung, einschließlich des Intimbereichs. Das Personal war äußerst professionell und sorgte dafür, dass ich mich während der gesamten Behandlung wohl und sicher fühlte. Die Ergebnisse sind beeindruckend und haben meine Erwartungen weit übertroffen. Die verwendete Technik war sanft zur Haut und sehr effektiv. Ich bin mit den Ergebnissen sehr zufrieden und empfehle dieses Studio jedem, der nach einer gründlichen und professionellen Haarentfernung sucht.",
+      "publishTime": "2024-05-29T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "JimmyKate",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/116142452175087297873/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-daniel-obermeier",
+      "rating": 5,
+      "text": "Alles gepflegt und professionell, man erhält eine umfassende Beratung und das Personal ist durchweg freundlich. Besonders gefällt mir, dass hier die neusten Maschinen aus Deutschland zum Einsatz kommen.",
+      "publishTime": "2024-05-28T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Daniel Obermeier",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/112755214141334120413/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-katrin-zimmer",
+      "rating": 5,
+      "text": "Dieses Studio ist sehr zu empfehlen. Es befindet sich in einer guten Lage. Die Mitarbeiter sind sehr freundlich und professionell. Das Studio selbst ist sauber und ordentlich. Ich würde sagen, es ist das beste, was Frankfurt zu bieten hat.",
+      "publishTime": "2024-05-26T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Katrin Zimmer",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/110666120710266394773/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-lindas",
+      "rating": 5,
+      "text": "Ich hatte eine fantastische Erfahrung! Ich bin jetzt haarfrei und total glücklich. Das Team war einfach großartig, alle waren so freundlich!",
+      "publishTime": "2024-05-23T00:00:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "LindaS",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/117122764484796811851/reviews",
+      "reviewUri": ""
+    }
+  ]
 }
