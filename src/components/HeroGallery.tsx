@@ -51,19 +51,19 @@ export default function HeroGallery() {
 
   useEffect(() => {
     if (!started) return
-    // Das zweite Bild schon einmal vorbereiten, damit die erste Blende sitzt.
-    setMountedUpTo((prev) => Math.max(prev, 1))
-
     const interval = setInterval(() => {
-      setCurrentIndex((prev) => {
-        const next = (prev + 1) % heroImages.length
-        setMountedUpTo((m) => Math.max(m, Math.min(next + 1, heroImages.length - 1)))
-        return next
-      })
+      setCurrentIndex((prev) => (prev + 1) % heroImages.length)
     }, 5000)
-
     return () => clearInterval(interval)
   }, [started])
+
+  // Immer ein Bild Vorlauf halten: sobald die Rotation laeuft, darf das jeweils
+  // naechste Bild schon in den DOM. So ist es geladen, wenn eingeblendet wird.
+  useEffect(() => {
+    if (!started) return
+    const naechstes = Math.min(currentIndex + 1, heroImages.length - 1)
+    setMountedUpTo((prev) => Math.max(prev, naechstes))
+  }, [started, currentIndex])
 
   return (
     <div className="absolute inset-0 overflow-hidden">
