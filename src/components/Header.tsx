@@ -49,7 +49,7 @@ export default function Header() {
               </span>
               <span className="inline-flex items-center gap-2">
                 <Clock3 className="h-4 w-4 text-purple-500" />
-                Täglich 09:00 - 20:00
+                Täglich 09:00 - 22:00
               </span>
             </div>
             <div className="flex items-center gap-3">
@@ -145,7 +145,7 @@ export default function Header() {
           <div className="flex h-full flex-col px-6 pb-6 pt-24">
             <div className="mb-6 rounded-2xl border border-sky-200 bg-white/80 p-4 text-sm text-slate-700">
               <p className="font-semibold text-slate-900">Demon (And) Angel Frankfurt</p>
-              <p className="mt-1">Europa-Allee 41-43 · Täglich 09:00 - 20:00</p>
+              <p className="mt-1">Europa-Allee 41-43 · Täglich 09:00 - 22:00</p>
             </div>
             <nav className="flex-1 space-y-2">
               {navigation.map((item) => (

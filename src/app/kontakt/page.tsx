@@ -129,15 +129,15 @@ export default function KontaktPage() {
                 <div className="space-y-2 text-white/70">
                   <div className="flex justify-between">
                     <span>Montag - Freitag</span>
-                    <span>09:00 - 20:00 Uhr</span>
+                    <span>09:00 - 22:00 Uhr</span>
                   </div>
                   <div className="flex justify-between">
                     <span>Samstag</span>
-                    <span>09:00 - 20:00 Uhr</span>
+                    <span>09:00 - 22:00 Uhr</span>
                   </div>
                   <div className="flex justify-between">
                     <span>Sonntag</span>
-                    <span>09:00 - 20:00 Uhr</span>
+                    <span>09:00 - 22:00 Uhr</span>
                   </div>
                 </div>
                 <p className="text-white/60 text-sm mt-4">

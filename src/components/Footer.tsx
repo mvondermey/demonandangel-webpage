@@ -169,7 +169,7 @@ export default function Footer() {
             </span>
             <span className="flex items-center gap-2">
               <Clock className="h-4 w-4" />
-              Täglich 09:00 – 20:00
+              Täglich 09:00 – 22:00
             </span>
           </div>
         </div>
