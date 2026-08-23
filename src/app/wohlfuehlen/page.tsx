@@ -140,12 +140,15 @@ export default function WohlfuehlenPage() {
           
           <div className="grid md:grid-cols-2 gap-8">
             <div className="text-center">
-              <img 
-                src="/images/demon-side.png" 
-                alt="Demon - Die Kraft der Laser Technologie"
-                className="w-full h-48 object-cover rounded-xl mb-4 shadow-xl"
-                loading="lazy"
-              />
+              <picture>
+                <source srcSet="/images/demon-side.webp" type="image/webp" />
+                <img
+                  src="/images/demon-side.png"
+                  alt="Demon - Die Kraft der Laser Technologie"
+                  className="w-full h-48 object-cover rounded-xl mb-4 shadow-xl"
+                  loading="lazy"
+                />
+              </picture>
               <h3 className="text-xl font-bold text-demon-400 mb-2">Demon</h3>
               <p className="text-white/80 text-sm">
                 Starke Laser-Technologie, die unerwünschte Haare an der Wurzel bekämpft
@@ -153,12 +156,15 @@ export default function WohlfuehlenPage() {
             </div>
             
             <div className="text-center">
-              <img 
-                src="/images/angel-side.png" 
-                alt="Angel - Die Sanftheit der Behandlung"
-                className="w-full h-48 object-cover rounded-xl mb-4 shadow-xl"
-                loading="lazy"
-              />
+              <picture>
+                <source srcSet="/images/angel-side.webp" type="image/webp" />
+                <img
+                  src="/images/angel-side.png"
+                  alt="Angel - Die Sanftheit der Behandlung"
+                  className="w-full h-48 object-cover rounded-xl mb-4 shadow-xl"
+                  loading="lazy"
+                />
+              </picture>
               <h3 className="text-xl font-bold text-angel-400 mb-2">Angel</h3>
               <p className="text-white/80 text-sm">
                 Sanfte, schmerzfreie Behandlung für perfekte Glätte und Hautpflege
