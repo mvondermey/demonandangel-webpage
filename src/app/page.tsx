@@ -5,6 +5,7 @@ import HeroGallery from '@/components/HeroGallery'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
+import { PREIS, KOMBI } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',
@@ -352,11 +353,11 @@ export default function Home() {
             <div className="card">
               <h3 className="text-xl font-semibold text-white mb-4">Gesicht & Hals</h3>
               <ul className="space-y-2 text-white/70">
-                <li>• Oberlippe – ab 29€</li>
-                <li>• Kinn – ab 30€</li>
-                <li>• Wangen – ab 34€</li>
-                <li>• Hals – ab 37€</li>
-                <li>• Gesicht komplett – 99€</li>
+                <li>• Oberlippe – {PREIS.oberlippe}€</li>
+                <li>• Kinn – {PREIS.kinnOderKiefer}€</li>
+                <li>• Wangen – {PREIS.wangen}€</li>
+                <li>• Hals – {PREIS.hals}€</li>
+                <li>• Gesicht komplett – {PREIS.gesichtKomplett}€</li>
                 <li>• Seitenbart (Männer)</li>
               </ul>
             </div>
@@ -364,22 +365,22 @@ export default function Home() {
             <div className="card">
               <h3 className="text-xl font-semibold text-white mb-4">Körper & Extremitäten</h3>
               <ul className="space-y-2 text-white/70">
-                <li>• Achseln – ab 59€</li>
-                <li>• Arme (Ober/Unter) – ab 69€</li>
-                <li>• Beine (Ober/Unter) – ab 89€</li>
-                <li>• Rücken (Männer) – ab 89€</li>
-                <li>• Brust (Männer) – ab 89€</li>
-                <li>• Ganzkörper – 199€ (statt 350€)</li>
+                <li>• Achseln – {PREIS.achseln}€</li>
+                <li>• Arme (Ober/Unter) – je {PREIS.oberarme}€</li>
+                <li>• Beine (Ober/Unter) – je {PREIS.unterschenkel}€</li>
+                <li>• Rücken (Ober/Unter) – je {PREIS.obererRuecken}€</li>
+                <li>• Brust – {PREIS.brust}€</li>
+                <li>• Ganzkörper – {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€)</li>
               </ul>
             </div>
 
             <div className="card">
               <h3 className="text-xl font-semibold text-white mb-4">Intimbereich</h3>
               <ul className="space-y-2 text-white/70">
-                <li>• Bikinizone klassisch – ab 69€</li>
-                <li>• Brazilian (Damen) – ab 79€</li>
-                <li>• Hollywood komplett – ab 89€</li>
-                <li>• Intimbereich Männer – ab 79€</li>
+                <li>• Bikini – {PREIS.bikini}€</li>
+                <li>• Intimzone – {PREIS.intimzone}€</li>
+                <li>• Po-Falte – {PREIS.poFalte}€</li>
+                <li>• Gesäß – {PREIS.gesaess}€</li>
                 <li>• Diskret & professionell</li>
                 <li>• Wahlweise weibliche/männliche Behandler</li>
               </ul>
@@ -615,10 +616,10 @@ export default function Home() {
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
-              Wir bieten transparente und faire Preise ohne versteckte Kosten. Kleine Bereiche wie die 
-              Oberlippe beginnen bei nur 29€ pro Behandlung. Größere Flächen wie Beine oder Rücken 
-              sind ab 89€ erhältlich. Unser beliebtes Ganzkörper-Paket ist aktuell im Aktionsangebot 
-              für nur 199€ (statt 350€) verfügbar.
+              Wir bieten transparente und faire Preise ohne versteckte Kosten. Kleine Bereiche wie die
+              Oberlippe beginnen bei nur {PREIS.oberlippe}€ pro Behandlung. Größere Flächen wie Rücken oder Beine
+              sind ab {PREIS.untererRuecken}€ pro Zone erhältlich. Unser beliebtes Ganzkörper-Paket ist aktuell im Aktionsangebot
+              für nur {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€) verfügbar.
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed">
@@ -736,9 +737,9 @@ export default function Home() {
             <div className="card">
               <h3 className="text-lg font-semibold text-white mb-3">Was kostet eine Laser-Haarentfernung in Frankfurt?</h3>
               <p className="text-white/70 leading-relaxed">
-                Die Kosten hängen von der Körperregion ab. Kleine Bereiche wie die Oberlippe beginnen bei 29€, 
-                während größere Flächen wie der Rücken oder die Beine ab 89€ kosten. Unser beliebtes 
-                Ganzkörper-Paket ist aktuell für nur 199€ (statt 350€) erhältlich. 
+                Die Kosten hängen von der Körperregion ab. Kleine Bereiche wie die Oberlippe beginnen bei {PREIS.oberlippe}€,
+                während größere Flächen wie der Rücken oder die Beine ab {PREIS.untererRuecken}€ pro Zone kosten. Unser beliebtes
+                Ganzkörper-Paket ist aktuell für nur {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€) erhältlich.
                 <Link href="/preise" className="text-purple-400 hover:text-purple-300 ml-1">Hier geht es zur vollständigen Preisliste.</Link>
               </p>
             </div>

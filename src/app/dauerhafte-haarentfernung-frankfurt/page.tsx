@@ -5,6 +5,7 @@ import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
+import { PREIS, KOMBI, eur } from '@/lib/prices'
 
 // Contraindications
 const contraindications = [
@@ -84,7 +85,7 @@ const faqSchema = {
       name: 'Was kostet eine dauerhafte Haarentfernung in Frankfurt?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Die Kosten hängen von der zu behandelnden Körperregion ab. Bei Demon (And) Angel beginnen die Preise bei 29€ für kleine Zonen wie die Oberlippe. Ganzkörperbehandlungen sind ab 199€ im Aktionsangebot erhältlich (statt 350€). Alle Preise verstehen sich pro Behandlung.'
+        text: `Die Kosten hängen von der zu behandelnden Körperregion ab. Bei Demon (And) Angel beginnen die Preise bei ${PREIS.oberlippe}€ für kleine Zonen wie die Oberlippe. Ganzkörperbehandlungen sind ab ${PREIS.ganzkoerper}€ im Aktionsangebot erhältlich (statt ${PREIS.ganzkoerperAlt}€). Alle Preise verstehen sich pro Behandlung.`
       }
     },
     {
@@ -135,8 +136,8 @@ const serviceSchema = {
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/dauerhafte-haarentfernung-frankfurt',
-  title: 'Dauerhafte Haarentfernung Frankfurt ab 29€ | Bis zu 95% Haarreduktion ✓',
-  description: 'Dauerhafte Haarentfernung Frankfurt ⭐ ab 29€ ⭐ bis zu 95% Haarreduktion möglich. 3-Wellenlängen-Laser, schonend, alle Hauttypen. Ganzkörper 199€. ☎ 015238228127',
+  title: `Dauerhafte Haarentfernung Frankfurt ab ${PREIS.oberlippe}€ | Bis zu 95% Haarreduktion ✓`,
+  description: `Dauerhafte Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ bis zu 95% Haarreduktion möglich. 3-Wellenlängen-Laser, schonend, alle Hauttypen. Ganzkörper ${PREIS.ganzkoerper}€. ☎ 015238228127`,
   keywords: [
     'dauerhafte haarentfernung frankfurt',
     'laser haarentfernung frankfurt',
@@ -157,12 +158,12 @@ export const metadata: Metadata = createPageMetadata({
 })
 
 const behandlungsZonen = [
-  { zone: 'Gesicht komplett', preis: '99 €', aktion: true },
-  { zone: 'Oberlippe', preis: '29 €' },
-  { zone: 'Achseln', preis: '59 €' },
-  { zone: 'Bikinizone', preis: '69 €' },
-  { zone: 'Beine komplett', preis: '178 €' },
-  { zone: 'Ganzkörper', preis: '199 €', altPreis: '350 €', aktion: true },
+  { zone: 'Gesicht komplett', preis: eur(PREIS.gesichtKomplett), aktion: true },
+  { zone: 'Oberlippe', preis: eur(PREIS.oberlippe) },
+  { zone: 'Achseln', preis: eur(PREIS.achseln) },
+  { zone: 'Bikini', preis: eur(PREIS.bikini) },
+  { zone: 'Beine komplett', preis: eur(KOMBI.beineKomplett) },
+  { zone: 'Ganzkörper', preis: eur(PREIS.ganzkoerper), altPreis: eur(PREIS.ganzkoerperAlt), aktion: true },
 ]
 
 const haarzyklusPhasen = [
@@ -1209,8 +1210,8 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                 <h3 className="text-xl font-bold text-white">Faire Einzelpreise</h3>
               </div>
               <ul className="space-y-2 text-white/70 mb-4">
-                <li>• Ab 29€ pro Behandlung (Oberlippe)</li>
-                <li>• Ganzkörper ab 199€ (statt 350€)</li>
+                <li>• Ab {PREIS.oberlippe}€ pro Behandlung (Oberlippe)</li>
+                <li>• Ganzkörper {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€)</li>
                 <li>• Transparente Preise ohne versteckte Kosten</li>
               </ul>
               <Link href="/preise" className="text-demon-400 hover:text-demon-300 inline-flex items-center gap-2">
@@ -1237,7 +1238,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             <Sparkles className="h-10 w-10 text-purple-400 mx-auto mb-4" />
             <h3 className="text-xl font-bold text-white mb-2">Aktuelle Aktion</h3>
             <p className="text-white/70 mb-4">
-              Ganzkörper-Behandlung jetzt nur <span className="text-white font-bold">199€</span> statt <span className="line-through text-white/50">350€</span>
+              Ganzkörper-Behandlung jetzt nur <span className="text-white font-bold">{PREIS.ganzkoerper}€</span> statt <span className="line-through text-white/50">{PREIS.ganzkoerperAlt}€</span>
             </p>
             <a 
               href="https://wa.me/4915238228127" 

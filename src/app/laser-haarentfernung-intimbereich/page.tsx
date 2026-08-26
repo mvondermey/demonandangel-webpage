@@ -7,8 +7,8 @@ import { createPageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-intimbereich',
-  title: 'Laser Haarentfernung Intimbereich Frankfurt ab 69€ | Diskret ✓',
-  description: 'Laser Haarentfernung Intimbereich Frankfurt ⭐ Bikini 69€ ⭐ Brazilian 79€ ⭐ Hollywood 89€. Besonders diskret und schonend. ☎ 015238228127',
+  title: 'Laser Haarentfernung Intimbereich Frankfurt ab 54€ | Diskret ✓',
+  description: 'Laser Haarentfernung Intimbereich Frankfurt ⭐ Bikini 54€ ⭐ Intimzone 54€ ⭐ Po-Falte 37€. Besonders diskret und schonend. ☎ 015238228127',
   keywords: ['laser haarentfernung intimbereich frankfurt', 'bikinizone lasern frankfurt', 'intimbereich laser frankfurt', 'intim lasern frankfurt'],
   openGraph: {
     title: 'Laser Haarentfernung Intimbereich Frankfurt | Demon (And) Angel',

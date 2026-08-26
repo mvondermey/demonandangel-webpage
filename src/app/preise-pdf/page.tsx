@@ -2,66 +2,8 @@
 
 import Link from 'next/link'
 import { Phone, Download, ArrowLeft } from 'lucide-react'
+import { kategorien } from '@/lib/prices'
 
-const kategorien = [
-  {
-    name: 'Ganzkörper',
-    beschreibung: 'Aktionsangebote für mehrere Zonen.',
-    zonen: [
-      { zone: 'Ganzkörper (bis zu 6 Zonen) AKTION', preis: '249 €' },
-      { zone: 'Ganzkörper (bis zu 12 Zonen) AKTION', preis: '349 €' },
-    ],
-  },
-  {
-    name: 'Gesicht',
-    beschreibung: 'Sensible Bereiche – Diodenlaser.',
-    zonen: [
-      { zone: 'Gesicht komplett AKTION', preis: '99 €' },
-      { zone: 'Oberlippe', preis: '29 €' },
-      { zone: 'Wangen', preis: '34 €' },
-      { zone: 'Kinn oder Kiefer', preis: '30 €' },
-      { zone: 'Hals', preis: '37 €' },
-    ],
-  },
-  {
-    name: 'Arme & Achseln',
-    beschreibung: 'Preise pro Behandlung.',
-    zonen: [
-      { zone: 'Achseln', preis: '59 €' },
-      { zone: 'Oberarme', preis: '69 €' },
-      { zone: 'Unterarme', preis: '69 €' },
-    ],
-  },
-  {
-    name: 'Beine',
-    beschreibung: 'Preise pro Behandlung.',
-    zonen: [
-      { zone: 'Unterschenkel', preis: '89 €' },
-      { zone: 'Oberschenkel', preis: '89 €' },
-    ],
-  },
-  {
-    name: 'Oberkörper',
-    beschreibung: 'Preise pro Behandlung.',
-    zonen: [
-      { zone: 'Bauch', preis: '69 €' },
-      { zone: 'Brust', preis: '69 €' },
-      { zone: 'Unterer Rücken', preis: '69 €' },
-      { zone: 'Oberer Rücken', preis: '69 €' },
-      { zone: 'Schultern', preis: '59 €' },
-    ],
-  },
-  {
-    name: 'Intim & Po',
-    beschreibung: 'Preise pro Behandlung.',
-    zonen: [
-      { zone: 'Bikini', preis: '54 €' },
-      { zone: 'Intimzone', preis: '54 €' },
-      { zone: 'Po-Falte', preis: '37 €' },
-      { zone: 'Gesäss', preis: '56 €' },
-    ],
-  },
-]
 
 export default function PreisePdfPage() {
   return (

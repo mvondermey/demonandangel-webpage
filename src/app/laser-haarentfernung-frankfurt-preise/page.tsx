@@ -4,6 +4,7 @@ import { CheckCircle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { PREIS, MIN_PREIS, KOMBI } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-frankfurt-preise',
@@ -19,7 +20,7 @@ export default function PreiseSeite() {
         eyebrow="Preisueberblick fuer Frankfurt"
         title="Laser Haarentfernung Frankfurt Preise"
         description="Hier erhalten Sie eine schnelle Orientierung zu typischen Preisbereichen fuer kleine, mittlere und grosse Zonen sowie zu den Faktoren hinter fairen Behandlungen."
-        highlights={['Kleine Zonen ab 30 EUR', 'Keine versteckten Kosten', 'Kostenlose Erstberatung']}
+        highlights={[`Kleine Zonen ab ${MIN_PREIS} EUR`, 'Keine versteckten Kosten', 'Kostenlose Erstberatung']}
         primaryAction={{ label: 'Zur vollstaendigen Preisliste', href: '/preise' }}
         secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
       />
@@ -37,16 +38,16 @@ export default function PreiseSeite() {
           <div className="card bg-gradient-to-br from-demon-600/10 to-angel-600/10">
             <div className="space-y-6 text-white/80">
               <p className="text-lg">
-                <strong className="text-white">Kleine Zonen</strong> (z.B. Oberlippe, Kinn, Achseln): 
-                <span className="text-purple-400 font-bold ml-2">ab 30€ pro Sitzung</span>
+                <strong className="text-white">Kleine Zonen</strong> (z.B. Oberlippe, Kinn, Achseln):
+                <span className="text-purple-400 font-bold ml-2">ab {PREIS.oberlippe}€ pro Sitzung</span>
               </p>
               <p className="text-lg">
-                <strong className="text-white">Mittlere Zonen</strong> (z.B. Unterarme, Bikinizone): 
-                <span className="text-purple-400 font-bold ml-2">ab 60€ pro Sitzung</span>
+                <strong className="text-white">Mittlere Zonen</strong> (z.B. Bikini, Unterarme):
+                <span className="text-purple-400 font-bold ml-2">ab {PREIS.bikini}€ pro Sitzung</span>
               </p>
               <p className="text-lg">
-                <strong className="text-white">Große Zonen</strong> (z.B. Beine, Rücken): 
-                <span className="text-purple-400 font-bold ml-2">ab 120€ pro Sitzung</span>
+                <strong className="text-white">Große Zonen</strong> (z.B. Beine, Rücken):
+                <span className="text-purple-400 font-bold ml-2">ab {PREIS.untererRuecken}€ pro Sitzung</span>
               </p>
               <div className="pt-6 border-t border-white/10">
                 <p className="text-white/60">
@@ -79,23 +80,23 @@ export default function PreiseSeite() {
               <div className="space-y-3 text-white/80">
                 <div className="flex justify-between">
                   <span>Oberlippe</span>
-                  <span className="text-purple-400 font-bold">30€</span>
+                  <span className="text-purple-400 font-bold">{PREIS.oberlippe}€</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Kinn</span>
-                  <span className="text-purple-400 font-bold">35€</span>
+                  <span className="text-purple-400 font-bold">{PREIS.kinnOderKiefer}€</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Achseln</span>
-                  <span className="text-purple-400 font-bold">60€</span>
+                  <span className="text-purple-400 font-bold">{PREIS.achseln}€</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Bikinizone</span>
-                  <span className="text-purple-400 font-bold">80€</span>
+                  <span>Bikini</span>
+                  <span className="text-purple-400 font-bold">{PREIS.bikini}€</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Beine (komplett)</span>
-                  <span className="text-purple-400 font-bold">150€</span>
+                  <span className="text-purple-400 font-bold">{KOMBI.beineKomplett}€</span>
                 </div>
               </div>
             </div>
@@ -105,23 +106,23 @@ export default function PreiseSeite() {
               <div className="space-y-3 text-white/80">
                 <div className="flex justify-between">
                   <span>Hals</span>
-                  <span className="text-purple-400 font-bold">40€</span>
+                  <span className="text-purple-400 font-bold">{PREIS.hals}€</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Bart</span>
-                  <span className="text-purple-400 font-bold">90€</span>
+                  <span>Schultern</span>
+                  <span className="text-purple-400 font-bold">{PREIS.schultern}€</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Brust</span>
-                  <span className="text-purple-400 font-bold">80€</span>
+                  <span className="text-purple-400 font-bold">{PREIS.brust}€</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Rücken</span>
-                  <span className="text-purple-400 font-bold">120€</span>
+                  <span>Rücken (komplett)</span>
+                  <span className="text-purple-400 font-bold">{KOMBI.rueckenKomplett}€</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Bauch</span>
-                  <span className="text-purple-400 font-bold">70€</span>
+                  <span className="text-purple-400 font-bold">{PREIS.bauch}€</span>
                 </div>
               </div>
             </div>

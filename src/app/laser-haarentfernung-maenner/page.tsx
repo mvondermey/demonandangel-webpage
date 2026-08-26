@@ -6,8 +6,8 @@ import { createPageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-maenner',
-  title: 'Laser Haarentfernung Männer Frankfurt ab 89€ | Rücken, Brust ✓',
-  description: 'Laser Haarentfernung Männer Frankfurt ⭐ Rücken 89€ ⭐ Brust 89€ ⭐ Ganzkörper 199€. Schmerzfrei, diskret. ☎ 015238228127',
+  title: 'Laser Haarentfernung Männer Frankfurt ab 59€ | Rücken, Brust ✓',
+  description: 'Laser Haarentfernung Männer Frankfurt ⭐ Rücken ab 69€ ⭐ Brust 69€ ⭐ Ganzkörper 199€. Schmerzfrei, diskret. ☎ 015238228127',
   keywords: ['laser haarentfernung männer frankfurt', 'rücken lasern männer frankfurt', 'brust haarentfernung laser männer', 'bart laser frankfurt', 'intimbereich männer laser'],
   openGraph: {
     title: 'Laser Haarentfernung für Männer Frankfurt | Demon (And) Angel',

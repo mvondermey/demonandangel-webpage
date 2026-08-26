@@ -4,76 +4,18 @@ import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema, createOfferCatalogSchema } from '@/lib/schema'
+import { PREIS, MIN_PREIS, kategorien } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/preise',
-  title: 'Laser Haarentfernung Frankfurt Preise ab 29€ | Ganzkörper 199€',
-  description: 'Laser Haarentfernung Preise Frankfurt ⭐ Oberlippe 29€ ⭐ Achseln 59€ ⭐ Bikini 69€ ⭐ Ganzkörper nur 199€ (statt 350€). Faire Preise, keine versteckten Kosten!',
+  title: `Laser Haarentfernung Frankfurt Preise ab ${MIN_PREIS}€ | Ganzkörper ${PREIS.ganzkoerper}€`,
+  description: `Laser Haarentfernung Preise Frankfurt ⭐ Oberlippe ${PREIS.oberlippe}€ ⭐ Achseln ${PREIS.achseln}€ ⭐ Bikini ${PREIS.bikini}€ ⭐ Ganzkörper nur ${PREIS.ganzkoerper}€ (statt ${PREIS.ganzkoerperAlt}€). Faire Preise, keine versteckten Kosten!`,
   keywords: ['laser haarentfernung preise', 'haarentfernung kosten', 'dauerhafte haarentfernung preise frankfurt', 'diodenlaser kosten', 'intimbereich lasern preis'],
   openGraph: {
     title: 'Preise für Laser Haarentfernung | Demon (And) Angel Frankfurt',
     description: 'Transparente Preise für professionelle dauerhafte Haarentfernung. Alle Körperzonen, faire Konditionen.',
   },
 })
-
-const kategorien = [
-  {
-    name: 'Ganzkörper',
-    beschreibung: 'Aktionsangebot.',
-    zonen: [
-      { zone: 'Ganzkörper AKTION', preis: '199 €', altPreis: '350 €' },
-    ],
-  },
-  {
-    name: 'Gesicht',
-    beschreibung: 'Sensible Bereiche – Diodenlaser.',
-    zonen: [
-      { zone: 'Gesicht komplett AKTION', preis: '99 €' },
-      { zone: 'Oberlippe', preis: '29 €' },
-      { zone: 'Wangen', preis: '34 €' },
-      { zone: 'Kinn oder Kiefer', preis: '30 €' },
-      { zone: 'Hals', preis: '37 €' },
-    ],
-  },
-  {
-    name: 'Arme & Achseln',
-    beschreibung: 'Preise pro Behandlung.',
-    zonen: [
-      { zone: 'Achseln', preis: '59 €' },
-      { zone: 'Oberarme', preis: '69 €' },
-      { zone: 'Unterarme', preis: '69 €' },
-    ],
-  },
-  {
-    name: 'Beine',
-    beschreibung: 'Preise pro Behandlung.',
-    zonen: [
-      { zone: 'Unterschenkel', preis: '89 €' },
-      { zone: 'Oberschenkel', preis: '89 €' },
-    ],
-  },
-  {
-    name: 'Oberkörper',
-    beschreibung: 'Preise pro Behandlung.',
-    zonen: [
-      { zone: 'Bauch', preis: '69 €' },
-      { zone: 'Brust', preis: '69 €' },
-      { zone: 'Unterer Rücken', preis: '69 €' },
-      { zone: 'Oberer Rücken', preis: '69 €' },
-      { zone: 'Schultern', preis: '59 €' },
-    ],
-  },
-  {
-    name: 'Intim & Po',
-    beschreibung: 'Preise pro Behandlung.',
-    zonen: [
-      { zone: 'Bikini', preis: '54 €' },
-      { zone: 'Intimzone', preis: '54 €' },
-      { zone: 'Po-Falte', preis: '37 €' },
-      { zone: 'Gesäss', preis: '56 €' },
-    ],
-  },
-]
 
 const breadcrumbSchema = createBreadcrumbSchema([
   { name: 'Startseite', path: '/' },
@@ -87,27 +29,27 @@ const offerCatalogSchema = createOfferCatalogSchema({
     {
       name: 'Ganzkoerper Behandlung',
       description: 'Ganzkoerper Aktionsangebot pro Behandlung.',
-      price: '199',
+      price: String(PREIS.ganzkoerper),
     },
     {
       name: 'Oberlippe',
       description: 'Laser Haarentfernung Oberlippe pro Behandlung.',
-      price: '29',
+      price: String(PREIS.oberlippe),
     },
     {
       name: 'Achseln',
       description: 'Laser Haarentfernung Achseln pro Behandlung.',
-      price: '59',
+      price: String(PREIS.achseln),
     },
     {
       name: 'Unterschenkel',
       description: 'Laser Haarentfernung Unterschenkel pro Behandlung.',
-      price: '89',
+      price: String(PREIS.unterschenkel),
     },
     {
       name: 'Bikini',
       description: 'Laser Haarentfernung Bikini pro Behandlung.',
-      price: '54',
+      price: String(PREIS.bikini),
     },
   ],
 })
@@ -127,7 +69,7 @@ export default function PreisePage() {
         eyebrow="Transparente Preise ohne versteckte Kosten"
         title="Preise fuer Laser Haarentfernung in Frankfurt"
         description="Alle Preise verstehen sich pro Behandlung. Sie sehen direkt, welche Zonen moeglich sind und mit welchen Investitionen Sie realistisch rechnen koennen."
-        highlights={['Oberlippe ab 29 EUR', 'Ganzkoerper 199 EUR', 'Kostenlose Erstberatung']}
+        highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, `Ganzkoerper ${PREIS.ganzkoerper} EUR`, 'Kostenlose Erstberatung']}
         primaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
         secondaryAction={{ label: 'Termin buchen', href: '/kontakt' }}
         align="center"
@@ -191,6 +133,7 @@ export default function PreisePage() {
               'Für ein dauerhaftes Ergebnis sind in der Regel 4-6 Behandlungen erforderlich.',
               'Der Abstand zwischen den Behandlungen beträgt 4-8 Wochen.',
               'Die erste Behandlung beinhaltet ein kostenloses Beratungsgespräch.',
+              'Reiner Beratungstermin ohne Behandlung: 25 € — wird bei der ersten Behandlung vollständig angerechnet.',
               'Wir akzeptieren Barzahlung, EC-Karte und alle gängigen Kreditkarten.',
               'Individuelle Angebote für größere Behandlungszonen auf Anfrage.',
             ].map((hinweis, index) => (
