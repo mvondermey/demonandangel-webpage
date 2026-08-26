@@ -25,7 +25,7 @@ const vorteile = [
   'Dauerhafte Haarentfernung (bis zu 95% Reduktion)',
   'Keine Wartezeiten zwischen Behandlungen',
   'Behandlung auch bei gebräunter Haut möglich',
-  'Keine Einwachsphänomene wie beim Waxing',
+  'Keine eingewachsenen Haare',
   'Präzise Behandlung einzelner Haarfollikel',
   'Schonung der umliegenden Hautbereiche',
 ]
@@ -160,56 +160,6 @@ export default function GesichtPage() {
         </div>
       </section>
 
-      {/* Vergleichstabelle */}
-      <section className="py-16 bg-white/5">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="section-heading">Laser vs. Traditionelle Methoden</h2>
-            <p className="text-white/60 max-w-2xl mx-auto">
-              Warum Laser-Haarentfernung die überlegene Wahl ist.
-            </p>
-          </div>
-          
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse">
-              <thead>
-                <tr className="border-b border-white/20">
-                  <th className="text-left p-4 text-white font-semibold">Methode</th>
-                  <th className="text-left p-4 text-white font-semibold">Dauerhaftigkeit</th>
-                  <th className="text-left p-4 text-white font-semibold">Schmerzhaft</th>
-                  <th className="text-left p-4 text-white font-semibold">Kosten langfristig</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-white/10">
-                  <td className="p-4 text-white font-semibold">Laser</td>
-                  <td className="p-4 text-green-400">Permanent (95% Reduktion)</td>
-                  <td className="p-4 text-green-400">Kaum spürbar</td>
-                  <td className="p-4 text-green-400">Günstigste Langzeitlösung</td>
-                </tr>
-                <tr className="border-b border-white/10">
-                  <td className="p-4 text-white/80">Waxing</td>
-                  <td className="p-4 text-yellow-400">2-4 Wochen</td>
-                  <td className="p-4 text-red-400">Sehr schmerzhaft</td>
-                  <td className="p-4 text-yellow-400">Hoch (monatlich)</td>
-                </tr>
-                <tr className="border-b border-white/10">
-                  <td className="p-4 text-white/80">Rasieren</td>
-                  <td className="p-4 text-red-400">1-3 Tage</td>
-                  <td className="p-4 text-yellow-400">Hautreizungen möglich</td>
-                  <td className="p-4 text-yellow-400">Mittel (täglich/wöchentlich)</td>
-                </tr>
-                <tr>
-                  <td className="p-4 text-white/80">Epilieren</td>
-                  <td className="p-4 text-yellow-400">2-4 Wochen</td>
-                  <td className="p-4 text-red-400">Sehr schmerzhaft</td>
-                  <td className="p-4 text-yellow-400">Niedrig (zu Hause)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
 
       {/* Vorteile */}
       <section className="py-16 bg-white/5">

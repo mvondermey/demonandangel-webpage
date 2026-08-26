@@ -24,7 +24,7 @@ const vorteile = [
   'Keine eingewachsenen Haare mehr',
   'Keine Hautirritationen wie beim Rasieren',
   'Bis zu 95% permanente Haarreduktion',
-  'Keine Infektionsgefahr wie beim Waxing',
+  'Hygienisch und besonders hautschonend',
   'Behandlung auch bei empfindlicher Haut möglich',
   'Schnelle Behandlung (15-30 Minuten)',
   'Langfristig kostensparend',
@@ -70,14 +70,14 @@ export default function IntimbereichPage() {
       <section className="py-16">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
-            <h2 className="section-heading">Schluss mit Rasieren, Waxen und Zupfen</h2>
+            <h2 className="section-heading">Schluss mit dem täglichen Aufwand</h2>
           </div>
           
           <div className="card bg-gradient-to-br from-demon-600/10 to-angel-600/10">
             <div className="space-y-6 text-lg text-white/80 leading-relaxed">
               <p>
-                <strong className="text-white">Der Intimbereich ist empfindlich.</strong> Rasieren führt zu Stoppeln und Hautirritationen. 
-                Waxing ist schmerzhaft. Und beides muss ständig wiederholt werden.
+                <strong className="text-white">Der Intimbereich ist empfindlich.</strong> Temporäre Haarentfernung führt
+                zu Stoppeln und Hautirritationen — und muss ständig wiederholt werden.
               </p>
               <p>
                 Unsere <strong className="text-white">Laser-Behandlung ist anders:</strong> Sanft, schmerzfrei und dauerhaft. 
@@ -160,62 +160,6 @@ export default function IntimbereichPage() {
         </div>
       </section>
 
-      {/* Detaillierte Vergleichstabelle */}
-      <section className="py-16 bg-white/5">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="section-heading">Detaillierter Methodenvergleich</h2>
-            <p className="text-white/60 max-w-2xl mx-auto">
-              Alle Vor- und Nachteile im Überblick für Ihre Entscheidung.
-            </p>
-          </div>
-          
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse">
-              <thead>
-                <tr className="border-b border-white/20">
-                  <th className="text-left p-4 text-white font-semibold">Methode</th>
-                  <th className="text-left p-4 text-white font-semibold">Dauerhaftigkeit</th>
-                  <th className="text-left p-4 text-white font-semibold">Schmerz</th>
-                  <th className="text-left p-4 text-white font-semibold">Hautreizungen</th>
-                  <th className="text-left p-4 text-white font-semibold">Kosten/Jahr</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-white/10">
-                  <td className="p-4 text-white font-semibold">Laser</td>
-                  <td className="p-4 text-green-400">Permanent (95%)</td>
-                  <td className="p-4 text-green-400">Minimal</td>
-                  <td className="p-4 text-green-400">Keine</td>
-                  <td className="p-4 text-green-400">Günstigste Langzeitlösung</td>
-                </tr>
-                <tr className="border-b border-white/10">
-                  <td className="p-4 text-white/80">Waxing</td>
-                  <td className="p-4 text-yellow-400">2-4 Wochen</td>
-                  <td className="p-4 text-red-400">Hoch</td>
-                  <td className="p-4 text-yellow-400">Mittel</td>
-                  <td className="p-4 text-yellow-400">Hoch (monatlich)</td>
-                </tr>
-                <tr className="border-b border-white/10">
-                  <td className="p-4 text-white/80">Rasieren</td>
-                  <td className="p-4 text-red-400">1-3 Tage</td>
-                  <td className="p-4 text-green-400">Minimal</td>
-                  <td className="p-4 text-red-400">Hoch</td>
-                  <td className="p-4 text-yellow-400">Mittel (regelmäßig)</td>
-                </tr>
-                <tr>
-                  <td className="p-4 text-white/80">Epilieren</td>
-                  <td className="p-4 text-yellow-400">2-4 Wochen</td>
-                  <td className="p-4 text-red-400">Sehr hoch</td>
-                  <td className="p-4 text-yellow-400">Mittel</td>
-                  <td className="p-4 text-green-400">Niedrig (zu Hause)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
       {/* Vorteile */}
       <section className="py-16 bg-white/5">
         <div className="max-w-7xl mx-auto px-6">
@@ -233,48 +177,6 @@ export default function IntimbereichPage() {
                 <span className="text-white/80">{vorteil}</span>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Vergleich */}
-      <section className="py-16">
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="section-heading">Vergleich: Laser vs. Andere Methoden</h2>
-          </div>
-          
-          <div className="card overflow-hidden">
-            <table className="w-full">
-              <thead>
-                <tr className="border-b border-white/10">
-                  <th className="text-left p-4 text-white">Methode</th>
-                  <th className="text-center p-4 text-white">Dauerhaft</th>
-                  <th className="text-center p-4 text-white">Schmerzhaft</th>
-                  <th className="text-center p-4 text-white">Hautreizungen</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-white/5">
-                  <td className="p-4 text-white font-semibold">Laser</td>
-                  <td className="p-4 text-center text-green-400">✅ Ja</td>
-                  <td className="p-4 text-center text-green-400">❌ Nein</td>
-                  <td className="p-4 text-center text-green-400">❌ Nein</td>
-                </tr>
-                <tr className="border-b border-white/5">
-                  <td className="p-4 text-white">Wachsen</td>
-                  <td className="p-4 text-center text-orange-400">⚠️ 2-4 Wochen</td>
-                  <td className="p-4 text-center text-red-400">✅ Ja</td>
-                  <td className="p-4 text-center text-orange-400">⚠️ Manchmal</td>
-                </tr>
-                <tr>
-                  <td className="p-4 text-white">Rasieren</td>
-                  <td className="p-4 text-center text-red-400">❌ Nein</td>
-                  <td className="p-4 text-center text-green-400">❌ Nein</td>
-                  <td className="p-4 text-center text-red-400">✅ Ja</td>
-                </tr>
-              </tbody>
-            </table>
           </div>
         </div>
       </section>

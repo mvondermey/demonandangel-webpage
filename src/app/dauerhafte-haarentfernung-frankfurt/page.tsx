@@ -279,8 +279,8 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
-              Im Gegensatz zu temporären Methoden wie Rasieren, Wachsen oder Epilieren, bei denen nur die 
-              sichtbaren Haare entfernt werden, greift die Laserbehandlung direkt an der Wurzel an. Dies 
+              Im Gegensatz zu temporären Methoden, bei denen nur die
+              sichtbaren Haare entfernt werden, greift die Laserbehandlung direkt an der Wurzel an. Dies
               macht sie zur einzig wirklich <strong>permanenten Lösung</strong> gegen unerwünschte Behaarung.
             </p>
 
@@ -298,7 +298,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <ul className="space-y-3">
                 <li className="flex items-start gap-3 text-white/80">
                   <CheckCircle className="h-5 w-5 text-green-400 mt-1 flex-shrink-0" />
-                  <span><strong>Dauerhaft:</strong> Im Gegensatz zu Rasieren, Wachsen oder Epilieren werden die Haarwurzeln dauerhaft zerstört</span>
+                  <span><strong>Dauerhaft:</strong> Im Gegensatz zu temporären Methoden werden die Haarwurzeln dauerhaft zerstört</span>
                 </li>
                 <li className="flex items-start gap-3 text-white/80">
                   <CheckCircle className="h-5 w-5 text-green-400 mt-1 flex-shrink-0" />
@@ -590,8 +590,8 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             </h3>
             <p className="text-white/70 leading-relaxed">
               Investieren Sie einmal in Ihre dauerhafte Haarentfernung und genießen Sie jahrelang 
-              haarfreie Haut. Die Kostenersparnis im Vergleich zu lebenslangem Rasieren, Wachsen oder 
-              Epilieren ist erheblich. Addieren Sie die Zeitersparnis und den Komfort – die Laser-Haarentfernung 
+              haarfreie Haut. Die Kostenersparnis im Vergleich zu lebenslangen temporären Methoden
+              ist erheblich. Addieren Sie die Zeitersparnis und den Komfort – die Laser-Haarentfernung
               ist eine Investition in Ihre Lebensqualität.
             </p>
           </div>
@@ -602,67 +602,28 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
       <section className="py-20 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">
-            <span className="gradient-text">Laser vs. Traditionelle Methoden</span>
+            <span className="gradient-text">Warum Laser-Haarentfernung?</span>
           </h2>
-          
-          <div className="bg-white/5 backdrop-blur-lg rounded-2xl p-6 border border-white/10 overflow-hidden">
-            <table className="w-full">
-              <thead>
-                <tr className="bg-white/5">
-                  <th className="text-left py-4 px-6 text-white/80 font-semibold">Methode</th>
-                  <th className="text-center py-4 px-6 text-white/80 font-semibold">Dauerhaft</th>
-                  <th className="text-center py-4 px-6 text-white/80 font-semibold">Schmerz</th>
-                  <th className="text-right py-4 px-6 text-white/80 font-semibold">Langfristige Kosten</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="bg-green-500/10">
-                  <td className="py-4 px-6 text-white font-semibold">Laser-Haarentfernung</td>
-                  <td className="py-4 px-6 text-center text-green-400">✅ Permanent</td>
-                  <td className="py-4 px-6 text-center text-green-400">✅ Minimal</td>
-                  <td className="py-4 px-6 text-right text-green-400">✅ Einmalige Investition</td>
-                </tr>
-                <tr className="bg-white/[0.02]">
-                  <td className="py-4 px-6 text-white">Wachsen</td>
-                  <td className="py-4 px-6 text-center text-red-400">❌ Temporär</td>
-                  <td className="py-4 px-6 text-center text-red-400">❌ Hoch</td>
-                  <td className="py-4 px-6 text-right text-red-400">❌ Kontinuierlich</td>
-                </tr>
-                <tr className="bg-white/[0.02]">
-                  <td className="py-4 px-6 text-white">Epilieren</td>
-                  <td className="py-4 px-6 text-center text-red-400">❌ Temporär</td>
-                  <td className="py-4 px-6 text-center text-red-400">❌ Sehr hoch</td>
-                  <td className="py-4 px-6 text-right text-red-400">❌ Kontinuierlich</td>
-                </tr>
-                <tr className="bg-white/[0.02]">
-                  <td className="py-4 px-6 text-white">Rasieren</td>
-                  <td className="py-4 px-6 text-center text-red-400">❌ Temporär</td>
-                  <td className="py-4 px-6 text-center text-green-400">✅ Minimal</td>
-                  <td className="py-4 px-6 text-right text-red-400">❌ Täglich</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
 
           <div className="grid md:grid-cols-3 gap-6 mt-8">
             <div className="bg-gradient-to-br from-green-500/20 to-transparent rounded-xl p-6 border border-green-500/30">
               <Euro className="h-10 w-10 text-green-400 mb-4" />
               <h4 className="text-lg font-bold text-white mb-2">Kostenersparnis</h4>
               <p className="text-white/70 text-sm">
-                Langfristig günstiger als jahrelanges Rasieren, Wachsen oder Epilieren. 
-                Eine einmalige Investition in jahrelange Freiheit.
+                Eine einmalige Investition in jahrelange Freiheit statt
+                laufender Kosten für temporäre Methoden.
               </p>
             </div>
-            
+
             <div className="bg-gradient-to-br from-purple-500/20 to-transparent rounded-xl p-6 border border-purple-500/30">
               <Clock className="h-10 w-10 text-purple-400 mb-4" />
               <h4 className="text-lg font-bold text-white mb-2">Zeitersparnis</h4>
               <p className="text-white/70 text-sm">
-                Kein tägliches Rasieren mehr, keine wöchentlichen Waxing-Termine. 
+                Die tägliche Haarentfernung im Bad entfällt.
                 Gewinnen Sie wertvolle Zeit für sich zurück.
               </p>
             </div>
-            
+
             <div className="bg-gradient-to-br from-angel-500/20 to-transparent rounded-xl p-6 border border-angel-500/30">
               <Star className="h-10 w-10 text-angel-400 mb-4" />
               <h4 className="text-lg font-bold text-white mb-2">Lebensqualität</h4>

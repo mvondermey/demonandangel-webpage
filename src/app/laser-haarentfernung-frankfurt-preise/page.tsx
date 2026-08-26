@@ -130,61 +130,6 @@ export default function PreiseSeite() {
         </div>
       </section>
 
-      {/* Preisvergleich */}
-      <section className="py-16">
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="section-heading">Laser Haarentfernung vs. Alternativen</h2>
-            <p className="text-white/60 max-w-2xl mx-auto">
-              Warum sich Laser Haarentfernung langfristig lohnt
-            </p>
-          </div>
-          
-          <div className="card bg-gradient-to-br from-demon-600/10 to-angel-600/10">
-            <div className="overflow-x-auto">
-              <table className="w-full text-white/80">
-                <thead>
-                  <tr className="border-b border-white/20">
-                    <th className="text-left py-3">Methode</th>
-                    <th className="text-center py-3">Kosten pro Jahr</th>
-                    <th className="text-center py-3">Dauerhaftigkeit</th>
-                    <th className="text-center py-3">Schmerzhaft</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b border-white/10">
-                    <td className="py-3">Rasieren</td>
-                    <td className="text-center py-3">120€</td>
-                    <td className="text-center py-3">❌ Nein</td>
-                    <td className="text-center py-3">⚠️ Leicht</td>
-                  </tr>
-                  <tr className="border-b border-white/10">
-                    <td className="py-3">Wachsen</td>
-                    <td className="text-center py-3">480€</td>
-                    <td className="text-center py-3">❌ Nein</td>
-                    <td className="text-center py-3">✅ Stark</td>
-                  </tr>
-                  <tr className="border-b border-white/10">
-                    <td className="py-3">Creme</td>
-                    <td className="text-center py-3">180€</td>
-                    <td className="text-center py-3">❌ Nein</td>
-                    <td className="text-center py-3">⚠️ Leicht</td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 font-bold text-white">Laser</td>
-                    <td className="text-center py-3 font-bold text-green-400">240€</td>
-                    <td className="text-center py-3">✅ Ja</td>
-                    <td className="text-center py-3">❌ Nein</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="text-sm text-white/60 mt-4">
-              *Berechnung über 5 Jahre bei 4 Behandlungen im ersten Jahr
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* Warum unsere Preise fair sind */}
       <section className="py-16 bg-white/5">
