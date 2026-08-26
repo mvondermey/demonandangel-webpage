@@ -3,11 +3,12 @@ import { CheckCircle, Heart, Phone, Sparkles } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { PREIS } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-frauen',
-  title: 'Laser Haarentfernung Frauen Frankfurt ab 29€ | Beine, Bikini ✓',
-  description: 'Laser Haarentfernung Frauen Frankfurt ⭐ Beine ab 89€ ⭐ Achseln 59€ ⭐ Bikini 54€. Schmerzfrei, alle Hauttypen. ☎ 015238228127',
+  title: `Laser Haarentfernung Frauen Frankfurt ab ${PREIS.oberlippe}€ | Beine, Bikini ✓`,
+  description: `Laser Haarentfernung Frauen Frankfurt ⭐ Beine ab ${PREIS.unterschenkel}€ ⭐ Achseln ${PREIS.achseln}€ ⭐ Bikini ${PREIS.bikini}€. Schmerzfrei, alle Hauttypen. ☎ 015238228127`,
   keywords: ['laser haarentfernung frauen frankfurt', 'beine lasern frankfurt', 'achseln laser haarentfernung', 'bikinizone lasern frankfurt', 'dauerhafte haarentfernung frauen'],
   openGraph: {
     title: 'Laser Haarentfernung für Frauen Frankfurt | Demon (And) Angel',

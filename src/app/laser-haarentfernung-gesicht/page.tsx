@@ -1,14 +1,14 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { CheckCircle, Phone } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { PREIS } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-gesicht',
-  title: 'Laser Haarentfernung Gesicht Frankfurt ab 29€ | Oberlippe, Kinn ✓',
-  description: 'Laser Haarentfernung Gesicht Frankfurt ⭐ Oberlippe 29€ ⭐ Kinn 30€ ⭐ Gesicht komplett 99€. Schmerzfrei, dauerhaft. ☎ 015238228127',
+  title: `Laser Haarentfernung Gesicht Frankfurt ab ${PREIS.oberlippe}€ | Oberlippe, Kinn ✓`,
+  description: `Laser Haarentfernung Gesicht Frankfurt ⭐ Oberlippe ${PREIS.oberlippe}€ ⭐ Kinn ${PREIS.kinnOderKiefer}€ ⭐ Gesicht komplett ${PREIS.gesichtKomplett}€. Schmerzfrei, dauerhaft. ☎ 015238228127`,
   keywords: ['laser haarentfernung gesicht frankfurt', 'oberlippe lasern frankfurt', 'kinn haarentfernung laser', 'gesicht haare lasern', 'dauerhafte haarentfernung gesicht'],
   openGraph: {
     title: 'Laser Haarentfernung Gesicht Frankfurt | Demon (And) Angel',
@@ -61,7 +61,7 @@ export default function GesichtPage() {
         eyebrow="Praezise fuer sichtbare Zonen"
         title="Laser Haarentfernung im Gesicht"
         description="Oberlippe, Kinn, Wangen oder Koteletten behandeln wir besonders praezise, hautschonend und alltagstauglich in Frankfurt."
-        highlights={['Oberlippe ab 29 EUR', 'Kurze Behandlungszeiten', 'Fuer Frauen und Maenner']}
+        highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, 'Kurze Behandlungszeiten', 'Fuer Frauen und Maenner']}
         primaryAction={{ label: 'Gesicht behandeln lassen', href: 'tel:+4915238228127', kind: 'phone' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
       />
@@ -159,7 +159,6 @@ export default function GesichtPage() {
           </div>
         </div>
       </section>
-
 
       {/* Vorteile */}
       <section className="py-16 bg-white/5">

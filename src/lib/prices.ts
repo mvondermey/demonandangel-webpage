@@ -38,12 +38,8 @@ export const PREIS = {
 /** Guenstigste Einzelzone — Grundlage des "ab 29 €"-Claims. */
 export const MIN_PREIS = PREIS.oberlippe
 
-/** Abgeleitete Kombi-Preise (immer Summe der Einzelzonen, nie eigene Zahl). */
-export const KOMBI = {
-  beineKomplett: PREIS.unterschenkel + PREIS.oberschenkel, // 178
-  rueckenKomplett: PREIS.untererRuecken + PREIS.obererRuecken, // 138
-  armeKomplett: PREIS.oberarme + PREIS.unterarme, // 138
-} as const
+// Bewusst KEINE Kombi-Preise (CEO 26.08.: "weglassen") — kommuniziert werden
+// ausschließlich Einzelzonen; Kombis rechnet Anja individuell im Gespräch.
 
 export const eur = (betrag: number): string => `${betrag} €`
 
@@ -114,7 +110,7 @@ export const kategorien: PreisKategorie[] = [
       { zone: 'Bikini', preis: eur(PREIS.bikini) },
       { zone: 'Intimzone', preis: eur(PREIS.intimzone) },
       { zone: 'Po-Falte', preis: eur(PREIS.poFalte) },
-      { zone: 'Gesäss', preis: eur(PREIS.gesaess) },
+      { zone: 'Gesäß', preis: eur(PREIS.gesaess) },
     ],
   },
 ]

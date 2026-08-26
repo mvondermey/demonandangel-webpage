@@ -69,7 +69,7 @@ export default function PreisePage() {
         eyebrow="Transparente Preise ohne versteckte Kosten"
         title="Preise fuer Laser Haarentfernung in Frankfurt"
         description="Alle Preise verstehen sich pro Behandlung. Sie sehen direkt, welche Zonen moeglich sind und mit welchen Investitionen Sie realistisch rechnen koennen."
-        highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, `Ganzkoerper ${PREIS.ganzkoerper} EUR`, 'Kostenlose Erstberatung']}
+        highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, `Ganzkoerper ${PREIS.ganzkoerper} EUR`, 'Erstberatung inklusive']}
         primaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
         secondaryAction={{ label: 'Termin buchen', href: '/kontakt' }}
         align="center"

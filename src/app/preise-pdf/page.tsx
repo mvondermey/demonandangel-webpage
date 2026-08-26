@@ -52,7 +52,12 @@ export default function PreisePdfPage() {
                 {kategorie.zonen.map((item, index) => (
                   <tr key={item.zone} className={index % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                     <td className="border border-gray-300 px-4 py-2">{item.zone}</td>
-                    <td className="border border-gray-300 px-4 py-2 text-right font-semibold">{item.preis}</td>
+                    <td className="border border-gray-300 px-4 py-2 text-right font-semibold">
+                      {item.altPreis && (
+                        <span className="text-gray-400 line-through font-normal mr-2">{item.altPreis}</span>
+                      )}
+                      {item.preis}
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -76,7 +81,7 @@ export default function PreisePdfPage() {
         {/* Contact */}
         <div className="text-center mt-12">
           <h3 className="text-lg font-bold mb-4">Kontakt & Terminvereinbarung</h3>
-          <p className="text-gray-600 mb-2">Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin</p>
+          <p className="text-gray-600 mb-2">Vereinbaren Sie jetzt Ihren Beratungstermin — bei Buchung einer Behandlung ist die Erstberatung inklusive</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:+4915238228127" className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
               <Phone className="h-5 w-5" />

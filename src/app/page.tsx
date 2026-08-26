@@ -9,8 +9,8 @@ import { PREIS } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',
-  title: 'Laser Haarentfernung Frankfurt ab 29€ | Schmerzfrei & Dauerhaft ✓',
-  description: 'Laser Haarentfernung Frankfurt ⭐ ab 29€ ⭐ Schmerzfrei mit 3-Wellenlängen-Diodenlaser. NiSV-zertifiziert, für alle Hauttypen. Ganzkörper nur 199€. ☎ Jetzt Termin: 015238228127',
+  title: `Laser Haarentfernung Frankfurt ab ${PREIS.oberlippe}€ | Schmerzfrei & Dauerhaft ✓`,
+  description: `Laser Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ Schmerzfrei mit 3-Wellenlängen-Diodenlaser. NiSV-zertifiziert, für alle Hauttypen. Ganzkörper nur ${PREIS.ganzkoerper}€. ☎ Jetzt Termin: 015238228127`,
 })
 
 const vorteile = [
@@ -617,8 +617,8 @@ export default function Home() {
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Wir bieten transparente und faire Preise ohne versteckte Kosten. Kleine Bereiche wie die
-              Oberlippe beginnen bei nur {PREIS.oberlippe}€ pro Behandlung. Größere Flächen wie Rücken oder Beine
-              sind ab {PREIS.untererRuecken}€ pro Zone erhältlich. Unser beliebtes Ganzkörper-Paket ist aktuell im Aktionsangebot
+              Oberlippe beginnen bei nur {PREIS.oberlippe}€ pro Behandlung. Größere Flächen kosten je Zone
+              zwischen {PREIS.untererRuecken}€ (Rücken) und {PREIS.unterschenkel}€ (Beine). Unser beliebtes Ganzkörper-Paket ist aktuell im Aktionsangebot
               für nur {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€) verfügbar.
             </p>
 
@@ -738,7 +738,7 @@ export default function Home() {
               <h3 className="text-lg font-semibold text-white mb-3">Was kostet eine Laser-Haarentfernung in Frankfurt?</h3>
               <p className="text-white/70 leading-relaxed">
                 Die Kosten hängen von der Körperregion ab. Kleine Bereiche wie die Oberlippe beginnen bei {PREIS.oberlippe}€,
-                während größere Flächen wie der Rücken oder die Beine ab {PREIS.untererRuecken}€ pro Zone kosten. Unser beliebtes
+                größere Flächen kosten je Zone zwischen {PREIS.untererRuecken}€ (Rücken) und {PREIS.unterschenkel}€ (Beine). Unser beliebtes
                 Ganzkörper-Paket ist aktuell für nur {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€) erhältlich.
                 <Link href="/preise" className="text-purple-400 hover:text-purple-300 ml-1">Hier geht es zur vollständigen Preisliste.</Link>
               </p>

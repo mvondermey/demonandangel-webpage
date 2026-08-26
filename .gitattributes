@@ -1,0 +1,6 @@
+# Einheitliche Zeilenenden: Quellcode immer LF (verhindert CRLF/LF-Diff-Rauschen
+# zwischen Windows-Edits ueber Z:\ und dem Linux-Repo). Eingefuehrt 26.08.2026.
+src/** text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.sh text eol=lf

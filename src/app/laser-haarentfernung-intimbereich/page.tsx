@@ -1,14 +1,14 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { CheckCircle, Phone } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { PREIS } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-intimbereich',
-  title: 'Laser Haarentfernung Intimbereich Frankfurt ab 37€ | Diskret ✓',
-  description: 'Laser Haarentfernung Intimbereich Frankfurt ⭐ Bikini 54€ ⭐ Intimzone 54€ ⭐ Po-Falte 37€. Besonders diskret und schonend. ☎ 015238228127',
+  title: `Laser Haarentfernung Intimbereich Frankfurt ab ${PREIS.poFalte}€ | Diskret ✓`,
+  description: `Laser Haarentfernung Intimbereich Frankfurt ⭐ Bikini ${PREIS.bikini}€ ⭐ Intimzone ${PREIS.intimzone}€ ⭐ Po-Falte ${PREIS.poFalte}€. Besonders diskret und schonend. ☎ 015238228127`,
   keywords: ['laser haarentfernung intimbereich frankfurt', 'bikinizone lasern frankfurt', 'intimbereich laser frankfurt', 'intim lasern frankfurt'],
   openGraph: {
     title: 'Laser Haarentfernung Intimbereich Frankfurt | Demon (And) Angel',
@@ -22,7 +22,7 @@ const vorteile = [
   'Weibliche/männliche Behandlungsperson wählbar',
   'Schmerzfrei mit fortschrittlicher Kühltechnologie',
   'Keine eingewachsenen Haare mehr',
-  'Keine Hautirritationen wie beim Rasieren',
+  'Keine Hautirritationen mehr',
   'Bis zu 95% permanente Haarreduktion',
   'Hygienisch und besonders hautschonend',
   'Behandlung auch bei empfindlicher Haut möglich',
@@ -182,7 +182,7 @@ export default function IntimbereichPage() {
       </section>
 
       {/* Ablauf */}
-      <section className="py-16 bg-white/5">
+      <section className="py-16">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Diskreter Behandlungsablauf</h2>
@@ -211,7 +211,7 @@ export default function IntimbereichPage() {
       </section>
 
       {/* FAQs */}
-      <section className="py-16">
+      <section className="py-16 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Häufige Fragen</h2>

@@ -70,13 +70,6 @@ const vergleiche = [
     ergebnis: '80% dauerhaft',
     komfort: '⭐⭐',
   },
-  {
-    methode: 'Wachsen/Epilieren',
-    schmerz: 'Stark',
-    kuehlung: 'Keine Kühlung',
-    ergebnis: '2-4 Wochen',
-    komfort: '⭐',
-  },
 ]
 
 export default function SchmerzfreiPage() {

@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { CheckCircle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
@@ -20,7 +19,7 @@ export default function PreiseSeite() {
         eyebrow="Preisueberblick fuer Frankfurt"
         title="Laser Haarentfernung Frankfurt Preise"
         description="Hier erhalten Sie eine schnelle Orientierung zu typischen Preisbereichen fuer kleine, mittlere und grosse Zonen sowie zu den Faktoren hinter fairen Behandlungen."
-        highlights={[`Kleine Zonen ab ${MIN_PREIS} EUR`, 'Keine versteckten Kosten', 'Kostenlose Erstberatung']}
+        highlights={[`Kleine Zonen ab ${MIN_PREIS} EUR`, 'Keine versteckten Kosten', 'Erstberatung inklusive']}
         primaryAction={{ label: 'Zur vollstaendigen Preisliste', href: '/preise' }}
         secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
       />
@@ -46,8 +45,8 @@ export default function PreiseSeite() {
                 <span className="text-purple-400 font-bold ml-2">ab {PREIS.bikini}€ pro Sitzung</span>
               </p>
               <p className="text-lg">
-                <strong className="text-white">Große Zonen</strong> (z.B. Beine, Rücken):
-                <span className="text-purple-400 font-bold ml-2">ab {PREIS.untererRuecken}€ pro Sitzung</span>
+                <strong className="text-white">Große Zonen</strong> (Rücken je {PREIS.untererRuecken}€, Beine je {PREIS.unterschenkel}€):
+                <span className="text-purple-400 font-bold ml-2">pro Zone und Sitzung</span>
               </p>
               <div className="pt-6 border-t border-white/10">
                 <p className="text-white/60">
@@ -130,9 +129,8 @@ export default function PreiseSeite() {
         </div>
       </section>
 
-
       {/* Warum unsere Preise fair sind */}
-      <section className="py-16 bg-white/5">
+      <section className="py-16">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Warum unsere Preise fair sind</h2>
@@ -157,7 +155,7 @@ export default function PreiseSeite() {
       </section>
 
       {/* Zusatzleistungen */}
-      <section className="py-16">
+      <section className="py-16 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Im Preis enthalten</h2>

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Phone, CheckCircle, Shield, Clock, Zap, Star, ArrowRight, AlertCircle, Calendar, Euro, Sparkles, Heart, MapPin, Users, Ban, CreditCard, Train, MessageCircle } from 'lucide-react'
+import { CheckCircle, Shield, Clock, Zap, Star, ArrowRight, AlertCircle, Calendar, Euro, Sparkles, Heart, MapPin, Users, Ban, CreditCard, Train, MessageCircle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
@@ -127,9 +127,9 @@ const serviceSchema = {
     priceSpecification: {
       '@type': 'PriceSpecification',
       priceCurrency: 'EUR',
-      price: '29',
-      minPrice: '29',
-      maxPrice: '249'
+      price: String(PREIS.oberlippe),
+      minPrice: String(PREIS.oberlippe),
+      maxPrice: String(PREIS.ganzkoerper)
     }
   }
 }
@@ -204,7 +204,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
         eyebrow="Hauptseite fuer lokale Suche"
         title="Dauerhafte Haarentfernung in Frankfurt"
         description="Professionelle Laser-Haarentfernung mit moderner 3-Wellenlaengen-Diodenlaser-Technologie. Schonend, diskret und fuer Frauen und Maenner geeignet."
-        highlights={['NiSV-zertifiziert', 'Ab 29 EUR', 'Fuer alle Hauttypen']}
+        highlights={['NiSV-zertifiziert', `Ab ${PREIS.oberlippe} EUR`, 'Fuer alle Hauttypen']}
         primaryAction={{ label: 'Kostenlose Beratung', href: 'https://wa.me/4915238228127', kind: 'whatsapp' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
         align="center"
@@ -598,14 +598,14 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
         </div>
       </section>
 
-      {/* Kostenvergleich & Zeitersparnis */}
+      {/* Warum Laser */}
       <section className="py-20 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">
             <span className="gradient-text">Warum Laser-Haarentfernung?</span>
           </h2>
 
-          <div className="grid md:grid-cols-3 gap-6 mt-8">
+          <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-gradient-to-br from-green-500/20 to-transparent rounded-xl p-6 border border-green-500/30">
               <Euro className="h-10 w-10 text-green-400 mb-4" />
               <h4 className="text-lg font-bold text-white mb-2">Kostenersparnis</h4>
@@ -745,10 +745,10 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <div>
                 <h4 className="font-semibold text-white mb-2">Für Damen</h4>
                 <ul className="space-y-1 text-white/70 text-sm">
-                  <li>• Bikinizone (klassisch)</li>
-                  <li>• Brazilian (komplett)</li>
-                  <li>• Hollywood (komplett)</li>
-                  <li>• Schamlippen</li>
+                  <li>• Bikini</li>
+                  <li>• Intimzone</li>
+                  <li>• Po-Falte</li>
+                  <li>• Gesäß</li>
                 </ul>
               </div>
               <div>

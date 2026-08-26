@@ -3,6 +3,7 @@
 import { useState, useCallback, useEffect } from 'react'
 import Link from 'next/link'
 import { Clock3, MapPin, MessageCircle, Phone } from 'lucide-react'
+import { MIN_PREIS } from '@/lib/prices'
 
 const navigation = [
   { name: 'Start', href: '/' },
@@ -54,7 +55,7 @@ export default function Header() {
             </div>
             <div className="flex items-center gap-3">
               <Link href="/preise" className="page-support-link">
-                Preise ab 29 EUR
+                Preise ab {MIN_PREIS} EUR
               </Link>
               <Link href="/bewertungen" className="page-support-link">
                 5.0 Google Bewertungen
