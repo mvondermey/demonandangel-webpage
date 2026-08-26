@@ -4,7 +4,7 @@ import { CheckCircle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { PREIS, MIN_PREIS, KOMBI } from '@/lib/prices'
+import { PREIS, MIN_PREIS } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-frankfurt-preise',
@@ -95,8 +95,8 @@ export default function PreiseSeite() {
                   <span className="text-purple-400 font-bold">{PREIS.bikini}€</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Beine (komplett)</span>
-                  <span className="text-purple-400 font-bold">{KOMBI.beineKomplett}€</span>
+                  <span>Beine (Ober-/Unterschenkel)</span>
+                  <span className="text-purple-400 font-bold">je {PREIS.unterschenkel}€</span>
                 </div>
               </div>
             </div>
@@ -117,8 +117,8 @@ export default function PreiseSeite() {
                   <span className="text-purple-400 font-bold">{PREIS.brust}€</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Rücken (komplett)</span>
-                  <span className="text-purple-400 font-bold">{KOMBI.rueckenKomplett}€</span>
+                  <span>Rücken (oben/unten)</span>
+                  <span className="text-purple-400 font-bold">je {PREIS.obererRuecken}€</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Bauch</span>

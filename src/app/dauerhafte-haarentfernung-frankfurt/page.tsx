@@ -5,7 +5,7 @@ import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
-import { PREIS, KOMBI, eur } from '@/lib/prices'
+import { PREIS, eur } from '@/lib/prices'
 
 // Contraindications
 const contraindications = [
@@ -162,7 +162,7 @@ const behandlungsZonen = [
   { zone: 'Oberlippe', preis: eur(PREIS.oberlippe) },
   { zone: 'Achseln', preis: eur(PREIS.achseln) },
   { zone: 'Bikini', preis: eur(PREIS.bikini) },
-  { zone: 'Beine komplett', preis: eur(KOMBI.beineKomplett) },
+  { zone: 'Beine (je Zone)', preis: eur(PREIS.unterschenkel) },
   { zone: 'Ganzkörper', preis: eur(PREIS.ganzkoerper), altPreis: eur(PREIS.ganzkoerperAlt), aktion: true },
 ]
 

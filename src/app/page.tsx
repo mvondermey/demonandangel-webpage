@@ -5,7 +5,7 @@ import HeroGallery from '@/components/HeroGallery'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
-import { PREIS, KOMBI } from '@/lib/prices'
+import { PREIS } from '@/lib/prices'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',
