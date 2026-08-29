@@ -7,7 +7,7 @@ import { createPageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/wohlfuehlen',
-  title: 'Dauerhafte Haarentfernung - Fühle dich wohl | Demon (And) Angel',
+  title: 'Dauerhafte Haarentfernung - Fühle dich wohl',
   description: 'Lust auf ein unbeschwertes Körpergefühl, ohne Haare und ohne viel Zeitaufwand? Wir bieten diskrete Ganzkörper-Behandlungen für Mann und Frau.',
   keywords: ['Haarentfernung', 'Körpergefühl', 'Ganzkörper', 'diskret', 'wohlfühlen'],
   openGraph: {

@@ -6,7 +6,7 @@ import { createPageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/technologie',
-  title: 'Diodenlaser 3-Wellenlängen-Technologie | Demon (And) Angel',
+  title: 'Diodenlaser 3-Wellenlängen-Technologie',
   description: 'Entdecken Sie die Vorteile der dauerhaften Haarentfernung durch den Diodenlaser 3 in 1 – eine moderne, effiziente und hautschonende Methode.',
   keywords: ['Diodenlaser', '3-Wellenlängen', 'Alexandrit-Laser', 'Yag-Laser', 'Haarentfernungstechnologie'],
   openGraph: {
