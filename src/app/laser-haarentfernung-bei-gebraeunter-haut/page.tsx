@@ -11,16 +11,22 @@ export const metadata: Metadata = createPageMetadata({
   keywords: ['laser haarentfernung gebräunte haut', 'haarentfernung nach urlaub', 'laser nach sonnenbad', 'gebräunt lasern'],
 })
 
+const whatsappHref =
+  'https://wa.me/4915238228127?text=' +
+  encodeURIComponent(
+    'Hallo, ich möchte wissen, ob meine Haut aktuell für die Laser-Behandlung geeignet ist. Hauttyp / Bräune: … Wunschtermin: …'
+  )
+
 export default function GebraeunteHautSeite() {
   return (
     <>
       <MarketingHero
         eyebrow="Wichtige Sicherheitsfrage"
-        title="Laser Haarentfernung bei gebraeunter Haut"
-        description="Frische Braeune erhoeht das Risiko fuer Hautreaktionen. Hier sehen Sie, welche Wartezeiten sinnvoll sind und worauf Sie vor und nach dem Urlaub achten sollten."
-        highlights={['Keine Behandlung bei frischer Braeune', 'Klare Wartezeiten', 'Ehrliche Einschaetzung']}
-        primaryAction={{ label: 'Haut jetzt einschaetzen lassen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
+        title="Laser Haarentfernung bei gebräunter Haut"
+        description="Frische Bräune erhöht das Risiko für Verbrennungen und Pigmentstörungen. Hier sehen Sie, welche Wartezeiten gelten, warum der Hauttyp dabei entscheidet und wie Sie Ihre Haut vorab kostenlos einschätzen lassen."
+        highlights={['Keine Behandlung bei frischer Bräune', 'Klare Wartezeiten: 4 Wochen vorher, 2 Wochen nachher', 'Alle Hauttypen — ehrliche Einschätzung vorab']}
+        primaryAction={{ label: 'Haut kostenlos einschätzen lassen', href: whatsappHref, kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: 'tel:+4915238228127', kind: 'phone' }}
       />
 
       {/* Hauptantwort */}
@@ -400,10 +406,10 @@ export default function GebraeunteHautSeite() {
       </section>
 
       <PageCTA
-        title="Fragen zu Ihrer Haut?"
-        description="Wenn Sie unsicher sind, ob Ihre Haut aktuell fuer die Behandlung geeignet ist, beraten wir Sie ehrlich und sagen Ihnen lieber einmal zu frueh ab als zu spaet."
-        primaryAction={{ label: 'Jetzt anrufen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
+        title="Unsicher, ob Ihre Haut gerade geeignet ist? Schicken Sie uns eine Nachricht."
+        description="Schreiben Sie uns kurz Ihren Hauttyp und ob Sie zuletzt in der Sonne waren — Sie bekommen eine ehrliche Einschätzung und, wenn es passt, gleich einen Terminvorschlag. Wenn es nicht passt, sagen wir Ihnen das genauso deutlich und nennen den frühesten sinnvollen Zeitpunkt."
+        primaryAction={{ label: 'Haut per WhatsApp einschätzen lassen', href: whatsappHref, kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: 'tel:+4915238228127', kind: 'phone' }}
       />
     </>
   )

@@ -56,13 +56,23 @@ export default function PageCTA({
             )}
 
             {secondaryAction ? (
-              <Link
-                href={secondaryAction.href}
-                className="btn-secondary inline-flex items-center justify-center gap-2"
-              >
-                <ActionIcon kind={secondaryAction.kind} />
-                {secondaryAction.label}
-              </Link>
+              isInternalHref(secondaryAction.href) ? (
+                <Link
+                  href={secondaryAction.href}
+                  className="btn-secondary inline-flex items-center justify-center gap-2"
+                >
+                  <ActionIcon kind={secondaryAction.kind} />
+                  {secondaryAction.label}
+                </Link>
+              ) : (
+                <a
+                  href={secondaryAction.href}
+                  className="btn-secondary inline-flex items-center justify-center gap-2"
+                >
+                  <ActionIcon kind={secondaryAction.kind} />
+                  {secondaryAction.label}
+                </a>
+              )
             ) : null}
           </div>
         </div>
