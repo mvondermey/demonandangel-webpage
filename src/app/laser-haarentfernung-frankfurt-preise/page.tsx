@@ -7,9 +7,11 @@ import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS } from '@/lib/prices'
 
-// Diese Seite beantwortet die Kostenfrage ("Was kostet das insgesamt?").
+// Diese Seite beantwortet die Kostenfrage ("Was kostet das bei mir?").
 // Die kanonische Preisliste bleibt /preise — hier wird bewusst nicht die
-// vollstaendige Liste wiederholt, sondern die Rechnung dahinter erklaert.
+// vollstaendige Liste wiederholt, sondern erklaert, wovon der Preis abhaengt.
+// CEO-Entscheid 29.08.: KEINE Serien-Gesamtsummen auf der Seite — die Zahl
+// wurde nirgends nachgefragt und macht die Seite auf dem Handy unuebersichtlich.
 
 const SITZUNGEN_MIN = 4
 const SITZUNGEN_MAX = 6
@@ -17,7 +19,7 @@ const SITZUNGEN_MAX = 6
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-frankfurt-preise',
   title: `Was kostet Laser Haarentfernung in Frankfurt? Preise ab ${MIN_PREIS} €`,
-  description: `Was kostet Laser Haarentfernung in Frankfurt wirklich? Einzelsitzung ab ${MIN_PREIS} €, Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €. Mit Rechenbeispiel für die komplette Behandlungsserie — keine versteckten Kosten.`,
+  description: `Was kostet Laser Haarentfernung in Frankfurt? Einzelsitzung ab ${MIN_PREIS} €, Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €, Erstberatung kostenlos. Alle Preise pro Behandlung, keine versteckten Kosten.`,
   keywords: [
     'laser haarentfernung frankfurt preise',
     'laser haarentfernung kosten',
@@ -33,19 +35,6 @@ const breadcrumbSchema = createBreadcrumbSchema([
   { name: 'Preise', path: '/preise' },
   { name: 'Kosten Laser Haarentfernung Frankfurt', path: '/laser-haarentfernung-frankfurt-preise' },
 ])
-
-/** 1194 -> "1.194" — deutsche Tausendertrennung. */
-const eurZahl = (betrag: number): string => betrag.toLocaleString('de-DE')
-
-type SerienZeile = { zone: string; proSitzung: number }
-
-const serie: SerienZeile[] = [
-  { zone: 'Oberlippe', proSitzung: PREIS.oberlippe },
-  { zone: 'Achseln', proSitzung: PREIS.achseln },
-  { zone: 'Bikini', proSitzung: PREIS.bikini },
-  { zone: 'Unterschenkel', proSitzung: PREIS.unterschenkel },
-  { zone: 'Ganzkörper (Aktion)', proSitzung: PREIS.ganzkoerper },
-]
 
 const preisfaktoren = [
   {
@@ -72,8 +61,8 @@ const faqs = [
     a: `Bei uns beginnen die Einzelsitzungen bei ${MIN_PREIS} € (Oberlippe). Achseln kosten ${PREIS.achseln} €, Bikini ${PREIS.bikini} €, ein Unterschenkel ${PREIS.unterschenkel} €. Der Ganzkörper liegt aktuell im Aktionsangebot bei ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} € pro Behandlung. Alle Preise verstehen sich inklusive Mehrwertsteuer.`,
   },
   {
-    q: 'Was kostet die komplette Behandlung, also alle Sitzungen zusammen?',
-    a: `Rechnen Sie mit ${SITZUNGEN_MIN} bis ${SITZUNGEN_MAX} Sitzungen. Für die Achseln sind das ${eurZahl(PREIS.achseln * SITZUNGEN_MIN)} € bis ${eurZahl(PREIS.achseln * SITZUNGEN_MAX)} €, für den Ganzkörper zum Aktionspreis ${eurZahl(PREIS.ganzkoerper * SITZUNGEN_MIN)} € bis ${eurZahl(PREIS.ganzkoerper * SITZUNGEN_MAX)} €. Wir nennen diese Zahl bewusst offen: Laser-Haarentfernung ist eine Serie, und wer nur den Sitzungspreis vergleicht, vergleicht die falsche Zahl.`,
+    q: 'Wie viele Sitzungen brauche ich?',
+    a: `In der Regel ${SITZUNGEN_MIN} bis ${SITZUNGEN_MAX} Sitzungen im Abstand von 4–8 Wochen. Die genaue Zahl hängt von Haar- und Hauttyp ab. Was das für Ihre Zone bedeutet, rechnen wir in der kostenlosen Erstberatung offen mit Ihnen durch — bevor Sie sich entscheiden.`,
   },
   {
     q: 'Kostet die Erstberatung etwas?',
@@ -123,9 +112,9 @@ export default function PreiseSeite() {
       />
 
       <MarketingHero
-        eyebrow="Kosten transparent gerechnet"
+        eyebrow="Preise ohne versteckte Kosten"
         title="Was kostet Laser Haarentfernung in Frankfurt?"
-        description={`Die kurze Antwort: Eine Einzelsitzung beginnt bei ${MIN_PREIS} €, der Ganzkörper liegt im Aktionsangebot bei ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €. Entscheidend ist aber nicht der Sitzungspreis, sondern die komplette Serie — und die rechnen wir Ihnen hier offen vor.`}
+        description={`Die kurze Antwort: Eine Einzelsitzung beginnt bei ${MIN_PREIS} €, der Ganzkörper liegt im Aktionsangebot bei ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €. Was für Ihre Zone sinnvoll ist und wie viele Sitzungen Sie brauchen, sagen wir Ihnen vorher — kostenlos und ehrlich.`}
         highlights={[
           `Einzelsitzung ab ${MIN_PREIS} €`,
           `Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €`,
@@ -176,68 +165,16 @@ export default function PreiseSeite() {
               <p>
                 Alle Preise verstehen sich pro Behandlung und inklusive Mehrwertsteuer. Es gibt
                 keine Aufnahmegebühr, keine Mitgliedschaft und keine Vertragsbindung — Sie zahlen
-                Sitzung für Sitzung.
+                Sitzung für Sitzung. Was das für Ihre Zone insgesamt bedeutet, rechnen wir in der
+                kostenlosen Erstberatung offen mit Ihnen durch.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Was die komplette Serie kostet */}
-      <section className="py-16 bg-white/5">
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="section-heading">Was eine komplette Serie kostet</h2>
-            <p className="text-white/60 max-w-2xl mx-auto">
-              Der Sitzungspreis allein sagt wenig. Entscheidend ist, was am Ende der Serie steht —
-              hier steht diese Zahl.
-            </p>
-          </div>
-
-          <div className="overflow-x-auto rounded-xl border border-white/10">
-            <table className="w-full min-w-[520px]">
-              <thead>
-                <tr className="bg-white/5">
-                  <th className="text-left py-4 px-6 text-white/80 font-semibold">Zone</th>
-                  <th className="text-right py-4 px-6 text-white/80 font-semibold">pro Sitzung</th>
-                  <th className="text-right py-4 px-6 text-white/80 font-semibold">
-                    {SITZUNGEN_MIN} Sitzungen
-                  </th>
-                  <th className="text-right py-4 px-6 text-white/80 font-semibold">
-                    {SITZUNGEN_MAX} Sitzungen
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {serie.map((zeile, index) => (
-                  <tr key={zeile.zone} className={index % 2 === 0 ? 'bg-white/[0.02]' : ''}>
-                    <td className="py-4 px-6 text-white">{zeile.zone}</td>
-                    <td className="py-4 px-6 text-right text-purple-400 font-bold">
-                      {zeile.proSitzung} €
-                    </td>
-                    <td className="py-4 px-6 text-right text-white/80">
-                      {eurZahl(zeile.proSitzung * SITZUNGEN_MIN)} €
-                    </td>
-                    <td className="py-4 px-6 text-right text-white/80">
-                      {eurZahl(zeile.proSitzung * SITZUNGEN_MAX)} €
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          <p className="text-white/60 mt-6">
-            Rechenbeispiel auf Basis unserer Einzelpreise. Wie viele Sitzungen Sie tatsächlich
-            brauchen, hängt von Haar- und Hauttyp ab — deshalb steht hier eine Spanne und keine
-            Festsumme. Eine ehrliche Einschätzung für Ihren Fall bekommen Sie in der kostenlosen
-            Erstberatung, bevor Sie sich entscheiden.
-          </p>
-        </div>
-      </section>
-
       {/* Preise nach Körperzonen */}
-      <section className="py-16">
+      <section className="py-16 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Die häufigsten Zonen im Überblick</h2>
@@ -291,7 +228,7 @@ export default function PreiseSeite() {
       </section>
 
       {/* Wovon der Preis abhängt */}
-      <section className="py-16 bg-white/5">
+      <section className="py-16">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Wovon der Preis abhängt</h2>
@@ -312,7 +249,7 @@ export default function PreiseSeite() {
       </section>
 
       {/* Im Preis enthalten */}
-      <section className="py-16">
+      <section className="py-16 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Im Preis enthalten</h2>
@@ -364,7 +301,7 @@ export default function PreiseSeite() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 bg-white/5">
+      <section className="py-16">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Häufige Fragen zu den Kosten</h2>
