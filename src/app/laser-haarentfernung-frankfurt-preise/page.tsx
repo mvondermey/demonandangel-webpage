@@ -96,7 +96,7 @@ const faqSchema = {
   })),
 }
 
-const WA_TEXT = 'Hallo, ich habe eine Frage zu den Preisen. Zone: … Wunschtermin: …'
+const WA_TEXT = 'Hallo! Ich möchte gern wissen, was die Behandlung in meinem Fall kosten würde.'
 const whatsappHref = waHref(WA_TEXT)
 
 export default function PreiseSeite() {

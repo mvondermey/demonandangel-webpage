@@ -7,7 +7,7 @@ import { createBreadcrumbSchema, createOfferCatalogSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS, kategorien } from '@/lib/prices'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo, ich habe eine Frage zu den Preisen. Zone: … Wunschtermin: …'
+const WA_TEXT = 'Hallo! Ich möchte gern wissen, was meine Behandlung kosten würde.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/preise',

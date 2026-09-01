@@ -5,7 +5,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo, ich möchte einen Termin vereinbaren. Zone: … Wunschtermin: …'
+const WA_TEXT = 'Hallo! Ich möchte gern einen Termin bei Demon (and) Angel vereinbaren.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/why-demonandangel',

@@ -6,7 +6,7 @@ import { createPageMetadata } from '@/lib/seo'
 import { PREIS } from '@/lib/prices'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo, ich interessiere mich für Laser-Haarentfernung im Gesicht. Zone: … Wunschtermin: …'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Laser-Haarentfernung im Gesicht.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-gesicht',

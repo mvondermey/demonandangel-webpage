@@ -4,7 +4,7 @@ import MarketingHero from '@/components/MarketingHero'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo, ich möchte einen Termin vereinbaren. Zone: … Wunschtermin: …'
+const WA_TEXT = 'Hallo! Ich möchte gern einen Termin vereinbaren.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/kontakt',

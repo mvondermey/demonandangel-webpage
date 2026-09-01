@@ -113,6 +113,12 @@ export default function MarketingHero({
             ) : null}
           </div>
 
+          {primaryAction.kind === 'whatsapp' ? (
+            <p className={`mt-3 text-sm text-white/60 ${isCentered ? 'text-center' : ''}`}>
+              Kostenlos &amp; unverbindlich – wir antworten persönlich.
+            </p>
+          ) : null}
+
           {supportingLinks.length > 0 ? (
             <div className={`mt-6 flex flex-wrap gap-3 text-sm ${isCentered ? 'justify-center' : ''}`}>
               {supportingLinks.map((link) => (

@@ -5,7 +5,7 @@ import { Phone, Download, ArrowLeft } from 'lucide-react'
 import { kategorien } from '@/lib/prices'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo, ich habe eine Frage zu den Preisen. Zone: … Wunschtermin: …'
+const WA_TEXT = 'Hallo! Ich habe Ihre Preisliste gesehen und hätte eine Frage dazu.'
 
 
 export default function PreisePdfPage() {

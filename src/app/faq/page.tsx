@@ -6,7 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo, ich habe noch eine Frage zur Laser-Haarentfernung: …'
+const WA_TEXT = 'Hallo! Ich habe eine Frage, die im FAQ nicht beantwortet wurde.'
 
 // FAQ Schema for SEO
 const faqSchema = {

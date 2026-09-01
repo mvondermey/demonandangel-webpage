@@ -6,7 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo, ich habe die Galerie gesehen und möchte einen Termin. Zone: … Wunschtermin: …'
+const WA_TEXT = 'Hallo! Ich habe mir Ihr Studio online angesehen und möchte gern einen Termin vereinbaren.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/galerie',

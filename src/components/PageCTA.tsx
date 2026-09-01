@@ -83,6 +83,12 @@ export default function PageCTA({
             ) : null}
           </div>
 
+          {primaryAction.kind === 'whatsapp' ? (
+            <p className="mt-3 text-sm text-white/60">
+              Kostenlos &amp; unverbindlich – wir antworten persönlich.
+            </p>
+          ) : null}
+
           {supportingLinks.length > 0 ? (
             <div className="mt-6 flex flex-wrap justify-center gap-3 text-sm">
               {supportingLinks.map((link) => (
