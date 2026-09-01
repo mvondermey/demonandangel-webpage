@@ -8,7 +8,7 @@ import GoogleReviews from '@/components/GoogleReviews'
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEW_WRITE_URL } from '@/lib/reviews'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich habe Ihre Bewertungen gelesen und möchte gern einen Termin vereinbaren.'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Die Bewertungen haben mich überzeugt.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/bewertungen',

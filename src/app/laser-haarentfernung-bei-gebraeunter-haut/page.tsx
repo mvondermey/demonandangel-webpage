@@ -13,7 +13,7 @@ export const metadata: Metadata = createPageMetadata({
 })
 
 const WA_TEXT =
-  'Hallo! Ich möchte gern wissen, ob meine Haut aktuell für eine Behandlung geeignet ist.'
+  'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Ist meine Haut aktuell dafür geeignet?'
 const whatsappHref = waHref(WA_TEXT)
 
 export default function GebraeunteHautSeite() {

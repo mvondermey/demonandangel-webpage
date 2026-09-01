@@ -8,7 +8,7 @@ import GoogleReviews from '@/components/GoogleReviews'
 import { PREIS } from '@/lib/prices'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für eine Laser-Haarentfernung und möchte gern einen Termin vereinbaren.'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',

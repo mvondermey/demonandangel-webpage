@@ -6,7 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich möchte gern wissen, wie schmerzarm die Behandlung wirklich ist.'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Wie schmerzarm ist die Behandlung bei Ihnen?'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/schmerzfreie-laser-haarentfernung',

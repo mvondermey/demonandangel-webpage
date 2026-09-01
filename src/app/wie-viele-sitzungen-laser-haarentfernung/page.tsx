@@ -6,7 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich möchte gern wissen, wie viele Sitzungen ich ungefähr brauche.'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Wie viele Sitzungen bräuchte ich ungefähr?'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/wie-viele-sitzungen-laser-haarentfernung',

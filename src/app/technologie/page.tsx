@@ -5,7 +5,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich habe eine Frage zu Ihrer Lasertechnologie.'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Vorab habe ich eine Frage zur Technologie.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/technologie',

@@ -13,7 +13,7 @@ export const WHATSAPP_NUMMER = '4915238228127'
 
 /** Standardtext fuer globale Elemente (Header, Footer, Sticky-Knopf). */
 export const WA_STANDARD =
-  'Hallo! Ich interessiere mich für eine Laser-Haarentfernung und hätte gern eine kostenlose Beratung.'
+  'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung.'
 
 /** Baut einen wa.me-Link mit vorbefuelltem Text. */
 export function waHref(text: string = WA_STANDARD) {

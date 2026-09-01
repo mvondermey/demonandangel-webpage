@@ -96,7 +96,7 @@ const faqSchema = {
   })),
 }
 
-const WA_TEXT = 'Hallo! Ich möchte gern wissen, was die Behandlung in meinem Fall kosten würde.'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Was würde das bei mir ungefähr kosten?'
 const whatsappHref = waHref(WA_TEXT)
 
 export default function PreiseSeite() {

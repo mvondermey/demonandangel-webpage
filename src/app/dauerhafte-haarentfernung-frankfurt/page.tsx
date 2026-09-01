@@ -8,7 +8,7 @@ import GoogleReviews from '@/components/GoogleReviews'
 import { PREIS, eur } from '@/lib/prices'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für dauerhafte Haarentfernung.'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung.'
 
 // Contraindications
 const contraindications = [

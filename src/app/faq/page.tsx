@@ -6,7 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich habe eine Frage, die im FAQ nicht beantwortet wurde.'
+const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Eine Frage ist für mich offen geblieben.'
 
 // FAQ Schema for SEO
 const faqSchema = {
