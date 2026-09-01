@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { CheckCircle, Heart, MessageCircle, Phone, Sparkles } from 'lucide-react'
+import { CheckCircle, Heart, MessageCircle, Sparkles } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'

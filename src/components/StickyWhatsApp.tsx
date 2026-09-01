@@ -1,7 +1,7 @@
 'use client'
 
 import { MessageCircle } from 'lucide-react'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { waHref } from '@/lib/kontakt'
 
 export default function StickyWhatsApp() {
   return (

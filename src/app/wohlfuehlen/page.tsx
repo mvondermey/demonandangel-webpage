@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { ArrowRight, MessageCircle, Phone, MapPin, Sparkles } from 'lucide-react'
+import { ArrowRight, MessageCircle, MapPin, Sparkles } from 'lucide-react'
 import Link from 'next/link'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'

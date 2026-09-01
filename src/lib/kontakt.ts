@@ -8,8 +8,7 @@
  */
 
 export const TELEFON_ANZEIGE = '015238228127'
-export const TELEFON_HREF = 'tel:+4915238228127'
-export const TEL_HREF = TELEFON_HREF
+export const TEL_HREF = 'tel:+4915238228127'
 export const WHATSAPP_NUMMER = '4915238228127'
 
 /** Standardtext fuer globale Elemente (Header, Footer, Sticky-Knopf). */
