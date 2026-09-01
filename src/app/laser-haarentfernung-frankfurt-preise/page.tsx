@@ -6,6 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
 
 // Diese Seite beantwortet die Kostenfrage ("Was kostet das bei mir?").
 // Die kanonische Preisliste bleibt /preise — hier wird bewusst nicht die
@@ -95,9 +96,8 @@ const faqSchema = {
   })),
 }
 
-const whatsappHref =
-  'https://wa.me/4915238228127?text=' +
-  encodeURIComponent('Hallo, ich habe eine Frage zu den Preisen. Zone: … Wunschtermin: …')
+const WA_TEXT = 'Hallo, ich habe eine Frage zu den Preisen. Zone: … Wunschtermin: …'
+const whatsappHref = waHref(WA_TEXT)
 
 export default function PreiseSeite() {
   return (

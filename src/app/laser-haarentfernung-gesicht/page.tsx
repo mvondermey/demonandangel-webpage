@@ -1,9 +1,12 @@
 import type { Metadata } from 'next'
-import { CheckCircle, Phone } from 'lucide-react'
+import { CheckCircle, MessageCircle, Phone } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { PREIS } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich interessiere mich für Laser-Haarentfernung im Gesicht. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-gesicht',
@@ -62,8 +65,9 @@ export default function GesichtPage() {
         title="Laser Haarentfernung im Gesicht"
         description="Oberlippe, Kinn, Wangen oder Koteletten behandeln wir besonders praezise, hautschonend und alltagstauglich in Frankfurt."
         highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, 'Kurze Behandlungszeiten', 'Fuer Frauen und Maenner']}
-        primaryAction={{ label: 'Gesicht behandeln lassen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
 
       {/* Warum Gesichtslaser */}
@@ -93,9 +97,9 @@ export default function GesichtPage() {
               </p>
             </div>
             <div className="mt-8 text-center">
-              <a href="tel:+4915238228127" className="btn-primary inline-flex items-center gap-2">
-                <Phone className="h-5 w-5" />
-                Jetzt Beratung anfragen
+              <a href={waHref(WA_TEXT)} className="btn-primary inline-flex items-center gap-2">
+                <MessageCircle className="h-5 w-5" />
+                Beratung per WhatsApp
               </a>
             </div>
           </div>
@@ -250,8 +254,9 @@ export default function GesichtPage() {
       <PageCTA
         title="Bereit fuer ein haarfreies Gesicht?"
         description="Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin und erfahren Sie, welche Gesichtszone fuer Sie sinnvoll und hautschonend behandelbar ist."
-        primaryAction={{ label: 'Kostenlos beraten lassen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Alle Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Kostenlos beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Alle Preise ansehen', href: '/preise' }]}
       />
     </>
   )

@@ -1,9 +1,12 @@
 import type { Metadata } from 'next'
-import { CheckCircle, Heart, Phone, Sparkles } from 'lucide-react'
+import { CheckCircle, Heart, MessageCircle, Phone, Sparkles } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { PREIS } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich möchte einen Termin zur Laser-Haarentfernung (Frauen). Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-frauen',
@@ -33,9 +36,10 @@ export default function FrauenPage() {
         title="Laser Haarentfernung fuer Frauen"
         description="Seidig glatte Haut ohne taegliches Rasieren. Beine, Achseln, Bikinizone und weitere Zonen behandeln wir schonend und diskret in Frankfurt."
         highlights={['Weibliche Behandlerinnen', 'Sanfte Behandlung', 'Beine, Bikini, Achseln']}
-        primaryAction={{ label: 'Frauen-Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
+          { label: 'Preise', href: '/preise' },
           { label: 'Maenner', href: '/laser-haarentfernung-maenner' },
           { label: 'Kontakt', href: '/kontakt' },
         ]}
@@ -68,9 +72,9 @@ export default function FrauenPage() {
               </p>
             </div>
             <div className="mt-8 text-center">
-              <a href="tel:+4915238228127" className="btn-primary inline-flex items-center gap-2">
-                <Phone className="h-5 w-5" />
-                Jetzt Beratung anfragen
+              <a href={waHref(WA_TEXT)} className="btn-primary inline-flex items-center gap-2">
+                <MessageCircle className="h-5 w-5" />
+                Beratung per WhatsApp
               </a>
             </div>
           </div>
@@ -206,8 +210,9 @@ export default function FrauenPage() {
       <PageCTA
         title="Bereit fuer seidig glatte Haut?"
         description="Vereinbaren Sie jetzt Ihren Termin und erleben Sie, wie viel Alltag Sie mit dauerhaft glatter Haut sparen koennen."
-        primaryAction={{ label: 'Frauen-Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Alle Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Alle Preise ansehen', href: '/preise' }]}
       />
     </>
   )

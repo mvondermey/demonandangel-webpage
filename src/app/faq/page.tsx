@@ -4,6 +4,9 @@ import { ChevronDown } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich habe noch eine Frage zur Laser-Haarentfernung: …'
 
 // FAQ Schema for SEO
 const faqSchema = {
@@ -169,7 +172,7 @@ export default function FAQPage() {
         title="FAQ zur Laser Haarentfernung"
         description="Hier finden Sie die wichtigsten Antworten zu Behandlung, Vorbereitung, Preisen, Hauttypen und Nachsorge bei Demon (And) Angel in Frankfurt."
         highlights={['Kostenlose Erstberatung', 'Fragen zu Preisen', 'Antworten zur Nachsorge']}
-        primaryAction={{ label: 'WhatsApp schreiben', href: 'https://wa.me/4915238228127', kind: 'whatsapp' }}
+        primaryAction={{ label: 'WhatsApp schreiben', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
         supportingLinks={[
           { label: 'Preise', href: '/preise' },
@@ -203,7 +206,7 @@ export default function FAQPage() {
       <PageCTA
         title="Noch Fragen offen?"
         description="Wenn Ihre Frage hier noch nicht beantwortet wurde, klaeren wir sie gern persoenlich per WhatsApp, Telefon oder vor Ort in Frankfurt."
-        primaryAction={{ label: 'WhatsApp schreiben', href: 'https://wa.me/4915238228127', kind: 'whatsapp' }}
+        primaryAction={{ label: 'WhatsApp schreiben', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
       />
     </>

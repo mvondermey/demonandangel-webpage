@@ -6,6 +6,9 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
 import { PREIS, eur } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich interessiere mich für dauerhafte Haarentfernung. Zone: … Wunschtermin: …'
 
 // Contraindications
 const contraindications = [
@@ -205,7 +208,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
         title="Dauerhafte Haarentfernung in Frankfurt"
         description="Professionelle Laser-Haarentfernung mit moderner 3-Wellenlaengen-Diodenlaser-Technologie. Schonend, diskret und fuer Frauen und Maenner geeignet."
         highlights={['NiSV-zertifiziert', `Ab ${PREIS.oberlippe} EUR`, 'Fuer alle Hauttypen']}
-        primaryAction={{ label: 'Kostenlose Beratung', href: 'https://wa.me/4915238228127', kind: 'whatsapp' }}
+        primaryAction={{ label: 'Kostenlose Beratung', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
         align="center"
       />
@@ -1056,7 +1059,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               Sichern Sie sich jetzt Ihren kostenlosen Beratungstermin!
             </p>
             <a 
-              href="https://wa.me/4915238228127" 
+              href={waHref(WA_TEXT)} 
               className="btn-primary inline-flex items-center gap-2"
             >
               <MessageCircle className="h-5 w-5" />
@@ -1202,7 +1205,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               Ganzkörper-Behandlung jetzt nur <span className="text-white font-bold">{PREIS.ganzkoerper}€</span> statt <span className="line-through text-white/50">{PREIS.ganzkoerperAlt}€</span>
             </p>
             <a 
-              href="https://wa.me/4915238228127" 
+              href={waHref(WA_TEXT)} 
               className="btn-primary inline-flex items-center gap-2"
             >
               <MessageCircle className="h-5 w-5" />
@@ -1322,7 +1325,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
       <PageCTA
         title="Bereit fuer dauerhaft glatte Haut?"
         description="Vereinbaren Sie jetzt Ihre kostenlose Beratung und erfahren Sie, welche Zonen sinnvoll sind, mit welchen Abstaenden Sie rechnen sollten und welche Preise realistisch sind."
-        primaryAction={{ label: 'WhatsApp: 0152 38228127', href: 'https://wa.me/4915238228127', kind: 'whatsapp' }}
+        primaryAction={{ label: 'WhatsApp: 0152 38228127', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Kontaktformular', href: '/kontakt' }}
       />
 

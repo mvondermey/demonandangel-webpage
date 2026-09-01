@@ -4,6 +4,7 @@ import { useState, useCallback, useEffect } from 'react'
 import Link from 'next/link'
 import { Clock3, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { MIN_PREIS } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
 
 const navigation = [
   { name: 'Start', href: '/' },
@@ -113,13 +114,13 @@ export default function Header() {
 
           {/* Desktop CTA */}
           <div className="hidden items-center gap-3 2xl:flex 2xl:flex-1 2xl:justify-end">
-            <a href="https://wa.me/4915238228127" className="btn-secondary inline-flex items-center gap-2">
-              <MessageCircle className="h-5 w-5" />
-              WhatsApp
-            </a>
-            <a href="tel:+4915238228127" className="btn-primary inline-flex items-center gap-2 text-base">
+            <a href={TEL_HREF} className="btn-secondary inline-flex items-center gap-2">
               <Phone className="h-5 w-5" />
-              Termin buchen
+              Anrufen
+            </a>
+            <a href={waHref()} className="btn-primary inline-flex items-center gap-2 text-base">
+              <MessageCircle className="h-5 w-5" />
+              Termin per WhatsApp
             </a>
           </div>
         </nav>
@@ -162,20 +163,20 @@ export default function Header() {
             </nav>
             <div className="space-y-4 border-t border-sky-200 pt-6">
               <a
-                href="https://wa.me/4915238228127"
-                onClick={closeMenu}
-                className="btn-secondary block text-center py-5 text-lg"
-              >
-                <MessageCircle className="mr-2 inline h-6 w-6" />
-                WhatsApp schreiben
-              </a>
-              <a
-                href="tel:+4915238228127"
+                href={waHref()}
                 onClick={closeMenu}
                 className="btn-primary block text-center py-5 text-lg"
               >
+                <MessageCircle className="mr-2 inline h-6 w-6" />
+                Termin per WhatsApp
+              </a>
+              <a
+                href={TEL_HREF}
+                onClick={closeMenu}
+                className="btn-secondary block text-center py-5 text-lg"
+              >
                 <Phone className="h-6 w-6 inline mr-2" />
-                Termin buchen
+                Lieber anrufen
               </a>
             </div>
           </div>

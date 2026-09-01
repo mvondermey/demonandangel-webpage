@@ -6,6 +6,9 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
 import { PREIS } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich interessiere mich für eine Laser-Haarentfernung. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',
@@ -92,13 +95,13 @@ export default function Home() {
           </div>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up">
-            <a href="tel:+4915238228127" className="btn-primary inline-flex items-center gap-2">
-              <Phone className="h-5 w-5" />
-              Jetzt Termin buchen
-            </a>
-            <a href="https://wa.me/4915238228127" className="inline-flex items-center gap-2 rounded-full bg-green-600 px-8 py-4 font-semibold text-white shadow-lg shadow-green-900/20 transition-all duration-300 hover:-translate-y-1 hover:bg-green-700 hover:shadow-xl">
+            <a href={waHref(WA_TEXT)} className="inline-flex items-center gap-2 rounded-full bg-green-600 px-8 py-4 font-semibold text-white shadow-lg shadow-green-900/20 transition-all duration-300 hover:-translate-y-1 hover:bg-green-700 hover:shadow-xl">
               <MessageCircle className="h-5 w-5" />
-              WhatsApp schreiben
+              Termin per WhatsApp
+            </a>
+            <a href={TEL_HREF} className="btn-secondary inline-flex items-center gap-2">
+              <Phone className="h-5 w-5" />
+              Lieber anrufen
             </a>
             <Link href="/preise" className="btn-secondary">
               Preise ansehen
@@ -863,8 +866,9 @@ export default function Home() {
       <PageCTA
         title="Bereit fuer dauerhafte Haarentfernung?"
         description="Schmerzfrei, effektiv und fuer alle Hauttypen geeignet. Starten Sie mit einer kostenlosen Beratung und klaeren Sie Preise, Zonen und realistische Sitzungszahlen direkt am Anfang."
-        primaryAction={{ label: 'Jetzt anrufen: 015238228127', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
     </>
   )

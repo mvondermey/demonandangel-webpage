@@ -5,6 +5,9 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema, createOfferCatalogSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS, kategorien } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich habe eine Frage zu den Preisen. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/preise',
@@ -70,8 +73,9 @@ export default function PreisePage() {
         title="Preise fuer Laser Haarentfernung in Frankfurt"
         description="Alle Preise verstehen sich pro Behandlung. Sie sehen direkt, welche Zonen moeglich sind und mit welchen Investitionen Sie realistisch rechnen koennen."
         highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, `Ganzkoerper ${PREIS.ganzkoerper} EUR`, 'Erstberatung inklusive']}
-        primaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
-        secondaryAction={{ label: 'Termin buchen', href: '/kontakt' }}
+        primaryAction={{ label: 'Preis per WhatsApp anfragen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Kontakt', href: '/kontakt' }]}
         align="center"
       />
 
@@ -149,8 +153,9 @@ export default function PreisePage() {
       <PageCTA
         title="Bereit fuer Ihre erste Behandlung?"
         description="Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin und erfahren Sie, welche Zonen fuer Sie sinnvoll sind und wie viele Sitzungen realistisch benoetigt werden."
-        primaryAction={{ label: 'Jetzt Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Kontakt aufnehmen', href: '/kontakt' }]}
       />
     </>
   )

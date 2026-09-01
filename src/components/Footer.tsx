@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight, Mail, MapPin, Phone, Facebook, Instagram, Clock, MessageCircle, ShieldCheck, Star } from 'lucide-react'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
 
 const footerLinks = {
   behandlungen: [
@@ -59,7 +60,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex flex-col gap-3 lg:items-end">
-            <a href="https://wa.me/4915238228127" className="btn-primary inline-flex items-center justify-center gap-2">
+            <a href={waHref()} className="btn-primary inline-flex items-center justify-center gap-2">
               <MessageCircle className="h-5 w-5" />
               WhatsApp schreiben
             </a>
@@ -159,7 +160,7 @@ export default function Footer() {
               <Mail className="h-4 w-4" />
               info@demonandangel.com
             </a>
-            <a href="tel:+4915238228127" className="flex items-center gap-2 hover:text-white transition-colors">
+            <a href={TEL_HREF} className="flex items-center gap-2 hover:text-white transition-colors">
               <Phone className="h-4 w-4" />
               015238228127
             </a>

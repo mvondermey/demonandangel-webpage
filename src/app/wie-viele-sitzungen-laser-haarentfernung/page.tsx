@@ -4,6 +4,9 @@ import { CheckCircle, Clock, TrendingDown } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich möchte wissen, wie viele Sitzungen ich brauche. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/wie-viele-sitzungen-laser-haarentfernung',
@@ -20,8 +23,9 @@ export default function SitzungenSeite() {
         title="Wie viele Sitzungen braucht man?"
         description="Die meisten Zonen benoetigen mehrere Sitzungen, weil Haare in unterschiedlichen Wachstumsphasen aktiv sind. Hier sehen Sie, womit Sie realistisch planen koennen."
         highlights={['Meist 4-6 Sitzungen', 'Abstand 4-8 Wochen', 'Individueller Plan']}
-        primaryAction={{ label: 'Beratung buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
 
       {/* Antwort */}
@@ -291,8 +295,9 @@ export default function SitzungenSeite() {
       <PageCTA
         title="Individuelle Beratung fuer Ihren Behandlungsplan"
         description="In einem kostenlosen Beratungsgespraech analysieren wir Haut, Haare und Zielzonen und planen realistische Abstaende und Sitzungszahlen."
-        primaryAction={{ label: 'Jetzt Beratung buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
+        primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Kontakt aufnehmen', href: '/kontakt' }]}
       />
     </>
   )

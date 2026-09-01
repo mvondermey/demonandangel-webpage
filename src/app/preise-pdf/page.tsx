@@ -3,6 +3,9 @@
 import Link from 'next/link'
 import { Phone, Download, ArrowLeft } from 'lucide-react'
 import { kategorien } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich habe eine Frage zu den Preisen. Zone: … Wunschtermin: …'
 
 
 export default function PreisePdfPage() {
@@ -83,11 +86,11 @@ export default function PreisePdfPage() {
           <h3 className="text-lg font-bold mb-4">Kontakt & Terminvereinbarung</h3>
           <p className="text-gray-600 mb-2">Vereinbaren Sie jetzt Ihren Beratungstermin — bei Buchung einer Behandlung ist die Erstberatung inklusive</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+4915238228127" className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+            <a href={TEL_HREF} className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
               <Phone className="h-5 w-5" />
               015238228127
             </a>
-            <a href="https://wa.me/4915238228127" className="inline-flex items-center gap-2 bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700">
+            <a href={waHref(WA_TEXT)} className="inline-flex items-center gap-2 bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700">
               <Phone className="h-5 w-5" />
               WhatsApp
             </a>

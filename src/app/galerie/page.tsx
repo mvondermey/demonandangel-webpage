@@ -1,9 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Phone, ArrowRight, Sparkles } from 'lucide-react'
+import { ArrowRight, MessageCircle, Sparkles } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich habe die Galerie gesehen und möchte einen Termin. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/galerie',
@@ -33,8 +36,9 @@ export default function GaleriePage() {
         title="Fotogalerie"
         description="Sehen Sie unser Studio, die moderne Ausstattung und die ruhige Atmosphaere fuer diskrete, professionelle Laser Haarentfernung in Frankfurt."
         highlights={['Moderne Ausstattung', 'Diskrete Raeume', 'Angenehme Atmosphaere']}
-        primaryAction={{ label: 'Termin vereinbaren', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Kontakt', href: '/kontakt' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Kontakt', href: '/kontakt' }]}
         align="center"
       />
 
@@ -72,9 +76,9 @@ export default function GaleriePage() {
                 Moderne Ausstattung, diskrete Behandlungsräume und ein freundliches Team erwarten Sie bei uns in Frankfurt.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <a href="tel:+4915238228127" className="btn-primary inline-flex items-center gap-2">
-                  <Phone className="h-5 w-5" />
-                  Termin vereinbaren
+                <a href={waHref(WA_TEXT)} className="btn-primary inline-flex items-center gap-2">
+                  <MessageCircle className="h-5 w-5" />
+                  Termin per WhatsApp
                 </a>
                 <Link href="/kontakt" className="btn-secondary inline-flex items-center gap-2">
                   <ArrowRight className="h-5 w-5" />
@@ -100,8 +104,9 @@ export default function GaleriePage() {
       <PageCTA
         title="Ueberzeugen Sie sich selbst vor Ort"
         description="Besuchen Sie unser Studio in Frankfurt und erleben Sie, wie angenehm professionelle Laser Haarentfernung geplant und durchgefuehrt werden kann."
-        primaryAction={{ label: 'Jetzt Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
     </>
   )

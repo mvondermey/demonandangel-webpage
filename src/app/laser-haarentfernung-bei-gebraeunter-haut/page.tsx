@@ -3,6 +3,7 @@ import { CheckCircle, Sun, Shield, AlertTriangle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-bei-gebraeunter-haut',
@@ -11,11 +12,9 @@ export const metadata: Metadata = createPageMetadata({
   keywords: ['laser haarentfernung gebräunte haut', 'haarentfernung nach urlaub', 'laser nach sonnenbad', 'gebräunt lasern'],
 })
 
-const whatsappHref =
-  'https://wa.me/4915238228127?text=' +
-  encodeURIComponent(
-    'Hallo, ich möchte wissen, ob meine Haut aktuell für die Laser-Behandlung geeignet ist. Hauttyp / Bräune: … Wunschtermin: …'
-  )
+const WA_TEXT =
+  'Hallo, ich möchte wissen, ob meine Haut aktuell für die Laser-Behandlung geeignet ist. Hauttyp / Bräune: … Wunschtermin: …'
+const whatsappHref = waHref(WA_TEXT)
 
 export default function GebraeunteHautSeite() {
   return (
@@ -26,7 +25,7 @@ export default function GebraeunteHautSeite() {
         description="Frische Bräune erhöht das Risiko für Verbrennungen und Pigmentstörungen. Hier sehen Sie, welche Wartezeiten gelten, warum der Hauttyp dabei entscheidet und wie Sie Ihre Haut vorab kostenlos einschätzen lassen."
         highlights={['Keine Behandlung bei frischer Bräune', 'Klare Wartezeiten: 4 Wochen vorher, 2 Wochen nachher', 'Alle Hauttypen — ehrliche Einschätzung vorab']}
         primaryAction={{ label: 'Haut kostenlos einschätzen lassen', href: whatsappHref, kind: 'whatsapp' }}
-        secondaryAction={{ label: 'Lieber anrufen', href: 'tel:+4915238228127', kind: 'phone' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
       />
 
       {/* Hauptantwort */}
@@ -409,7 +408,7 @@ export default function GebraeunteHautSeite() {
         title="Unsicher, ob Ihre Haut gerade geeignet ist? Schicken Sie uns eine Nachricht."
         description="Schreiben Sie uns kurz Ihren Hauttyp und ob Sie zuletzt in der Sonne waren — Sie bekommen eine ehrliche Einschätzung und, wenn es passt, gleich einen Terminvorschlag. Wenn es nicht passt, sagen wir Ihnen das genauso deutlich und nennen den frühesten sinnvollen Zeitpunkt."
         primaryAction={{ label: 'Haut per WhatsApp einschätzen lassen', href: whatsappHref, kind: 'whatsapp' }}
-        secondaryAction={{ label: 'Lieber anrufen', href: 'tel:+4915238228127', kind: 'phone' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
       />
     </>
   )

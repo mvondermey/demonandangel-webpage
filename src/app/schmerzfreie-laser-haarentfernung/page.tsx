@@ -4,6 +4,9 @@ import { CheckCircle, Zap, Heart, Star } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich habe eine Frage zur Schmerzfreiheit der Behandlung. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/schmerzfreie-laser-haarentfernung',
@@ -80,8 +83,9 @@ export default function SchmerzfreiPage() {
         title="Schmerzfreie Laser Haarentfernung"
         description="Unsere moderne 3-Wellenlaengen-Technologie mit integrierter Kuehlung sorgt fuer eine besonders angenehme Behandlung ohne Betaeubung."
         highlights={['Besonders angenehm', 'Integrierte Kuehlung', 'Fuer empfindliche Haut']}
-        primaryAction={{ label: 'Schmerzfrei behandeln lassen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
 
       {/* Technologie */}
@@ -294,8 +298,9 @@ export default function SchmerzfreiPage() {
       <PageCTA
         title="Bereit fuer eine besonders angenehme Behandlung?"
         description="Vereinbaren Sie jetzt Ihren Termin und erfahren Sie, wie entspannt dauerhafte Haarentfernung mit moderner Kuehlung sein kann."
-        primaryAction={{ label: 'Schmerzfrei beraten lassen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
     </>
   )

@@ -2,6 +2,9 @@ import type { Metadata } from 'next'
 import { Mail, Phone, MapPin, Clock, MessageCircle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich möchte einen Termin vereinbaren. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/kontakt',
@@ -22,7 +25,7 @@ export default function KontaktPage() {
         title="Termin buchen oder Beratung anfragen"
         description="Am schnellsten erreichen Sie uns per WhatsApp oder Telefon. Wir beraten Sie zu Zonen, Preisen, Behandlungsabstaenden und passenden Terminen."
         highlights={['WhatsApp', 'Telefon', 'Zentral in Frankfurt']}
-        primaryAction={{ label: 'WhatsApp schreiben', href: 'https://wa.me/4915238228127', kind: 'whatsapp' }}
+        primaryAction={{ label: 'WhatsApp schreiben', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
         supportingLinks={[
           { label: 'FAQ', href: '/faq' },
@@ -36,7 +39,7 @@ export default function KontaktPage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <a
-              href="https://wa.me/4915238228127"
+              href={waHref(WA_TEXT)}
               className="card group hover:scale-105 transition-transform duration-300 text-center"
             >
               <div className="w-16 h-16 rounded-full bg-green-500/20 flex items-center justify-center mx-auto mb-4">
@@ -50,7 +53,7 @@ export default function KontaktPage() {
             </a>
 
             <a
-              href="tel:+4915238228127"
+              href={TEL_HREF}
               className="card group hover:scale-105 transition-transform duration-300 text-center"
             >
               <div className="w-16 h-16 rounded-full bg-purple-500/20 flex items-center justify-center mx-auto mb-4">
@@ -153,7 +156,7 @@ export default function KontaktPage() {
                   individuellen Behandlungsplan.
                 </p>
                 <a 
-                  href="https://wa.me/4915238228127" 
+                  href={waHref(WA_TEXT)} 
                   className="btn-primary inline-flex items-center gap-2"
                 >
                   <MessageCircle className="h-5 w-5" />

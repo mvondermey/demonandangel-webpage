@@ -3,6 +3,9 @@ import { Shield, Clock, CheckCircle, Star, Sparkles } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich habe eine Frage zur Lasertechnologie. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/technologie',
@@ -57,8 +60,9 @@ export default function TechnologiePage() {
         title="Diodenlaser 3-Wellenlaengen-Technologie"
         description="Unsere Technologie kombiniert 755nm, 810nm und 1064nm, um unterschiedliche Haar- und Hauttypen gezielt, schonend und effizient zu behandeln."
         highlights={['755nm + 810nm + 1064nm', 'Fuer verschiedene Hauttypen', 'Mit Kuehlung']}
-        primaryAction={{ label: 'Beratung buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
         align="center"
       />
 
@@ -181,8 +185,9 @@ export default function TechnologiePage() {
       <PageCTA
         title="Technologie verstehen und passend beraten lassen"
         description="Wenn Sie wissen moechten, welche Wellenlaengen und Einstellungen fuer Ihren Haut- und Haartyp sinnvoll sind, beraten wir Sie persoenlich in Frankfurt."
-        primaryAction={{ label: 'Beratung buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
+        primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Kontakt aufnehmen', href: '/kontakt' }]}
       />
     </>
   )

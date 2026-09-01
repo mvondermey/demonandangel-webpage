@@ -3,6 +3,9 @@ import { Sparkles, Zap, Heart } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich möchte einen Termin vereinbaren. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/why-demonandangel',
@@ -23,8 +26,9 @@ export default function WhyDemonAngelPage() {
         title="Warum Demon (And) Angel?"
         description="Unser Name steht fuer die Balance zwischen wirksamer Lasertechnologie und sanfter, diskreter Behandlung. Genau diese Kombination praegt jede Beratung und jede Sitzung."
         highlights={['Wirksamkeit', 'Sanftheit', 'Vertrauen']}
-        primaryAction={{ label: 'Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
         align="center"
       />
 
@@ -196,8 +200,9 @@ export default function WhyDemonAngelPage() {
       <PageCTA
         title="Erleben Sie die Balance in der Praxis"
         description="Wenn Sie wissen moechten, wie wir Technologie, Diskretion und persoenliche Betreuung kombinieren, beraten wir Sie gern direkt zu Ihrer passenden Behandlung."
-        primaryAction={{ label: 'Jetzt anrufen: 015238228127', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
     </>
   )

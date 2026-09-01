@@ -7,11 +7,17 @@ type CtaAction = {
   kind?: 'phone' | 'whatsapp' | 'link'
 }
 
+type CtaLink = {
+  label: string
+  href: string
+}
+
 type PageCTAProps = {
   title: string
   description: string
   primaryAction: CtaAction
   secondaryAction?: CtaAction
+  supportingLinks?: CtaLink[]
 }
 
 function ActionIcon({ kind }: { kind?: CtaAction['kind'] }) {
@@ -35,6 +41,7 @@ export default function PageCTA({
   description,
   primaryAction,
   secondaryAction,
+  supportingLinks = [],
 }: PageCTAProps) {
   return (
     <section className="py-20">
@@ -75,6 +82,16 @@ export default function PageCTA({
               )
             ) : null}
           </div>
+
+          {supportingLinks.length > 0 ? (
+            <div className="mt-6 flex flex-wrap justify-center gap-3 text-sm">
+              {supportingLinks.map((link) => (
+                <Link key={link.href} href={link.href} className="page-support-link">
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          ) : null}
         </div>
       </div>
     </section>

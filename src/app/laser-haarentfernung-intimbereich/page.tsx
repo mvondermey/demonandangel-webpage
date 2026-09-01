@@ -1,9 +1,12 @@
 import type { Metadata } from 'next'
-import { CheckCircle, Phone } from 'lucide-react'
+import { CheckCircle, MessageCircle, Phone } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { PREIS } from '@/lib/prices'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich interessiere mich für eine Laser-Haarentfernung im Intimbereich. Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-intimbereich',
@@ -62,8 +65,9 @@ export default function IntimbereichPage() {
         title="Laser Haarentfernung im Intimbereich"
         description="Bikinizone und Intimbereich behandeln wir besonders diskret, schonend und mit waehlbarer Behandlungsperson in Frankfurt."
         highlights={['Diskrete Atmosphaere', 'Weibliche oder maennliche Behandler', 'Sanfte Behandlung']}
-        primaryAction={{ label: 'Diskreten Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Diskret per WhatsApp anfragen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
 
       {/* Warum Intimbereich lasern */}
@@ -93,9 +97,9 @@ export default function IntimbereichPage() {
               </p>
             </div>
             <div className="mt-8 text-center">
-              <a href="tel:+4915238228127" className="btn-primary inline-flex items-center gap-2">
-                <Phone className="h-5 w-5" />
-                Diskret anfragen
+              <a href={waHref(WA_TEXT)} className="btn-primary inline-flex items-center gap-2">
+                <MessageCircle className="h-5 w-5" />
+                Diskret per WhatsApp
               </a>
             </div>
           </div>
@@ -250,8 +254,9 @@ export default function IntimbereichPage() {
       <PageCTA
         title="Bereit fuer dauerhafte Freiheit?"
         description="Vereinbaren Sie jetzt Ihren diskreten Beratungstermin und klaeren Sie in Ruhe, welche Intimzone fuer Sie sinnvoll behandelt werden kann."
-        primaryAction={{ label: 'Diskret beraten lassen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Alle Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Diskret per WhatsApp anfragen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Alle Preise ansehen', href: '/preise' }]}
       />
     </>
   )

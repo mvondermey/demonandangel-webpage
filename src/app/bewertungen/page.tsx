@@ -6,6 +6,9 @@ import { createPageMetadata } from '@/lib/seo'
 import { createAggregateRatingSchema, createBreadcrumbSchema } from '@/lib/schema'
 import GoogleReviews from '@/components/GoogleReviews'
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEW_WRITE_URL } from '@/lib/reviews'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich habe die Bewertungen gelesen und möchte einen Termin. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/bewertungen',
@@ -47,8 +50,9 @@ export default function BewertungenPage() {
         title="Kundenbewertungen aus Frankfurt"
         description="Lesen Sie, wie Kundinnen und Kunden unsere Beratung, Diskretion, Ergebnisse und Studioatmosphaere erlebt haben."
         highlights={[`${averageRating.toFixed(1)} Sterne`, `${totalReviews} Google Bewertungen`, 'Echte Erfahrungsberichte']}
-        primaryAction={{ label: 'Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
         align="center"
       />
 
@@ -84,8 +88,9 @@ export default function BewertungenPage() {
       <PageCTA
         title="Werden Sie unser naechster zufriedener Kunde"
         description="Vereinbaren Sie jetzt Ihre kostenlose Erstberatung und pruefen Sie in Ruhe, welche Behandlung fuer Sie sinnvoll ist."
-        primaryAction={{ label: 'Jetzt Termin buchen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
     </>
   )

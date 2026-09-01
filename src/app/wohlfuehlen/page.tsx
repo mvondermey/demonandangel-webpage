@@ -1,9 +1,12 @@
 import type { Metadata } from 'next'
-import { ArrowRight, Phone, MapPin, Sparkles } from 'lucide-react'
+import { ArrowRight, MessageCircle, Phone, MapPin, Sparkles } from 'lucide-react'
 import Link from 'next/link'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
+import { waHref, TEL_HREF } from '@/lib/kontakt'
+
+const WA_TEXT = 'Hallo, ich möchte einen Beratungstermin vereinbaren. Zone: … Wunschtermin: …'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/wohlfuehlen',
@@ -25,8 +28,9 @@ export default function WohlfuehlenPage() {
         title="Fuehle dich wohl in deiner Haut"
         description="Dauerhafte Haarentfernung kann den Alltag leichter machen: weniger Rasur, weniger Hautirritationen und mehr Freiheit in Kleidung, Sport und Sommermomenten."
         highlights={['Diskrete Ganzkoerper-Behandlungen', 'Weibliche oder maennliche Behandler', 'Zentral in Frankfurt']}
-        primaryAction={{ label: 'Jetzt anrufen: 015238228127', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
 
       {/* Ultra glatte beine Section */}
@@ -86,9 +90,9 @@ export default function WohlfuehlenPage() {
                 <span>Europa-Allee 41-43, 60327 Frankfurt am Main</span>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <a href="tel:+4915238228127" className="btn-primary inline-flex items-center gap-2">
-                  <Phone className="h-5 w-5" />
-                  Termin vereinbaren
+                <a href={waHref(WA_TEXT)} className="btn-primary inline-flex items-center gap-2">
+                  <MessageCircle className="h-5 w-5" />
+                  Termin per WhatsApp
                 </a>
                 <Link href="/kontakt" className="btn-secondary inline-flex items-center gap-2">
                   <ArrowRight className="h-5 w-5" />
@@ -112,12 +116,12 @@ export default function WohlfuehlenPage() {
               In einer angenehmen Studioatmosphäre verbinden wir hochmoderne Technik mit kompetenter Behandlung zu fabelhaften Preisen. Die neueste Laser-Generation (Alexandrit-Laser, Diodenlaser Haarentfernung) sichert beste Ergebnisse für eine permanente Haarentfernung und ein angenehmes Behandlungserlebnis um Haare mit Laser zu entfernen.
             </p>
             <p className="text-xl text-white/70 mb-8">
-              Rufen Sie uns an unter <span className="text-purple-400 font-bold">015238228127</span>. Wir freuen uns auf den Anruf.
+              Schreiben Sie uns einfach per WhatsApp an <span className="text-purple-400 font-bold">015238228127</span> — wir antworten persönlich und beraten Sie kostenlos.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:+4915238228127" className="btn-primary inline-flex items-center gap-2">
-                <Phone className="h-5 w-5" />
-                Jetzt anrufen
+              <a href={waHref(WA_TEXT)} className="btn-primary inline-flex items-center gap-2">
+                <MessageCircle className="h-5 w-5" />
+                Jetzt per WhatsApp schreiben
               </a>
               <Link href="/preise" className="btn-secondary inline-flex items-center gap-2">
                 <ArrowRight className="h-5 w-5" />
@@ -198,8 +202,9 @@ export default function WohlfuehlenPage() {
       <PageCTA
         title="Bereit fuer ein unbeschwertes Koerpergefuehl?"
         description="Waehlen Sie Ihre bevorzugte Behandlungsperson und lassen Sie sich beraten, welche Zonen Ihnen im Alltag wirklich Entlastung bringen."
-        primaryAction={{ label: 'Kostenlos beraten lassen', href: 'tel:+4915238228127', kind: 'phone' }}
-        secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
+        primaryAction={{ label: 'Kostenlos beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
+        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />
     </>
   )
