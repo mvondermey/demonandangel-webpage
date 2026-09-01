@@ -6,9 +6,9 @@ import { createPageMetadata } from '@/lib/seo'
 import { createAggregateRatingSchema, createBreadcrumbSchema } from '@/lib/schema'
 import GoogleReviews from '@/components/GoogleReviews'
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEW_WRITE_URL } from '@/lib/reviews'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Die Bewertungen haben mich überzeugt.'
+const WA_TEXT = WA_KERN + '. Die Bewertungen haben mich überzeugt.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/bewertungen',

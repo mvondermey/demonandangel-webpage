@@ -5,9 +5,9 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema, createOfferCatalogSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS, kategorien } from '@/lib/prices'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Was würde das in meinem Fall ungefähr kosten?'
+const WA_TEXT = WA_KERN + '. Was würde das in meinem Fall ungefähr kosten?'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/preise',

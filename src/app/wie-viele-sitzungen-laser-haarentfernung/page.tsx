@@ -4,9 +4,9 @@ import { CheckCircle, Clock, TrendingDown } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Wie viele Sitzungen bräuchte ich ungefähr?'
+const WA_TEXT = WA_KERN + '. Wie viele Sitzungen bräuchte ich ungefähr?'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/wie-viele-sitzungen-laser-haarentfernung',

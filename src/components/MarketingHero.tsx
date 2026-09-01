@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight, MessageCircle, Phone } from 'lucide-react'
+import { WA_VERTRAUEN } from '@/lib/kontakt'
 
 type HeroAction = {
   label: string
@@ -115,7 +116,7 @@ export default function MarketingHero({
 
           {primaryAction.kind === 'whatsapp' ? (
             <p className={`mt-3 text-sm text-white/60 ${isCentered ? 'text-center' : ''}`}>
-              Kostenlos &amp; unverbindlich – wir antworten persönlich.
+              {WA_VERTRAUEN}
             </p>
           ) : null}
 

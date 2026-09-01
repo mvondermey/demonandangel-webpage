@@ -4,9 +4,9 @@ import { ChevronDown } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Eine Frage ist für mich offen geblieben.'
+const WA_TEXT = WA_KERN + '. Eine Frage ist für mich offen geblieben.'
 
 // FAQ Schema for SEO
 const faqSchema = {

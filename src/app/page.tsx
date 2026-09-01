@@ -6,9 +6,9 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
 import { PREIS } from '@/lib/prices'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_STANDARD, WA_VERTRAUEN } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung.'
+const WA_TEXT = WA_STANDARD
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',
@@ -109,7 +109,7 @@ export default function Home() {
           </div>
 
           <p className="mt-3 text-sm text-white/60 text-center">
-            Kostenlos &amp; unverbindlich – wir antworten persönlich.
+            {WA_VERTRAUEN}
           </p>
 
           <div className="mt-6 flex flex-wrap justify-center gap-3 text-sm text-white/70">

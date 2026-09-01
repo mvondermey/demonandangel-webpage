@@ -4,9 +4,9 @@ import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { PREIS } from '@/lib/prices'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung im Gesicht.'
+const WA_TEXT = WA_KERN + ' im Gesicht.'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-gesicht',

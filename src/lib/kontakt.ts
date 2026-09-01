@@ -11,9 +11,16 @@ export const TELEFON_ANZEIGE = '015238228127'
 export const TEL_HREF = 'tel:+4915238228127'
 export const WHATSAPP_NUMMER = '4915238228127'
 
+/** Kernsatz aller Vorbefuellungen (CEO-Richtung 01.09.) — ohne Schlusspunkt,
+ *  damit Seiten ihn zu ihrem eigenen Satz ergaenzen koennen. */
+export const WA_KERN =
+  'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung'
+
 /** Standardtext fuer globale Elemente (Header, Footer, Sticky-Knopf). */
-export const WA_STANDARD =
-  'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung.'
+export const WA_STANDARD = WA_KERN + '.'
+
+/** Vertrauenszeile unter WhatsApp-Hauptknoepfen. */
+export const WA_VERTRAUEN = 'Kostenlos & unverbindlich – wir antworten persönlich.'
 
 /** Baut einen wa.me-Link mit vorbefuelltem Text. */
 export function waHref(text: string = WA_STANDARD) {

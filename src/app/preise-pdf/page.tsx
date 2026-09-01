@@ -3,9 +3,9 @@
 import Link from 'next/link'
 import { Phone, Download, ArrowLeft } from 'lucide-react'
 import { kategorien } from '@/lib/prices'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
 
-const WA_TEXT = 'Hallo! Ich interessiere mich für eine Beratung und gegebenenfalls eine Behandlung. Ich habe Ihre Preisliste gesehen.'
+const WA_TEXT = WA_KERN + '. Ich habe Ihre Preisliste gesehen.'
 
 
 export default function PreisePdfPage() {

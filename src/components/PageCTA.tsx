@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight, MessageCircle, Phone } from 'lucide-react'
+import { WA_VERTRAUEN } from '@/lib/kontakt'
 
 type CtaAction = {
   label: string
@@ -85,7 +86,7 @@ export default function PageCTA({
 
           {primaryAction.kind === 'whatsapp' ? (
             <p className="mt-3 text-sm text-white/60">
-              Kostenlos &amp; unverbindlich – wir antworten persönlich.
+              {WA_VERTRAUEN}
             </p>
           ) : null}
 
