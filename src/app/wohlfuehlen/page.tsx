@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { ArrowRight, MessageCircle, MapPin, Sparkles } from 'lucide-react'
+import { ArrowRight, MessageCircle, MapPin } from 'lucide-react'
 import Link from 'next/link'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
@@ -83,7 +83,7 @@ export default function WohlfuehlenPage() {
                 Lust auf ein unbeschwertes Körpergefühl, ohne Haare und ohne viel Zeitaufwand? Wir bieten diskrete Ganzkörper-Behandlungen für eine dauerhafte haarentfernung für Mann und Frau. (Laser Haarentfernung).
               </p>
               <p className="text-xl text-white/70 mb-8">
-                Wähle ganz einfach Deine weibliche oder männliche Behandlungsperson und los geht's!
+                Wähle ganz einfach Deine weibliche oder männliche Behandlungsperson und los geht’s!
               </p>
               <div className="flex items-center gap-2 text-white/60 mb-8">
                 <MapPin className="h-5 w-5" />

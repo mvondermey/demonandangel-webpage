@@ -27,11 +27,11 @@ const breadcrumbSchema = createBreadcrumbSchema([
 const offerCatalogSchema = createOfferCatalogSchema({
   path: '/preise',
   name: 'Preise Laser Haarentfernung Frankfurt',
-  description: 'Transparente Preise fuer professionelle Laser Haarentfernung in Frankfurt am Main.',
+  description: 'Transparente Preise für professionelle Laser Haarentfernung in Frankfurt am Main.',
   items: [
     {
-      name: 'Ganzkoerper Behandlung',
-      description: 'Ganzkoerper Aktionsangebot pro Behandlung.',
+      name: 'Ganzkörper Behandlung',
+      description: 'Ganzkörper Aktionsangebot pro Behandlung.',
       price: String(PREIS.ganzkoerper),
     },
     {
@@ -70,9 +70,9 @@ export default function PreisePage() {
       />
       <MarketingHero
         eyebrow="Transparente Preise ohne versteckte Kosten"
-        title="Preise fuer Laser Haarentfernung in Frankfurt"
-        description="Alle Preise verstehen sich pro Behandlung. Sie sehen direkt, welche Zonen moeglich sind und mit welchen Investitionen Sie realistisch rechnen koennen."
-        highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, `Ganzkoerper ${PREIS.ganzkoerper} EUR`, 'Erstberatung inklusive']}
+        title="Preise für Laser Haarentfernung in Frankfurt"
+        description="Alle Preise verstehen sich pro Behandlung. Sie sehen direkt, welche Zonen möglich sind und mit welchen Investitionen Sie realistisch rechnen können."
+        highlights={[`Oberlippe ab ${PREIS.oberlippe} €`, `Ganzkörper ${PREIS.ganzkoerper} €`, 'Erstberatung inklusive']}
         primaryAction={{ label: 'Preis per WhatsApp anfragen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Kontakt', href: '/kontakt' }]}
@@ -151,8 +151,8 @@ export default function PreisePage() {
       </section>
 
       <PageCTA
-        title="Bereit fuer Ihre erste Behandlung?"
-        description="Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin und erfahren Sie, welche Zonen fuer Sie sinnvoll sind und wie viele Sitzungen realistisch benoetigt werden."
+        title="Bereit für Ihre erste Behandlung?"
+        description="Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin und erfahren Sie, welche Zonen für Sie sinnvoll sind und wie viele Sitzungen realistisch benötigt werden."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Kontakt aufnehmen', href: '/kontakt' }]}

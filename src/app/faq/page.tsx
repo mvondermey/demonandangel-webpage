@@ -1,10 +1,9 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { ChevronDown } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
+import { waHref, WA_KERN } from '@/lib/kontakt'
 
 const WA_TEXT = WA_KERN + '. Eine Frage ist für mich offen geblieben.'
 

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Shield, Clock, CheckCircle, Star, Sparkles } from 'lucide-react'
+import { Shield, Clock, Star, Sparkles } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'

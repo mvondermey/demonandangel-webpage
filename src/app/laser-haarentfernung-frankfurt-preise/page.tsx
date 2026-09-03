@@ -6,7 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS } from '@/lib/prices'
-import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
+import { waHref, WA_KERN } from '@/lib/kontakt'
 
 // Diese Seite beantwortet die Kostenfrage ("Was kostet das bei mir?").
 // Die kanonische Preisliste bleibt /preise — hier wird bewusst nicht die

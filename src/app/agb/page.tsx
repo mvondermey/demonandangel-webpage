@@ -23,7 +23,7 @@ export default function AGBPage() {
             <h2 className="text-2xl font-semibold text-white mb-4">§ 1 Geltungsbereich</h2>
             <p className="text-white/70">
               (1) Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge zwischen Demon (And) Angel, 
-              Europa-Allee 41-43, 60327 Frankfurt am Main (nachfolgend „Anbieter") und dem Kunden über Dienstleistungen 
+              Europa-Allee 41-43, 60327 Frankfurt am Main (nachfolgend „Anbieter“) und dem Kunden über Dienstleistungen 
               im Bereich der Laser-Haarentfernung.
             </p>
             <p className="text-white/70 mt-4">

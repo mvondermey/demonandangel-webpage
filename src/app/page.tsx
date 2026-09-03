@@ -529,7 +529,7 @@ export default function Home() {
               Eine bestimmte Körperstelle benötigt meist mehrere Behandlungen, da die sichtbaren Haare nur einen 
               Teil der vorhandenen Behaarung darstellen. Haare entstehen und wachsen in Zyklen. Alle Körperhaare 
               befinden sich an unterschiedlichen Zeitpunkten ihres Haarzyklus. Das hat zur Folge, dass manche 
-              Haare noch in der Haut "schlummern", während eine bestimmte Stelle behandelt wird.
+              Haare noch in der Haut „schlummern“, während eine bestimmte Stelle behandelt wird.
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">

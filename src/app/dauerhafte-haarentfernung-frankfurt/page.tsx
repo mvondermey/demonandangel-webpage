@@ -6,7 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
 import { PREIS, eur } from '@/lib/prices'
-import { waHref, TEL_HREF, WA_STANDARD } from '@/lib/kontakt'
+import { waHref, WA_STANDARD } from '@/lib/kontakt'
 
 const WA_TEXT = WA_STANDARD
 
