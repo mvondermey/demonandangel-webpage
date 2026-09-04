@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight, Mail, MapPin, Phone, Facebook, Instagram, Clock, MessageCircle, ShieldCheck, Star } from 'lucide-react'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { TEL_HREF } from '@/lib/kontakt'
+import WhatsAppCta from './WhatsAppCta'
 
 const footerLinks = {
   behandlungen: [
@@ -60,10 +61,10 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex flex-col gap-3 lg:items-end">
-            <a href={waHref()} className="btn-primary inline-flex items-center justify-center gap-2">
+            <WhatsAppCta className="btn-primary inline-flex items-center justify-center gap-2">
               <MessageCircle className="h-5 w-5" />
               WhatsApp schreiben
-            </a>
+            </WhatsAppCta>
             <Link href="/kontakt" className="btn-secondary inline-flex items-center justify-center gap-2">
               <ArrowRight className="h-5 w-5" />
               Kontaktseite

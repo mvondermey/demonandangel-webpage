@@ -6,9 +6,9 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
 import { PREIS } from '@/lib/prices'
-import { waHref, TEL_HREF, WA_STANDARD, WA_VERTRAUEN } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_VERTRAUEN, WA_TEXTE } from '@/lib/kontakt'
 
-const WA_TEXT = WA_STANDARD
+const WA_TEXT = WA_TEXTE['/']
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',

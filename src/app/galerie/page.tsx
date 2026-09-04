@@ -4,9 +4,9 @@ import { ArrowRight, MessageCircle, Sparkles } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { waHref, TEL_HREF, WA_STANDARD } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 
-const WA_TEXT = WA_STANDARD
+const WA_TEXT = WA_TEXTE['/galerie']
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/galerie',

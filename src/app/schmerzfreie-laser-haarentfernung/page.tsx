@@ -3,9 +3,9 @@ import { CheckCircle, Zap, Heart } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 
-const WA_TEXT = WA_KERN + '. Wie schmerzarm ist die Behandlung bei Ihnen?'
+const WA_TEXT = WA_TEXTE['/schmerzfreie-laser-haarentfernung']
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/schmerzfreie-laser-haarentfernung',

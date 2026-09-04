@@ -3,9 +3,9 @@ import { ChevronDown } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { waHref, WA_KERN } from '@/lib/kontakt'
+import { waHref, WA_TEXTE } from '@/lib/kontakt'
 
-const WA_TEXT = WA_KERN + '. Eine Frage ist für mich offen geblieben.'
+const WA_TEXT = WA_TEXTE['/faq']
 
 // FAQ Schema for SEO
 const faqSchema = {

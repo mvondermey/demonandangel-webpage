@@ -3,9 +3,9 @@ import { Shield, Clock, Star, Sparkles } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 
-const WA_TEXT = WA_KERN + '. Vorab habe ich eine Frage zur Technologie.'
+const WA_TEXT = WA_TEXTE['/technologie']
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/technologie',

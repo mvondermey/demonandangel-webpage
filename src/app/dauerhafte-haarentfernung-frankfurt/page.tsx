@@ -6,9 +6,9 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
 import { PREIS, eur } from '@/lib/prices'
-import { waHref, WA_STANDARD } from '@/lib/kontakt'
+import { waHref, WA_TEXTE } from '@/lib/kontakt'
 
-const WA_TEXT = WA_STANDARD
+const WA_TEXT = WA_TEXTE['/dauerhafte-haarentfernung-frankfurt']
 
 // Contraindications
 const contraindications = [

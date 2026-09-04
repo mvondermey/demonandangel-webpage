@@ -6,7 +6,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS } from '@/lib/prices'
-import { waHref, WA_KERN } from '@/lib/kontakt'
+import { waHref, WA_TEXTE } from '@/lib/kontakt'
 
 // Diese Seite beantwortet die Kostenfrage ("Was kostet das bei mir?").
 // Die kanonische Preisliste bleibt /preise — hier wird bewusst nicht die
@@ -96,7 +96,7 @@ const faqSchema = {
   })),
 }
 
-const WA_TEXT = WA_KERN + '. Was würde das bei mir ungefähr kosten?'
+const WA_TEXT = WA_TEXTE['/laser-haarentfernung-frankfurt-preise']
 const whatsappHref = waHref(WA_TEXT)
 
 export default function PreiseSeite() {

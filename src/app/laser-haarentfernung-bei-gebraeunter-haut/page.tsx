@@ -3,7 +3,7 @@ import { CheckCircle, Sun, Shield, AlertTriangle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
-import { waHref, TEL_HREF, WA_KERN } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-bei-gebraeunter-haut',
@@ -12,7 +12,7 @@ export const metadata: Metadata = createPageMetadata({
   keywords: ['laser haarentfernung gebräunte haut', 'haarentfernung nach urlaub', 'laser nach sonnenbad', 'gebräunt lasern'],
 })
 
-const WA_TEXT = WA_KERN + '. Ist meine Haut aktuell dafür geeignet?'
+const WA_TEXT = WA_TEXTE['/laser-haarentfernung-bei-gebraeunter-haut']
 const whatsappHref = waHref(WA_TEXT)
 
 export default function GebraeunteHautSeite() {

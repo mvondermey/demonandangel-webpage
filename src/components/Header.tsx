@@ -4,7 +4,8 @@ import { useState, useCallback, useEffect } from 'react'
 import Link from 'next/link'
 import { Clock3, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { MIN_PREIS } from '@/lib/prices'
-import { waHref, TEL_HREF } from '@/lib/kontakt'
+import { TEL_HREF } from '@/lib/kontakt'
+import WhatsAppCta from './WhatsAppCta'
 
 const navigation = [
   { name: 'Start', href: '/' },
@@ -118,10 +119,10 @@ export default function Header() {
               <Phone className="h-5 w-5" />
               Anrufen
             </a>
-            <a href={waHref()} className="btn-primary inline-flex items-center gap-2 text-base">
+            <WhatsAppCta className="btn-primary inline-flex items-center gap-2 text-base">
               <MessageCircle className="h-5 w-5" />
               Termin per WhatsApp
-            </a>
+            </WhatsAppCta>
           </div>
         </nav>
       </header>
@@ -162,14 +163,13 @@ export default function Header() {
               ))}
             </nav>
             <div className="space-y-4 border-t border-sky-200 pt-6">
-              <a
-                href={waHref()}
+              <WhatsAppCta
                 onClick={closeMenu}
                 className="btn-primary block text-center py-5 text-lg"
               >
                 <MessageCircle className="mr-2 inline h-6 w-6" />
                 Termin per WhatsApp
-              </a>
+              </WhatsAppCta>
               <a
                 href={TEL_HREF}
                 onClick={closeMenu}
