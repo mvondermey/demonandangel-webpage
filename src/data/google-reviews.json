@@ -1,11 +1,22 @@
 {
   "source": "business-profile",
-  "fetchedAt": "2026-08-31T20:55:00Z",
+  "fetchedAt": "2026-09-04T18:45:00Z",
   "placeId": "ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "rating": 5.0,
-  "userRatingCount": 24,
+  "userRatingCount": 25,
   "googleMapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "reviews": [
+    {
+      "id": "bp-amatra",
+      "rating": 5,
+      "text": "Super Behandlung in sehr angenehmer Atmosphäre :)",
+      "publishTime": "2026-09-04T10:45:00Z",
+      "relativeTime": "vor wenigen Tagen",
+      "authorName": "Amatra",
+      "authorPhotoUri": "",
+      "authorUri": "",
+      "reviewUri": ""
+    },
     {
       "id": "bp-melli",
       "rating": 5,
