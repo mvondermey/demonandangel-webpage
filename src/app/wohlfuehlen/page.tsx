@@ -25,9 +25,9 @@ export default function WohlfuehlenPage() {
     <>
       <MarketingHero
         eyebrow="Fokus auf Wohlbefinden"
-        title="Fuehle dich wohl in deiner Haut"
+        title="Fühle dich wohl in deiner Haut"
         description="Dauerhafte Haarentfernung kann den Alltag leichter machen: weniger Rasur, weniger Hautirritationen und mehr Freiheit in Kleidung, Sport und Sommermomenten."
-        highlights={['Diskrete Ganzkoerper-Behandlungen', 'Weibliche oder maennliche Behandler', 'Zentral in Frankfurt']}
+        highlights={['Diskrete Ganzkörper-Behandlungen', 'Weibliche oder männliche Behandler', 'Zentral in Frankfurt']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
@@ -200,8 +200,8 @@ export default function WohlfuehlenPage() {
       </section>
 
       <PageCTA
-        title="Bereit fuer ein unbeschwertes Koerpergefuehl?"
-        description="Waehlen Sie Ihre bevorzugte Behandlungsperson und lassen Sie sich beraten, welche Zonen Ihnen im Alltag wirklich Entlastung bringen."
+        title="Bereit für ein unbeschwertes Körpergefühl?"
+        description="Wählen Sie Ihre bevorzugte Behandlungsperson und lassen Sie sich beraten, welche Zonen Ihnen im Alltag wirklich Entlastung bringen."
         primaryAction={{ label: 'Kostenlos beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

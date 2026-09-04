@@ -57,9 +57,9 @@ export default function TechnologiePage() {
     <>
       <MarketingHero
         eyebrow="So arbeitet unsere Technik"
-        title="Diodenlaser 3-Wellenlaengen-Technologie"
+        title="Diodenlaser 3-Wellenlängen-Technologie"
         description="Unsere Technologie kombiniert 755nm, 810nm und 1064nm, um unterschiedliche Haar- und Hauttypen gezielt, schonend und effizient zu behandeln."
-        highlights={['755nm + 810nm + 1064nm', 'Fuer verschiedene Hauttypen', 'Mit Kuehlung']}
+        highlights={['755nm + 810nm + 1064nm', 'Für verschiedene Hauttypen', 'Mit Kühlung']}
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
@@ -184,7 +184,7 @@ export default function TechnologiePage() {
 
       <PageCTA
         title="Technologie verstehen und passend beraten lassen"
-        description="Wenn Sie wissen moechten, welche Wellenlaengen und Einstellungen fuer Ihren Haut- und Haartyp sinnvoll sind, beraten wir Sie persoenlich in Frankfurt."
+        description="Wenn Sie wissen möchten, welche Wellenlängen und Einstellungen für Ihren Haut- und Haartyp sinnvoll sind, beraten wir Sie persönlich in Frankfurt."
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Kontakt aufnehmen', href: '/kontakt' }]}

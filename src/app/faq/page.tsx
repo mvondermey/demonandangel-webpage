@@ -204,7 +204,7 @@ export default function FAQPage() {
 
       <PageCTA
         title="Noch Fragen offen?"
-        description="Wenn Ihre Frage hier noch nicht beantwortet wurde, klaeren wir sie gern persoenlich per WhatsApp, Telefon oder vor Ort in Frankfurt."
+        description="Wenn Ihre Frage hier noch nicht beantwortet wurde, klären wir sie gern persönlich per WhatsApp, Telefon oder vor Ort in Frankfurt."
         primaryAction={{ label: 'WhatsApp schreiben', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
       />

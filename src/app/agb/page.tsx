@@ -13,7 +13,7 @@ export default function AGBPage() {
     <>
       <LegalPageIntro
         title="Allgemeine Geschäftsbedingungen"
-        description="Hier finden Sie die Rahmenbedingungen fuer Terminvereinbarung, Zahlung, Ausfallregelungen und Behandlungsablaeufe bei Demon (And) Angel."
+        description="Hier finden Sie die Rahmenbedingungen für Terminvereinbarung, Zahlung, Ausfallregelungen und Behandlungsabläufe bei Demon (And) Angel."
       />
 
       <section className="pb-16">

@@ -23,7 +23,7 @@ export default function KontaktPage() {
       <MarketingHero
         eyebrow="Direkter Kontakt ohne Umwege"
         title="Termin buchen oder Beratung anfragen"
-        description="Am schnellsten erreichen Sie uns per WhatsApp oder Telefon. Wir beraten Sie zu Zonen, Preisen, Behandlungsabstaenden und passenden Terminen."
+        description="Am schnellsten erreichen Sie uns per WhatsApp oder Telefon. Wir beraten Sie zu Zonen, Preisen, Behandlungsabständen und passenden Terminen."
         highlights={['WhatsApp', 'Telefon', 'Zentral in Frankfurt']}
         primaryAction={{ label: 'WhatsApp schreiben', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}

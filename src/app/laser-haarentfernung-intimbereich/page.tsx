@@ -61,10 +61,10 @@ export default function IntimbereichPage() {
   return (
     <>
       <MarketingHero
-        eyebrow="Diskret und persoenlich"
+        eyebrow="Diskret und persönlich"
         title="Laser Haarentfernung im Intimbereich"
-        description="Bikinizone und Intimbereich behandeln wir besonders diskret, schonend und mit waehlbarer Behandlungsperson in Frankfurt."
-        highlights={['Diskrete Atmosphaere', 'Weibliche oder maennliche Behandler', 'Sanfte Behandlung']}
+        description="Bikinizone und Intimbereich behandeln wir besonders diskret, schonend und mit wählbarer Behandlungsperson in Frankfurt."
+        highlights={['Diskrete Atmosphäre', 'Weibliche oder männliche Behandler', 'Sanfte Behandlung']}
         primaryAction={{ label: 'Diskret per WhatsApp anfragen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
@@ -252,8 +252,8 @@ export default function IntimbereichPage() {
       </section>
 
       <PageCTA
-        title="Bereit fuer dauerhafte Freiheit?"
-        description="Vereinbaren Sie jetzt Ihren diskreten Beratungstermin und klaeren Sie in Ruhe, welche Intimzone fuer Sie sinnvoll behandelt werden kann."
+        title="Bereit für dauerhafte Freiheit?"
+        description="Vereinbaren Sie jetzt Ihren diskreten Beratungstermin und klären Sie in Ruhe, welche Intimzone für Sie sinnvoll behandelt werden kann."
         primaryAction={{ label: 'Diskret per WhatsApp anfragen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Alle Preise ansehen', href: '/preise' }]}

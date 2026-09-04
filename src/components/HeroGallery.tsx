@@ -14,7 +14,7 @@ const heroImages = [
   '/images/hero-9',
 ]
 
-// React 18 kennt "fetchpriority" noch nicht in den JSX-Typen, gueltiges HTML ist
+// React 18 kennt "fetchpriority" noch nicht in den JSX-Typen, gültiges HTML ist
 // es trotzdem — es sagt dem Browser, dass dieses Bild das wichtigste der Seite ist.
 const HOHE_PRIORITAET = { fetchpriority: 'high' } as unknown as Record<string, string>
 
@@ -57,8 +57,8 @@ export default function HeroGallery() {
     return () => clearInterval(interval)
   }, [started])
 
-  // Immer ein Bild Vorlauf halten: sobald die Rotation laeuft, darf das jeweils
-  // naechste Bild schon in den DOM. So ist es geladen, wenn eingeblendet wird.
+  // Immer ein Bild Vorlauf halten: sobald die Rotation läuft, darf das jeweils
+  // nächste Bild schon in den DOM. So ist es geladen, wenn eingeblendet wird.
   useEffect(() => {
     if (!started) return
     const naechstes = Math.min(currentIndex + 1, heroImages.length - 1)

@@ -48,7 +48,7 @@ export default function BewertungenPage() {
       <MarketingHero
         eyebrow="Vertrauen durch echte Stimmen"
         title="Kundenbewertungen aus Frankfurt"
-        description="Lesen Sie, wie Kundinnen und Kunden unsere Beratung, Diskretion, Ergebnisse und Studioatmosphaere erlebt haben."
+        description="Lesen Sie, wie Kundinnen und Kunden unsere Beratung, Diskretion, Ergebnisse und Studioatmosphäre erlebt haben."
         highlights={[`${averageRating.toFixed(1)} Sterne`, `${totalReviews} Google Bewertungen`, 'Echte Erfahrungsberichte']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
@@ -86,8 +86,8 @@ export default function BewertungenPage() {
       </section>
 
       <PageCTA
-        title="Werden Sie unser naechster zufriedener Kunde"
-        description="Vereinbaren Sie jetzt Ihre kostenlose Erstberatung und pruefen Sie in Ruhe, welche Behandlung fuer Sie sinnvoll ist."
+        title="Werden Sie unser nächster zufriedener Kunde"
+        description="Vereinbaren Sie jetzt Ihre kostenlose Erstberatung und prüfen Sie in Ruhe, welche Behandlung für Sie sinnvoll ist."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

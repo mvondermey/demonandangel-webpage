@@ -18,9 +18,9 @@ export default function SitzungenSeite() {
   return (
     <>
       <MarketingHero
-        eyebrow="Eine der haeufigsten Fragen"
+        eyebrow="Eine der häufigsten Fragen"
         title="Wie viele Sitzungen braucht man?"
-        description="Die meisten Zonen benoetigen mehrere Sitzungen, weil Haare in unterschiedlichen Wachstumsphasen aktiv sind. Hier sehen Sie, womit Sie realistisch planen koennen."
+        description="Die meisten Zonen benötigen mehrere Sitzungen, weil Haare in unterschiedlichen Wachstumsphasen aktiv sind. Hier sehen Sie, womit Sie realistisch planen können."
         highlights={['Meist 4-6 Sitzungen', 'Abstand 4-8 Wochen', 'Individueller Plan']}
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
@@ -292,8 +292,8 @@ export default function SitzungenSeite() {
       </section>
 
       <PageCTA
-        title="Individuelle Beratung fuer Ihren Behandlungsplan"
-        description="In einem kostenlosen Beratungsgespraech analysieren wir Haut, Haare und Zielzonen und planen realistische Abstaende und Sitzungszahlen."
+        title="Individuelle Beratung für Ihren Behandlungsplan"
+        description="In einem kostenlosen Beratungsgespräch analysieren wir Haut, Haare und Zielzonen und planen realistische Abstände und Sitzungszahlen."
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Kontakt aufnehmen', href: '/kontakt' }]}

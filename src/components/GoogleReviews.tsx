@@ -4,10 +4,10 @@
  * Zeigt die Google-Bewertungen an - ausschliesslich mit Daten aus
  * src/lib/reviews.ts (Quelle: Google Places API, siehe tools/google-reviews).
  *
- * Wichtig: Hier duerfen NIE ausgedachte Kundenstimmen stehen. Bis Ende August
+ * Wichtig: Hier dürfen NIE ausgedachte Kundenstimmen stehen. Bis Ende August
  * 2026 standen an dieser Stelle Platzhalter-Testimonials aus dem Template,
  * ausgewiesen als "Google Bewertungen" - erfundene Verbraucherbewertungen sind
- * nach UWG unzulaessig. Wenn keine echten Rezensionen vorliegen, zeigt die
+ * nach UWG unzulässig. Wenn keine echten Rezensionen vorliegen, zeigt die
  * Komponente nur die verifizierte Gesamtbewertung und verlinkt auf Google.
  *
  * Google verlangt beim Anzeigen von Rezensionen die Nennung des Autors
@@ -125,11 +125,11 @@ function ReviewCard({ review }: { review: GoogleReview }) {
 type Props = {
   /** Wie viele Rezensionen maximal angezeigt werden. */
   limit?: number
-  /** Ueberschrift ueber dem Block. */
+  /** Überschrift über dem Block. */
   heading?: string
-  /** Rahmen-Section mitzeichnen (auf der Bewertungsseite nicht noetig). */
+  /** Rahmen-Section mitzeichnen (auf der Bewertungsseite nicht nötig). */
   withSection?: boolean
-  /** Zusaetzlicher Button "Bewertung schreiben". */
+  /** Zusätzlicher Button "Bewertung schreiben". */
   showWriteCta?: boolean
   children?: React.ReactNode
 }

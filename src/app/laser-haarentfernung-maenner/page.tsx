@@ -33,10 +33,10 @@ export default function MaennerPage() {
   return (
     <>
       <MarketingHero
-        eyebrow="Speziell fuer Maenner"
-        title="Laser Haarentfernung fuer Maenner"
-        description="Ruecken, Brust, Bauch, Bart und weitere Zonen behandeln wir diskret, effizient und auf dickes Maennerhaar abgestimmt."
-        highlights={['Maennliche Behandler verfuegbar', 'Spezialisiert auf Maennerhaut', 'Ruecken, Brust, Bauch']}
+        eyebrow="Speziell für Männer"
+        title="Laser Haarentfernung für Männer"
+        description="Rücken, Brust, Bauch, Bart und weitere Zonen behandeln wir diskret, effizient und auf dickes Männerhaar abgestimmt."
+        highlights={['Männliche Behandler verfügbar', 'Spezialisiert auf Männerhaut', 'Rücken, Brust, Bauch']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
@@ -202,8 +202,8 @@ export default function MaennerPage() {
       </section>
 
       <PageCTA
-        title="Bereit fuer Ihre erste Behandlung?"
-        description="Vereinbaren Sie jetzt Ihren Termin und lassen Sie sich beraten, welche Kombinationen fuer Ruecken, Brust, Bauch oder Intimbereich sinnvoll sind."
+        title="Bereit für Ihre erste Behandlung?"
+        description="Vereinbaren Sie jetzt Ihren Termin und lassen Sie sich beraten, welche Kombinationen für Rücken, Brust, Bauch oder Intimbereich sinnvoll sind."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Alle Preise ansehen', href: '/preise' }]}

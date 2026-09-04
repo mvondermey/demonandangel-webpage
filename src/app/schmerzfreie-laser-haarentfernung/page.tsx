@@ -80,8 +80,8 @@ export default function SchmerzfreiPage() {
       <MarketingHero
         eyebrow="Komfort als Behandlungsziel"
         title="Schmerzfreie Laser Haarentfernung"
-        description="Unsere moderne 3-Wellenlaengen-Technologie mit integrierter Kuehlung sorgt fuer eine besonders angenehme Behandlung ohne Betaeubung."
-        highlights={['Besonders angenehm', 'Integrierte Kuehlung', 'Fuer empfindliche Haut']}
+        description="Unsere moderne 3-Wellenlängen-Technologie mit integrierter Kühlung sorgt für eine besonders angenehme Behandlung ohne Betäubung."
+        highlights={['Besonders angenehm', 'Integrierte Kühlung', 'Für empfindliche Haut']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
@@ -181,7 +181,7 @@ export default function SchmerzfreiPage() {
         </div>
       </section>
 
-      {/* Behandlungsgefuehl - sachliche Beschreibung statt Kundenzitat */}
+      {/* Behandlungsgefühl - sachliche Beschreibung statt Kundenzitat */}
       <section className="py-16 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
@@ -295,8 +295,8 @@ export default function SchmerzfreiPage() {
       </section>
 
       <PageCTA
-        title="Bereit fuer eine besonders angenehme Behandlung?"
-        description="Vereinbaren Sie jetzt Ihren Termin und erfahren Sie, wie entspannt dauerhafte Haarentfernung mit moderner Kuehlung sein kann."
+        title="Bereit für eine besonders angenehme Behandlung?"
+        description="Vereinbaren Sie jetzt Ihren Termin und erfahren Sie, wie entspannt dauerhafte Haarentfernung mit moderner Kühlung sein kann."
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

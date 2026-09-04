@@ -24,7 +24,7 @@ export default function WhyDemonAngelPage() {
       <MarketingHero
         eyebrow="Unsere Geschichte und Haltung"
         title="Warum Demon (And) Angel?"
-        description="Unser Name steht fuer die Balance zwischen wirksamer Lasertechnologie und sanfter, diskreter Behandlung. Genau diese Kombination praegt jede Beratung und jede Sitzung."
+        description="Unser Name steht für die Balance zwischen wirksamer Lasertechnologie und sanfter, diskreter Behandlung. Genau diese Kombination prägt jede Beratung und jede Sitzung."
         highlights={['Wirksamkeit', 'Sanftheit', 'Vertrauen']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
@@ -37,13 +37,13 @@ export default function WhyDemonAngelPage() {
           <div className="card">
             <div className="space-y-5 text-lg text-white/80 leading-relaxed">
               <p>
-                In der Welt der Schoenheitsbehandlungen suchen wir nach dem richtigen Gleichgewicht. Zu viel Kraft kann verletzen, zu viel Sanftheit kann unwirksam sein. Bei Demon (And) Angel verbinden wir beides bewusst.
+                In der Welt der Schönheitsbehandlungen suchen wir nach dem richtigen Gleichgewicht. Zu viel Kraft kann verletzen, zu viel Sanftheit kann unwirksam sein. Bei Demon (And) Angel verbinden wir beides bewusst.
               </p>
               <p>
-                Unsere Philosophie entstand aus der Erkenntnis, dass moderne Lasertechnologie nur dann ueberzeugt, wenn sie wirksam, hautschonend und vertrauensvoll eingesetzt wird. Es geht um mehr als Haarentfernung: Es geht um Wohlbefinden, Sicherheit und gute Entscheidungen.
+                Unsere Philosophie entstand aus der Erkenntnis, dass moderne Lasertechnologie nur dann überzeugt, wenn sie wirksam, hautschonend und vertrauensvoll eingesetzt wird. Es geht um mehr als Haarentfernung: Es geht um Wohlbefinden, Sicherheit und gute Entscheidungen.
               </p>
               <p>
-                Der Name &quot;Demon (And) Angel&quot; spiegelt genau diese Dualitaet wider: praezise Kraft trifft auf fuersorgliche Behandlung. Das Ergebnis ist eine Erfahrung, die effektiv ist und sich gleichzeitig gut anfuehlt.
+                Der Name &quot;Demon (And) Angel&quot; spiegelt genau diese Dualität wider: präzise Kraft trifft auf fürsorgliche Behandlung. Das Ergebnis ist eine Erfahrung, die effektiv ist und sich gleichzeitig gut anfühlt.
               </p>
             </div>
           </div>
@@ -199,7 +199,7 @@ export default function WhyDemonAngelPage() {
 
       <PageCTA
         title="Erleben Sie die Balance in der Praxis"
-        description="Wenn Sie wissen moechten, wie wir Technologie, Diskretion und persoenliche Betreuung kombinieren, beraten wir Sie gern direkt zu Ihrer passenden Behandlung."
+        description="Wenn Sie wissen möchten, wie wir Technologie, Diskretion und persönliche Betreuung kombinieren, beraten wir Sie gern direkt zu Ihrer passenden Behandlung."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

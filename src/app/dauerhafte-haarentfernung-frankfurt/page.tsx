@@ -204,10 +204,10 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
       />
 
       <MarketingHero
-        eyebrow="Hauptseite fuer lokale Suche"
+        eyebrow="Hauptseite für lokale Suche"
         title="Dauerhafte Haarentfernung in Frankfurt"
-        description="Professionelle Laser-Haarentfernung mit moderner 3-Wellenlaengen-Diodenlaser-Technologie. Schonend, diskret und fuer Frauen und Maenner geeignet."
-        highlights={['NiSV-zertifiziert', `Ab ${PREIS.oberlippe} EUR`, 'Fuer alle Hauttypen']}
+        description="Professionelle Laser-Haarentfernung mit moderner 3-Wellenlängen-Diodenlaser-Technologie. Schonend, diskret und für Frauen und Männer geeignet."
+        highlights={['NiSV-zertifiziert', `Ab ${PREIS.oberlippe} EUR`, 'Für alle Hauttypen']}
         primaryAction={{ label: 'Kostenlose Beratung', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
         align="center"
@@ -1323,8 +1323,8 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
       </section>
 
       <PageCTA
-        title="Bereit fuer dauerhaft glatte Haut?"
-        description="Vereinbaren Sie jetzt Ihre kostenlose Beratung und erfahren Sie, welche Zonen sinnvoll sind, mit welchen Abstaenden Sie rechnen sollten und welche Preise realistisch sind."
+        title="Bereit für dauerhaft glatte Haut?"
+        description="Vereinbaren Sie jetzt Ihre kostenlose Beratung und erfahren Sie, welche Zonen sinnvoll sind, mit welchen Abständen Sie rechnen sollten und welche Preise realistisch sind."
         primaryAction={{ label: 'WhatsApp: 0152 38228127', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Kontaktformular', href: '/kontakt' }}
       />

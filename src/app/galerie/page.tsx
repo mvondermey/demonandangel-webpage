@@ -32,10 +32,10 @@ export default function GaleriePage() {
   return (
     <>
       <MarketingHero
-        eyebrow="Einblick in Studio und Atmosphaere"
+        eyebrow="Einblick in Studio und Atmosphäre"
         title="Fotogalerie"
-        description="Sehen Sie unser Studio, die moderne Ausstattung und die ruhige Atmosphaere fuer diskrete, professionelle Laser Haarentfernung in Frankfurt."
-        highlights={['Moderne Ausstattung', 'Diskrete Raeume', 'Angenehme Atmosphaere']}
+        description="Sehen Sie unser Studio, die moderne Ausstattung und die ruhige Atmosphäre für diskrete, professionelle Laser Haarentfernung in Frankfurt."
+        highlights={['Moderne Ausstattung', 'Diskrete Räume', 'Angenehme Atmosphäre']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Kontakt', href: '/kontakt' }]}
@@ -102,8 +102,8 @@ export default function GaleriePage() {
       </section>
 
       <PageCTA
-        title="Ueberzeugen Sie sich selbst vor Ort"
-        description="Besuchen Sie unser Studio in Frankfurt und erleben Sie, wie angenehm professionelle Laser Haarentfernung geplant und durchgefuehrt werden kann."
+        title="Überzeugen Sie sich selbst vor Ort"
+        description="Besuchen Sie unser Studio in Frankfurt und erleben Sie, wie angenehm professionelle Laser Haarentfernung geplant und durchgeführt werden kann."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

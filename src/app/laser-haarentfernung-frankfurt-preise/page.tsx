@@ -10,9 +10,9 @@ import { waHref, WA_KERN } from '@/lib/kontakt'
 
 // Diese Seite beantwortet die Kostenfrage ("Was kostet das bei mir?").
 // Die kanonische Preisliste bleibt /preise — hier wird bewusst nicht die
-// vollstaendige Liste wiederholt, sondern erklaert, wovon der Preis abhaengt.
+// vollständige Liste wiederholt, sondern erklärt, wovon der Preis abhängt.
 // CEO-Entscheid 29.08.: KEINE Serien-Gesamtsummen auf der Seite — die Zahl
-// wurde nirgends nachgefragt und macht die Seite auf dem Handy unuebersichtlich.
+// wurde nirgends nachgefragt und macht die Seite auf dem Handy unübersichtlich.
 
 const SITZUNGEN_MIN = 4
 const SITZUNGEN_MAX = 6

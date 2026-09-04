@@ -46,7 +46,7 @@ export default function Footer() {
               Lassen Sie sich ehrlich beraten, bevor Sie sich entscheiden.
             </h2>
             <p className="mt-3 max-w-2xl text-white/70">
-              Wir klaeren Aufwand, geeignete Zonen, sinnvolle Sitzungsabstaende und realistische Ergebnisse direkt am Anfang.
+              Wir klären Aufwand, geeignete Zonen, sinnvolle Sitzungsabstände und realistische Ergebnisse direkt am Anfang.
             </p>
             <div className="mt-5 flex flex-wrap gap-3 text-sm text-white/70">
               <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2">

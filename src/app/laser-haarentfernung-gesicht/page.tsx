@@ -61,10 +61,10 @@ export default function GesichtPage() {
   return (
     <>
       <MarketingHero
-        eyebrow="Praezise fuer sichtbare Zonen"
+        eyebrow="Präzise für sichtbare Zonen"
         title="Laser Haarentfernung im Gesicht"
-        description="Oberlippe, Kinn, Wangen oder Koteletten behandeln wir besonders praezise, hautschonend und alltagstauglich in Frankfurt."
-        highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, 'Kurze Behandlungszeiten', 'Fuer Frauen und Maenner']}
+        description="Oberlippe, Kinn, Wangen oder Koteletten behandeln wir besonders präzise, hautschonend und alltagstauglich in Frankfurt."
+        highlights={[`Oberlippe ab ${PREIS.oberlippe} EUR`, 'Kurze Behandlungszeiten', 'Für Frauen und Männer']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
@@ -252,8 +252,8 @@ export default function GesichtPage() {
       </section>
 
       <PageCTA
-        title="Bereit fuer ein haarfreies Gesicht?"
-        description="Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin und erfahren Sie, welche Gesichtszone fuer Sie sinnvoll und hautschonend behandelbar ist."
+        title="Bereit für ein haarfreies Gesicht?"
+        description="Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin und erfahren Sie, welche Gesichtszone für Sie sinnvoll und hautschonend behandelbar ist."
         primaryAction={{ label: 'Kostenlos beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Alle Preise ansehen', href: '/preise' }]}

@@ -32,15 +32,15 @@ export default function FrauenPage() {
   return (
     <>
       <MarketingHero
-        eyebrow="Speziell fuer Frauen"
-        title="Laser Haarentfernung fuer Frauen"
-        description="Seidig glatte Haut ohne taegliches Rasieren. Beine, Achseln, Bikinizone und weitere Zonen behandeln wir schonend und diskret in Frankfurt."
+        eyebrow="Speziell für Frauen"
+        title="Laser Haarentfernung für Frauen"
+        description="Seidig glatte Haut ohne tägliches Rasieren. Beine, Achseln, Bikinizone und weitere Zonen behandeln wir schonend und diskret in Frankfurt."
         highlights={['Weibliche Behandlerinnen', 'Sanfte Behandlung', 'Beine, Bikini, Achseln']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
           { label: 'Preise', href: '/preise' },
-          { label: 'Maenner', href: '/laser-haarentfernung-maenner' },
+          { label: 'Männer', href: '/laser-haarentfernung-maenner' },
           { label: 'Kontakt', href: '/kontakt' },
         ]}
       />
@@ -208,8 +208,8 @@ export default function FrauenPage() {
       </section>
 
       <PageCTA
-        title="Bereit fuer seidig glatte Haut?"
-        description="Vereinbaren Sie jetzt Ihren Termin und erleben Sie, wie viel Alltag Sie mit dauerhaft glatter Haut sparen koennen."
+        title="Bereit für seidig glatte Haut?"
+        description="Vereinbaren Sie jetzt Ihren Termin und erleben Sie, wie viel Alltag Sie mit dauerhaft glatter Haut sparen können."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Alle Preise ansehen', href: '/preise' }]}

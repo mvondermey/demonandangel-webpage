@@ -1,8 +1,8 @@
 // Zentrale Preisquelle — die EINZIGE Stelle, an der Preise gepflegt werden.
-// CEO-Entscheid 26.08.2026: Die Preisliste von /preise gilt ueberall auf der
-// Website. Wer hier aendert, aendert alle Seiten (Startseite, /preise,
+// CEO-Entscheid 26.08.2026: Die Preisliste von /preise gilt überall auf der
+// Website. Wer hier ändert, ändert alle Seiten (Startseite, /preise,
 // /preise-pdf, Frankfurt-Preise-Seite, Meta-Descriptions, Schema.org).
-// Muster analog zu reviews.ts (eine Quelle fuer die Bewertungszahl).
+// Muster analog zu reviews.ts (eine Quelle für die Bewertungszahl).
 
 export const PREIS = {
   // Gesicht
@@ -18,7 +18,7 @@ export const PREIS = {
   // Beine
   unterschenkel: 89,
   oberschenkel: 89,
-  // Oberkoerper
+  // Oberkörper
   bauch: 69,
   brust: 69,
   untererRuecken: 69,
@@ -35,7 +35,7 @@ export const PREIS = {
   ganzkoerperAlt: 350,
 } as const
 
-/** Guenstigste Einzelzone — Grundlage des "ab 29 €"-Claims. */
+/** Günstigste Einzelzone — Grundlage des "ab 29 €"-Claims. */
 export const MIN_PREIS = PREIS.oberlippe
 
 // Bewusst KEINE Kombi-Preise (CEO 26.08.: "weglassen") — kommuniziert werden

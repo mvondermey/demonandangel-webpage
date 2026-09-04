@@ -868,8 +868,8 @@ export default function Home() {
       </div>
 
       <PageCTA
-        title="Bereit fuer dauerhafte Haarentfernung?"
-        description="Schmerzfrei, effektiv und fuer alle Hauttypen geeignet. Starten Sie mit einer kostenlosen Beratung und klaeren Sie Preise, Zonen und realistische Sitzungszahlen direkt am Anfang."
+        title="Bereit für dauerhafte Haarentfernung?"
+        description="Schmerzfrei, effektiv und für alle Hauttypen geeignet. Starten Sie mit einer kostenlosen Beratung und klären Sie Preise, Zonen und realistische Sitzungszahlen direkt am Anfang."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
