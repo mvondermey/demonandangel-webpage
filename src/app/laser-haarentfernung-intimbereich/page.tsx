@@ -22,7 +22,7 @@ export const metadata: Metadata = createPageMetadata({
 
 const vorteile = [
   'Diskrete Behandlung in privater Atmosphäre',
-  'Weibliche/männliche Behandlungsperson wählbar',
+  'Behandlerin oder Behandler – passend zu Ihnen',
   'Schmerzfrei mit fortschrittlicher Kühltechnologie',
   'Keine eingewachsenen Haare mehr',
   'Keine Hautirritationen mehr',
@@ -63,8 +63,8 @@ export default function IntimbereichPage() {
       <MarketingHero
         eyebrow="Diskret und persönlich"
         title="Laser Haarentfernung im Intimbereich"
-        description="Bikinizone und Intimbereich behandeln wir besonders diskret, schonend und mit wählbarer Behandlungsperson in Frankfurt."
-        highlights={['Diskrete Atmosphäre', 'Weibliche oder männliche Behandler', 'Sanfte Behandlung']}
+        description="Bikinizone und Intimbereich behandeln wir besonders diskret und schonend in Frankfurt – Behandlerin oder Behandler, so, wie es zu Ihnen passt."
+        highlights={['Diskrete Atmosphäre', 'Behandlerin oder Behandler', 'Sanfte Behandlung']}
         primaryAction={{ label: 'Diskret per WhatsApp anfragen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
@@ -89,7 +89,7 @@ export default function IntimbereichPage() {
               </p>
               <p>
                 <strong className="text-white">Besonders diskret.</strong> Privater Behandlungsraum, keine Wartezeiten, 
-                und Sie können zwischen weiblicher oder männlicher Behandlungsperson wählen.
+                und Sie werden von einer Behandlerin oder einem Behandler behandelt – so, wie es zu Ihnen passt.
               </p>
               <p>
                 <strong className="text-white">Keine eingewachsenen Haare mehr.</strong> Keine Rasierpickel. 
@@ -228,8 +228,8 @@ export default function IntimbereichPage() {
                 a: 'Nein! Unsere moderne Laser-Technologie mit Kühlung macht die Behandlung nahezu schmerzfrei. Sie fühlen nur ein leichtes Wärmegefühl.'
               },
               {
-                q: 'Kann ich eine weibliche Behandlungsperson wählen?',
-                a: 'Ja, selbstverständlich! Bei der Terminbuchung können Sie Ihre bevorzugte Behandlungsperson angeben. Wir legen größten Wert auf Ihr Wohlbefinden.'
+                q: 'Wer behandelt mich?',
+                a: 'Behandlerin oder Behandler – so, wie es zu Ihnen passt. In der Regel ordnen wir das passend zu; haben Sie einen Wunsch, sagen Sie ihn uns einfach bei der Terminanfrage. Wir legen größten Wert auf Ihr Wohlbefinden.'
               },
               {
                 q: 'Wie viele Behandlungen brauche ich für den Intimbereich?',

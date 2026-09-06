@@ -27,7 +27,7 @@ export default function WohlfuehlenPage() {
         eyebrow="Fokus auf Wohlbefinden"
         title="Fühle dich wohl in deiner Haut"
         description="Dauerhafte Haarentfernung kann den Alltag leichter machen: weniger Rasur, weniger Hautirritationen und mehr Freiheit in Kleidung, Sport und Sommermomenten."
-        highlights={['Diskrete Ganzkörper-Behandlungen', 'Weibliche oder männliche Behandler', 'Zentral in Frankfurt']}
+        highlights={['Diskrete Ganzkörper-Behandlungen', 'Behandlerin oder Behandler – passend zu Dir', 'Zentral in Frankfurt']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
@@ -83,7 +83,7 @@ export default function WohlfuehlenPage() {
                 Lust auf ein unbeschwertes Körpergefühl, ohne Haare und ohne viel Zeitaufwand? Wir bieten diskrete Ganzkörper-Behandlungen für eine dauerhafte haarentfernung für Mann und Frau. (Laser Haarentfernung).
               </p>
               <p className="text-xl text-white/70 mb-8">
-                Wähle ganz einfach Deine weibliche oder männliche Behandlungsperson und los geht’s!
+                Behandlerin oder Behandler – so, wie es zu Dir passt. Und los geht’s!
               </p>
               <div className="flex items-center gap-2 text-white/60 mb-8">
                 <MapPin className="h-5 w-5" />
@@ -201,7 +201,7 @@ export default function WohlfuehlenPage() {
 
       <PageCTA
         title="Bereit für ein unbeschwertes Körpergefühl?"
-        description="Wählen Sie Ihre bevorzugte Behandlungsperson und lassen Sie sich beraten, welche Zonen Ihnen im Alltag wirklich Entlastung bringen."
+        description="Lassen Sie sich beraten, welche Zonen Ihnen im Alltag wirklich Entlastung bringen – Behandlerin oder Behandler, so, wie es zu Ihnen passt."
         primaryAction={{ label: 'Kostenlos beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

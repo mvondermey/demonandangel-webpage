@@ -278,7 +278,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <h2 className="section-heading">Unsere Behandlungen</h2>
             <p className="text-white/60 max-w-2xl mx-auto">
-              Wählen Sie Ihre weibliche oder männliche Behandlungsperson. 
+              Behandlerin oder Behandler – so, wie es zu Ihnen passt. 
               Wir bieten diskrete Ganzkörper-Behandlungen für Mann und Frau.
             </p>
           </div>
@@ -389,7 +389,7 @@ export default function Home() {
                 <li>• Po-Falte – {PREIS.poFalte}€</li>
                 <li>• Gesäß – {PREIS.gesaess}€</li>
                 <li>• Diskret & professionell</li>
-                <li>• Wahlweise weibliche/männliche Behandler</li>
+                <li>• Behandlerin oder Behandler, passend zu Ihnen</li>
               </ul>
             </div>
           </div>

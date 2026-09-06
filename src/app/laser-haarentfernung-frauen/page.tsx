@@ -35,7 +35,7 @@ export default function FrauenPage() {
         eyebrow="Speziell für Frauen"
         title="Laser Haarentfernung für Frauen"
         description="Seidig glatte Haut ohne tägliches Rasieren. Beine, Achseln, Bikinizone und weitere Zonen behandeln wir schonend und diskret in Frankfurt."
-        highlights={['Weibliche Behandlerinnen', 'Sanfte Behandlung', 'Beine, Bikini, Achseln']}
+        highlights={['Behandlerin oder Behandler – passend zu Ihnen', 'Sanfte Behandlung', 'Beine, Bikini, Achseln']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
@@ -185,7 +185,7 @@ export default function FrauenPage() {
               },
               {
                 q: 'Kann ich eine weibliche Behandlerin wählen?',
-                a: 'Ja, selbstverständlich! Bei der Terminbuchung können Sie Ihre bevorzugte Behandlerin angeben. Ihr Wohlbefinden ist uns wichtig.'
+                a: 'Ja. Frauen werden bei uns in der Regel von einer Behandlerin behandelt – und wenn Sie einen anderen Wunsch haben, sagen Sie ihn uns einfach bei der Terminanfrage. Ihr Wohlbefinden ist uns wichtig.'
               },
               {
                 q: 'Wie viele Behandlungen brauche ich?',

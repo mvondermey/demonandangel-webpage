@@ -118,7 +118,7 @@ const faqCategories = [
       },
       {
         question: 'Kann ich eine weibliche oder männliche Behandlungsperson wählen?',
-        answer: 'Ja, selbstverständlich! Bei der Terminbuchung können Sie Ihre bevorzugte Behandlungsperson angeben. Wir legen großen Wert auf Ihre Privatsphäre und Wohlbefinden.',
+        answer: 'Behandlerin oder Behandler – so, wie es zu Ihnen passt. In der Regel ordnen wir das passend zu; haben Sie einen Wunsch, sagen Sie ihn uns einfach bei der Terminanfrage. Wir legen großen Wert auf Ihre Privatsphäre und Ihr Wohlbefinden.',
       },
       {
         question: 'Welche Körperzonen können behandelt werden?',
