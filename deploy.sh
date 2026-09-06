@@ -24,6 +24,18 @@ cd "$REPO"
 npm run build
 test -f out/index.html || { echo "FEHLER: out/index.html fehlt nach Build"; exit 1; }
 
+# Rauchprobe gegen den gerade gebauten Stand — laeuft VOR dem Upload, damit ein
+# Befund (falsche Bewertungszahl, fehlende Seite, verlorener WhatsApp-Knopf,
+# Preis abweichend von prices.ts) das Deployment stoppt statt live zu gehen.
+# Gleiche Pruefung von Hand: npm run smoke
+echo "== Rauchprobe =="
+node tools/smoke/check_build.js || {
+  echo ""
+  echo "ABBRUCH: Die Rauchprobe hat Befunde — es wurde NICHTS hochgeladen."
+  echo "Befunde oben lesen, beheben, danach deploy.sh neu starten."
+  exit 1
+}
+
 echo "== Backup auf dem Host (letzte 3 werden behalten) =="
 $RSSH "cd demonandangel.eu && tar czf httpdocs-backup-\$(date +%Y%m%d-%H%M%S).tar.gz httpdocs && ls -t httpdocs-backup-*.tar.gz | tail -n +4 | xargs -r rm --"
 
