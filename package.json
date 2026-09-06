@@ -7,7 +7,9 @@
     "build": "next build",
     "export": "next build && next export",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "smoke": "node tools/smoke/check_build.js",
+    "test": "node tools/smoke/check_build.js"
   },
   "dependencies": {
     "lucide-react": "^0.294.0",

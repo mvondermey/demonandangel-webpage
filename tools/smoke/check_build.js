@@ -1,0 +1,294 @@
+#!/usr/bin/env node
+/**
+ * Rauchprobe fuer den ausgelieferten Build (out/).
+ *
+ * WARUM DIESE DATEI EXISTIERT
+ * ---------------------------
+ * Bis 06.09.2026 war `__tests__/homepage.test.js` der einzige "Test" des
+ * Projekts. Er lief seit Langem nicht: es gibt kein jest, kein
+ * @testing-library, kein `npm test`, und er importierte `../app/page` — ein
+ * Pfad, den es nicht gibt (die Seiten liegen unter `src/app/`). Zwei seiner
+ * fuenf Erwartungen ("Versuche mal eine dauerhafte Haarentfernung mit Laser",
+ * "Total schmerzfrei") standen ausserdem gar nicht mehr auf der Startseite.
+ * Er haette also selbst repariert nur Falsches geprueft.
+ *
+ * Statt ein Test-Framework nachzuruesten, prueft dieses Skript das, was bei
+ * einem Deployment tatsaechlich Geld kostet, wenn es kaputt ist: eine falsche
+ * WhatsApp-Nummer, ein leerer Buchungsknopf, eine fehlende Seite, eine zu hohe
+ * Bewertungszahl (UWG), ein Preis, der nicht mehr zur Preisquelle passt.
+ * Es braucht KEINE Abhaengigkeiten — nur node und ein gebautes out/.
+ *
+ * Aufruf:  node tools/smoke/check_build.js
+ * Exit 0 = alles gruen, Exit 1 = mindestens ein Befund.
+ * Gedacht als Schritt VOR deploy.sh.
+ */
+
+'use strict'
+
+const fs = require('fs')
+const path = require('path')
+
+const ROOT = path.resolve(__dirname, '..', '..')
+const OUT = path.join(ROOT, 'out')
+const SRC = path.join(ROOT, 'src')
+
+const befunde = []
+const hinweise = []
+let geprueft = 0
+
+const fehler = (msg) => befunde.push(msg)
+const hinweis = (msg) => hinweise.push(msg)
+
+// ---------------------------------------------------------------------------
+// Quellen der Wahrheit einlesen (bewusst per Regex, damit kein TS-Build noetig
+// ist — die Konstanten sind einfache Literale und aendern sich selten).
+// ---------------------------------------------------------------------------
+
+const kontaktTs = fs.readFileSync(path.join(SRC, 'lib', 'kontakt.ts'), 'utf8')
+
+const literal = (name, quelle) => {
+  const m = quelle.match(new RegExp(`export const ${name}\\s*=\\s*'([^']*)'`))
+  if (!m) throw new Error(`Konstante ${name} nicht gefunden — Quelle umgebaut?`)
+  return m[1]
+}
+
+const TELEFON_ANZEIGE = literal('TELEFON_ANZEIGE', kontaktTs)
+const WHATSAPP_NUMMER = literal('WHATSAPP_NUMMER', kontaktTs)
+
+// WA_KERN steht ueber zwei Zeilen.
+const waKernMatch = kontaktTs.match(/export const WA_KERN\s*=\s*\n?\s*'([^']*)'/)
+if (!waKernMatch) throw new Error('WA_KERN nicht gefunden — Quelle umgebaut?')
+const WA_KERN = waKernMatch[1]
+const WA_STANDARD = WA_KERN + '.'
+
+/** WA_TEXTE aus kontakt.ts nachbauen: Werte sind entweder WA_STANDARD oder
+ *  WA_KERN + '<literal>'. Alles andere melden wir als Hinweis, statt still
+ *  daran vorbeizulaufen. */
+const waTexte = {}
+const tabelle = kontaktTs.match(/export const WA_TEXTE[^=]*=\s*\{([\s\S]*?)\n\}/)
+if (!tabelle) throw new Error('WA_TEXTE nicht gefunden — Quelle umgebaut?')
+for (const zeile of tabelle[1].split('\n')) {
+  const m = zeile.match(/^\s*'([^']+)'\s*:\s*(.+?),\s*$/)
+  if (!m) continue
+  const [, pfad, ausdruck] = m
+  if (ausdruck === 'WA_STANDARD') {
+    waTexte[pfad] = WA_STANDARD
+  } else {
+    const kern = ausdruck.match(/^WA_KERN\s*\+\s*'([^']*)'$/)
+    if (kern) waTexte[pfad] = WA_KERN + kern[1]
+    else hinweis(`WA_TEXTE['${pfad}'] ist kein einfaches Literal — ungeprueft.`)
+  }
+}
+
+const reviews = JSON.parse(
+  fs.readFileSync(path.join(SRC, 'data', 'google-reviews.json'), 'utf8')
+)
+
+const preisTs = fs.readFileSync(path.join(SRC, 'lib', 'prices.ts'), 'utf8')
+const preise = {}
+const preisBlock = preisTs.match(/export const PREIS\s*=\s*\{([\s\S]*?)\n\}/)
+if (!preisBlock) throw new Error('PREIS nicht gefunden — Quelle umgebaut?')
+for (const zeile of preisBlock[1].split('\n')) {
+  const m = zeile.match(/^\s*(\w+)\s*:\s*(\d+)\s*,/)
+  if (m) preise[m[1]] = Number(m[2])
+}
+
+// ---------------------------------------------------------------------------
+// Seitenliste: jede Route unter src/app mit einer page.tsx
+// ---------------------------------------------------------------------------
+
+const routen = ['/']
+for (const eintrag of fs.readdirSync(path.join(SRC, 'app'), { withFileTypes: true })) {
+  if (!eintrag.isDirectory()) continue
+  if (fs.existsSync(path.join(SRC, 'app', eintrag.name, 'page.tsx'))) {
+    routen.push('/' + eintrag.name)
+  }
+}
+routen.sort()
+
+const htmlPfad = (route) =>
+  route === '/' ? path.join(OUT, 'index.html') : path.join(OUT, route.slice(1), 'index.html')
+
+// ---------------------------------------------------------------------------
+// Hilfen
+// ---------------------------------------------------------------------------
+
+/** Sichtbarer Text: Skripte/Stile raus, Tags raus, Entities minimal aufloesen.
+ *  Attribute (und damit URL-Slugs) bleiben bewusst aussen vor. */
+const sichtbarerText = (html) =>
+  html
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&auml;/g, 'ä').replace(/&ouml;/g, 'ö').replace(/&uuml;/g, 'ü')
+    .replace(/&szlig;/g, 'ß').replace(/&amp;/g, '&').replace(/&#x27;|&#39;/g, "'")
+    .replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+
+/** Bekannte Transliterationen. Bewusst eine Liste und keine ae/oe/ue-Regel:
+ *  Woerter wie "aktuell", "individuell", "Neue" oder "Steuer" enthalten
+ *  dieselben Buchstabenpaare voellig zurecht. Wer eine neue Transliteration
+ *  findet, traegt sie hier nach. */
+const TRANSLITERATIONEN = [
+  'fuer', 'ueber', 'koerper', 'maenner', 'maennlich', 'ruecken', 'gesaess',
+  'schoen', 'groesse', 'haeufig', 'gefuehl', 'moeglich', 'natuerlich',
+  'persoenlich', 'zurueck', 'waehrend', 'kuerzer', 'laenger', 'unterstuetz',
+  'beruehrung', 'aufklaerung', 'vollstaendig', 'waerme', 'huelle', 'oberflaech',
+  'behaarung' /* Kontrolle: echtes Wort, darf NICHT anschlagen */,
+].filter((w) => w !== 'behaarung')
+
+// ---------------------------------------------------------------------------
+// 1. Jede Route liegt gebaut vor
+// ---------------------------------------------------------------------------
+
+const vorhanden = []
+for (const route of routen) {
+  geprueft++
+  if (fs.existsSync(htmlPfad(route))) vorhanden.push(route)
+  else fehler(`Seite fehlt im Build: ${route} (erwartet ${path.relative(ROOT, htmlPfad(route))})`)
+}
+
+if (vorhanden.length === 0) {
+  console.error('out/ ist leer oder ungebaut — erst `npm run build`, dann diese Probe.')
+  process.exit(1)
+}
+
+// ---------------------------------------------------------------------------
+// 2.-5. Pro Seite: Kontaktdaten, WhatsApp-Vorbefuellung, Transliterationen
+// ---------------------------------------------------------------------------
+
+for (const route of vorhanden) {
+  const html = fs.readFileSync(htmlPfad(route), 'utf8')
+  const text = sichtbarerText(html)
+
+  // 2. Buchungskanal: die Nummer aus kontakt.ts muss drinstehen ...
+  geprueft++
+  if (!html.includes(`wa.me/${WHATSAPP_NUMMER}`)) {
+    fehler(`${route}: kein wa.me-Link mit ${WHATSAPP_NUMMER} — Buchungskanal fehlt.`)
+  }
+  geprueft++
+  if (!html.includes(TELEFON_ANZEIGE)) {
+    fehler(`${route}: Telefonnummer ${TELEFON_ANZEIGE} steht nicht auf der Seite.`)
+  }
+
+  // ... und keine ANDERE deutsche Mobilnummer (Tippfehler, Altbestand).
+  geprueft++
+  // Ziffernrand pruefen: Google-Beitragenden-IDs in den Rezensionslinks sind
+  // lange Zahlenketten, in denen jede Handynummer als Teilstring vorkommt.
+  const fremdeNummern = new Set(
+    (html.match(/(?<![\d])(?:\+49|0)1[5-7]\d[\s/-]?\d{6,9}(?![\d])/g) || [])
+      .map((n) => n.replace(/[\s/-]/g, '').replace(/^\+49/, '0'))
+      .filter((n) => n !== TELEFON_ANZEIGE && n !== '0' + WHATSAPP_NUMMER.slice(2))
+  )
+  if (fremdeNummern.size) {
+    fehler(`${route}: fremde Mobilnummer(n) im Markup: ${[...fremdeNummern].join(', ')}`)
+  }
+
+  // 3. Vorbefuellter WhatsApp-Text der Seite (CEO-Richtung 01.09.)
+  const erwartet = waTexte[route]
+  if (erwartet) {
+    geprueft++
+    if (!html.includes(encodeURIComponent(erwartet))) {
+      fehler(`${route}: WhatsApp-Knopf traegt nicht den Text der Seite ("${erwartet}").`)
+    }
+  } else {
+    hinweis(`${route}: kein Eintrag in WA_TEXTE — Knopf faellt auf den Standardsatz zurueck.`)
+  }
+
+  // 4. Transliterationen im sichtbaren Text
+  geprueft++
+  const treffer = TRANSLITERATIONEN.filter((w) => new RegExp(w, 'i').test(text))
+  if (treffer.length) {
+    fehler(`${route}: Transliteration im sichtbaren Text: ${treffer.join(', ')}`)
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 6. Bewertungszahl — zu hoch ist eine irrefuehrende geschaeftliche Handlung
+// ---------------------------------------------------------------------------
+
+for (const route of ['/', '/bewertungen']) {
+  if (!vorhanden.includes(route)) continue
+  const text = sichtbarerText(fs.readFileSync(htmlPfad(route), 'utf8'))
+  // Kein Vorzeichen aus einer Dezimalzahl mitnehmen: "5.0 Google Bewertungen"
+  // ist die Sternnote, nicht die Anzahl.
+  const zahlen = (text.match(/(?<![\d.,])\d{1,4}\s*(?:Google-?)?\s*(?:Bewertungen|Rezensionen)/gi) || [])
+    .map((s) => Number(s.match(/\d+/)[0]))
+  geprueft++
+  if (route === '/bewertungen' && zahlen.length === 0) {
+    fehler('/bewertungen: keine Bewertungszahl im Text gefunden.')
+  }
+  for (const z of zahlen) {
+    if (z !== reviews.userRatingCount) {
+      fehler(
+        `${route}: nennt ${z} Bewertungen, google-reviews.json sagt ` +
+        `${reviews.userRatingCount} (Stand ${reviews.fetchedAt}). ` +
+        `Vor dem Deployment neu bauen.`
+      )
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 7. Preise: Kernpreise aus prices.ts stehen auf /preise
+// ---------------------------------------------------------------------------
+
+if (vorhanden.includes('/preise')) {
+  const text = sichtbarerText(fs.readFileSync(htmlPfad('/preise'), 'utf8'))
+  const pflicht = ['oberlippe', 'achseln', 'intimzone', 'ganzkoerper', 'ganzkoerperAlt']
+  for (const schluessel of pflicht) {
+    geprueft++
+    const wert = preise[schluessel]
+    if (wert === undefined) {
+      hinweis(`prices.ts kennt "${schluessel}" nicht mehr — Pflichtliste anpassen.`)
+      continue
+    }
+    if (!new RegExp(`\\b${wert}\\s*€`).test(text)) {
+      fehler(`/preise: Preis ${wert} € (${schluessel}) steht nicht auf der Seite.`)
+    }
+  }
+  geprueft++
+  const minPreis = Math.min(...Object.values(preise))
+  if (!new RegExp(`ab\\s*${minPreis}\\s*€`, 'i').test(text)) {
+    hinweis(`/preise: "ab ${minPreis} €"-Claim nicht gefunden (nur Hinweis, Formulierung frei).`)
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 8. sitemap.xml deckt alle gebauten Seiten ab
+// ---------------------------------------------------------------------------
+
+const sitemapPfad = path.join(OUT, 'sitemap.xml')
+geprueft++
+if (!fs.existsSync(sitemapPfad)) {
+  fehler('out/sitemap.xml fehlt.')
+} else {
+  const sitemap = fs.readFileSync(sitemapPfad, 'utf8')
+  // Bewusst nicht in der Sitemap: /preise-pdf ist die Druckansicht von /preise
+  // (gleicher Inhalt). Steht sie hier, ist das eine Entscheidung, kein Fehler —
+  // offen bleibt allerdings, ob sie ein noindex braucht (Duplikat von /preise).
+  const OHNE_SITEMAP = ['/preise-pdf']
+  const fehlend = vorhanden.filter((route) => {
+    const url = route === '/' ? 'https://demonandangel.eu' : `https://demonandangel.eu${route}`
+    return !sitemap.includes(`<loc>${url}</loc>`)
+  })
+  const echt = fehlend.filter((r) => !OHNE_SITEMAP.includes(r))
+  const gewollt = fehlend.filter((r) => OHNE_SITEMAP.includes(r))
+  if (echt.length) fehler(`sitemap.xml fuehrt nicht: ${echt.join(', ')}`)
+  if (gewollt.length) hinweis(`bewusst nicht in sitemap.xml: ${gewollt.join(', ')}`)
+}
+
+// ---------------------------------------------------------------------------
+// Bericht
+// ---------------------------------------------------------------------------
+
+console.log(`Rauchprobe out/ — ${vorhanden.length} Seiten, ${geprueft} Pruefungen.`)
+for (const h of hinweise) console.log(`  hinweis: ${h}`)
+if (befunde.length === 0) {
+  console.log('OK — keine Befunde.')
+  process.exit(0)
+}
+console.log('')
+for (const b of befunde) console.log(`  BEFUND: ${b}`)
+console.log(`\n${befunde.length} Befund(e). Deployment erst nach Klaerung.`)
+process.exit(1)
