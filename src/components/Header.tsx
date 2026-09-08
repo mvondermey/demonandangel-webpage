@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { Clock3, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { MIN_PREIS } from '@/lib/prices'
 import { TEL_HREF } from '@/lib/kontakt'
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews'
 import WhatsAppCta from './WhatsAppCta'
 
 const navigation = [
@@ -60,7 +61,7 @@ export default function Header() {
                 Preise ab {MIN_PREIS} EUR
               </Link>
               <Link href="/bewertungen" className="page-support-link">
-                5.0 Google Bewertungen
+                {GOOGLE_RATING.toFixed(1).replace('.', ',')} Sterne aus {GOOGLE_REVIEW_COUNT} Google Bewertungen
               </Link>
             </div>
           </div>

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight, Mail, MapPin, Phone, Facebook, Instagram, Clock, MessageCircle, ShieldCheck, Star } from 'lucide-react'
 import { TEL_HREF } from '@/lib/kontakt'
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews'
 import WhatsAppCta from './WhatsAppCta'
 
 const footerLinks = {
@@ -56,7 +57,7 @@ export default function Footer() {
               </span>
               <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2">
                 <Star className="h-4 w-4 text-yellow-400" />
-                5.0 Google Bewertung
+                {GOOGLE_RATING.toFixed(1).replace('.', ',')} Sterne aus {GOOGLE_REVIEW_COUNT} Google Bewertungen
               </span>
             </div>
           </div>
