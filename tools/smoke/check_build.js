@@ -175,8 +175,14 @@ for (const route of vorhanden) {
   geprueft++
   // Ziffernrand pruefen: Google-Beitragenden-IDs in den Rezensionslinks sind
   // lange Zahlenketten, in denen jede Handynummer als Teilstring vorkommt.
+  // Ausserdem die Build-Assetpfade herausnehmen: Next.js haengt an jeden Chunk
+  // einen Hex-Hash, und der faengt hin und wieder mit einer Ziffernfolge an, die
+  // wie eine Mobilnummer aussieht (08.09.2026: page-01639902768fe1b6.js hat das
+  // Deployment blockiert). Der Hash steht sowohl im src-Attribut als auch in der
+  // RSC-Nutzlast, deshalb wird der Pfad selbst entfernt und nicht nur das Tag.
+  const markup = html.replace(/(?:\/_next\/)?static\/[^"'\s)\\]+/g, ' ')
   const fremdeNummern = new Set(
-    (html.match(/(?<![\d])(?:\+49|0)1[5-7]\d[\s/-]?\d{6,9}(?![\d])/g) || [])
+    (markup.match(/(?<![\d])(?:\+49|0)1[5-7]\d[\s/-]?\d{6,9}(?![\d])/g) || [])
       .map((n) => n.replace(/[\s/-]/g, '').replace(/^\+49/, '0'))
       .filter((n) => n !== TELEFON_ANZEIGE && n !== '0' + WHATSAPP_NUMMER.slice(2))
   )
