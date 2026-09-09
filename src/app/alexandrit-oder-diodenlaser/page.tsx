@@ -240,7 +240,19 @@ export default function AlexandritOderDiodenlaserSeite() {
             <p className="text-white/60">Suchen Sie Ihre Zeile — die Empfehlung steht daneben.</p>
           </div>
 
-          <div className="card overflow-x-auto">
+          {/* Mobil: gestapelte Karten - 89 % der organischen Klicks kommen vom Handy (Befund 28.08.),
+              eine seitlich scrollende Tabelle waere dort die schlechtere Antwort. */}
+          <div className="space-y-4 md:hidden">
+            {entscheidung.map((e) => (
+              <div key={e.fall} className="card">
+                <h3 className="mb-2 text-lg font-semibold text-white">{e.fall}</h3>
+                <p className="mb-3 font-semibold text-purple-700">{e.empfehlung}</p>
+                <p className="text-white/70">{e.warum}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="card hidden overflow-x-auto md:block">
             <table className="w-full min-w-[640px]">
               <thead>
                 <tr className="border-b border-white/10">
