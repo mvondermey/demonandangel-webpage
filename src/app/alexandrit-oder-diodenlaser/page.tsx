@@ -30,7 +30,7 @@ const wellenlaengen = [
   {
     nm: '755nm',
     name: 'Alexandrit',
-    farbe: 'text-demon-400',
+    farbe: 'text-demon-700',
     staerke: 'Sehr hohe Melanin-Aufnahme — spricht feines und helleres Haar am besten an.',
     grenze: 'Genau diese hohe Aufnahme macht sie auf gebräunter und dunkler Haut riskanter.',
     hauttyp: 'Heller Hauttyp (I–III)',
@@ -39,7 +39,7 @@ const wellenlaengen = [
   {
     nm: '810nm',
     name: 'Diodenlaser',
-    farbe: 'text-purple-400',
+    farbe: 'text-purple-700',
     staerke: 'Der Allrounder: gutes Verhältnis aus Wirkung und Eindringtiefe, deshalb der Standard in den meisten Studios.',
     grenze: 'Bei sehr hellem Flaum schwächer als Alexandrit, bei sehr dunkler Haut vorsichtiger zu dosieren als Nd:YAG.',
     hauttyp: 'Hell bis mittel (I–IV)',
@@ -48,7 +48,7 @@ const wellenlaengen = [
   {
     nm: '1064nm',
     name: 'Nd:YAG',
-    farbe: 'text-angel-400',
+    farbe: 'text-angel-700',
     staerke: 'Dringt am tiefsten ein und wird vom Hautpigment am wenigsten aufgenommen — die sicherste Wellenlänge für dunkle Hauttypen.',
     grenze: 'Braucht mehr Energie, wird deshalb oft als spürbarer beschrieben; feines helles Haar spricht schlechter an.',
     hauttyp: 'Mittel bis dunkel (IV–VI)',
@@ -170,7 +170,7 @@ export default function AlexandritOderDiodenlaserSeite() {
         <div className="mx-auto max-w-4xl px-6">
           <div className="card border-purple-500/20 bg-gradient-to-br from-purple-600/10 to-fuchsia-600/10">
             <div className="mb-6 flex items-start gap-4">
-              <Scale className="h-8 w-8 flex-shrink-0 text-purple-300" />
+              <Scale className="h-8 w-8 flex-shrink-0 text-purple-700" />
               <div>
                 <h2 className="mb-3 text-2xl font-bold text-white">
                   Die kurze Antwort: Die Frage ist falsch gestellt
@@ -253,7 +253,7 @@ export default function AlexandritOderDiodenlaserSeite() {
                 {entscheidung.map((e) => (
                   <tr key={e.fall} className="border-b border-white/5">
                     <td className="p-4 font-semibold text-white">{e.fall}</td>
-                    <td className="p-4 text-purple-300">{e.empfehlung}</td>
+                    <td className="p-4 text-purple-700">{e.empfehlung}</td>
                     <td className="p-4 text-white/70">{e.warum}</td>
                   </tr>
                 ))}
@@ -263,7 +263,7 @@ export default function AlexandritOderDiodenlaserSeite() {
 
           <div className="card mt-8 border-orange-500/20 bg-orange-600/5">
             <div className="flex items-start gap-4">
-              <AlertTriangle className="h-6 w-6 flex-shrink-0 text-orange-400" />
+              <AlertTriangle className="h-6 w-6 flex-shrink-0 text-orange-600" />
               <p className="text-white/80">
                 <strong className="text-white">Eine Einschränkung, die wir nicht verschweigen:</strong> Jede dieser Zeilen ist
                 eine Orientierung, kein Versprechen. Wie Ihr Haar reagiert, zeigt sich am Probefeld und an der ersten Sitzung —
@@ -292,26 +292,26 @@ export default function AlexandritOderDiodenlaserSeite() {
 
             <div className="card">
               <div className="mb-4 flex items-start gap-4">
-                <Info className="h-6 w-6 flex-shrink-0 text-purple-300" />
+                <Info className="h-6 w-6 flex-shrink-0 text-purple-700" />
                 <h3 className="text-xl font-semibold text-white">Drei Dinge entscheiden mehr als der Gerätename</h3>
               </div>
               <ul className="space-y-3 text-white/80">
                 <li className="flex items-start gap-3">
-                  <CheckCircle className="mt-1 h-5 w-5 flex-shrink-0 text-green-400" />
+                  <CheckCircle className="mt-1 h-5 w-5 flex-shrink-0 text-green-600" />
                   <span>
                     <strong className="text-white">Die Einstellung.</strong> Dasselbe Gerät kann bei zu wenig Energie wirkungslos
                     und bei zu viel gefährlich sein. Die Parameter macht der Mensch, nicht die Maschine.
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <CheckCircle className="mt-1 h-5 w-5 flex-shrink-0 text-green-400" />
+                  <CheckCircle className="mt-1 h-5 w-5 flex-shrink-0 text-green-600" />
                   <span>
                     <strong className="text-white">Die Erfahrung mit Ihrem Hauttyp.</strong> Ein Studio, das täglich helle Haut
                     behandelt, hat für Hauttyp V nicht automatisch die richtige Routine.
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <CheckCircle className="mt-1 h-5 w-5 flex-shrink-0 text-green-400" />
+                  <CheckCircle className="mt-1 h-5 w-5 flex-shrink-0 text-green-600" />
                   <span>
                     <strong className="text-white">Das Probefeld.</strong> Eine kleine Testfläche vorab kostet zehn Minuten und
                     beantwortet mehr als jedes Datenblatt.
@@ -333,7 +333,7 @@ export default function AlexandritOderDiodenlaserSeite() {
         <div className="mx-auto max-w-4xl px-6">
           <div className="card">
             <div className="mb-4 flex items-start gap-4">
-              <Sparkles className="h-6 w-6 flex-shrink-0 text-angel-400" />
+              <Sparkles className="h-6 w-6 flex-shrink-0 text-angel-700" />
               <h2 className="text-2xl font-bold text-white">Kostet die &bdquo;bessere&ldquo; Wellenlänge mehr?</h2>
             </div>
             <p className="mb-4 text-lg text-white/80">
