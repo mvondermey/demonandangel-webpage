@@ -102,17 +102,17 @@ export default function TechnologiePage() {
           <div className="grid lg:grid-cols-2 gap-12 mb-12">
             <div className="space-y-6">
               <div className="card text-center">
-                <div className="text-4xl font-bold text-demon-400 mb-2">755nm</div>
+                <div className="text-4xl font-bold text-demon-700 mb-2">755nm</div>
                 <h3 className="text-xl font-semibold text-white mb-2">Alexandrit</h3>
                 <p className="text-white/60">Ideal für helles und dünnes Haar</p>
               </div>
               <div className="card text-center">
-                <div className="text-4xl font-bold text-purple-400 mb-2">810nm</div>
+                <div className="text-4xl font-bold text-purple-700 mb-2">810nm</div>
                 <h3 className="text-xl font-semibold text-white mb-2">Diodenlaser</h3>
                 <p className="text-white/60">Klassische Lösung für mittlere Haarstärken</p>
               </div>
               <div className="card text-center">
-                <div className="text-4xl font-bold text-angel-400 mb-2">1064nm</div>
+                <div className="text-4xl font-bold text-angel-700 mb-2">1064nm</div>
                 <h3 className="text-xl font-semibold text-white mb-2">Yag-Laser</h3>
                 <p className="text-white/60">Perfekt für dunklere Hauttypen</p>
               </div>

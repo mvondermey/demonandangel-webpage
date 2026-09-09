@@ -11,7 +11,7 @@ export const metadata: Metadata = createPageMetadata({
   pathname: '/alexandrit-oder-diodenlaser',
   title: 'Alexandrit oder Diodenlaser? Der ehrliche Vergleich',
   description:
-    'Alexandrit (755nm), Diodenlaser (810nm) oder Nd:YAG (1064nm) — welcher Laser passt zu Ihrem Hauttyp und Ihrem Haar? Der Vergleich, die Grenzen jeder Wellenlänge und warum wir uns nicht entscheiden müssen.',
+    'Alexandrit ist eine Wellenlänge (755nm), kein Gerätetyp. Unser 3-Wellenlängen-Diodenlaser gibt 755nm, 810nm und 1064nm ab. Der ehrliche Vergleich: was jede Wellenlänge kann, wo sie an ihre Grenze kommt und welche zu Ihrem Hauttyp passt.',
   keywords: [
     'alexandrit laser oder diodenlaser',
     'alexandrit laser frankfurt',
@@ -29,57 +29,60 @@ const whatsappHref = waHref(WA_TEXT)
 const wellenlaengen = [
   {
     nm: '755nm',
-    name: 'Alexandrit',
+    name: 'Alexandrit-Wellenlänge',
     farbe: 'text-demon-700',
     staerke: 'Sehr hohe Melanin-Aufnahme — spricht feines und helleres Haar am besten an.',
     grenze: 'Genau diese hohe Aufnahme macht sie auf gebräunter und dunkler Haut riskanter.',
     hauttyp: 'Heller Hauttyp (I–III)',
     haar: 'Fein bis mittel',
+    beiUns: 'Eine der drei Wellenlängen unseres Diodenlasers.',
   },
   {
     nm: '810nm',
-    name: 'Diodenlaser',
+    name: 'Dioden-Wellenlänge',
     farbe: 'text-purple-700',
     staerke: 'Der Allrounder: gutes Verhältnis aus Wirkung und Eindringtiefe, deshalb der Standard in den meisten Studios.',
-    grenze: 'Bei sehr hellem Flaum schwächer als Alexandrit, bei sehr dunkler Haut vorsichtiger zu dosieren als Nd:YAG.',
+    grenze: 'Bei sehr hellem Flaum schwächer als 755nm, bei sehr dunkler Haut vorsichtiger zu dosieren als 1064nm.',
     hauttyp: 'Hell bis mittel (I–IV)',
     haar: 'Mittel bis kräftig',
+    beiUns: 'Eine der drei Wellenlängen unseres Diodenlasers.',
   },
   {
     nm: '1064nm',
-    name: 'Nd:YAG',
+    name: 'Nd:YAG-Wellenlänge',
     farbe: 'text-angel-700',
     staerke: 'Dringt am tiefsten ein und wird vom Hautpigment am wenigsten aufgenommen — die sicherste Wellenlänge für dunkle Hauttypen.',
     grenze: 'Braucht mehr Energie, wird deshalb oft als spürbarer beschrieben; feines helles Haar spricht schlechter an.',
     hauttyp: 'Mittel bis dunkel (IV–VI)',
     haar: 'Kräftig, dunkel',
+    beiUns: 'Eine der drei Wellenlängen unseres Diodenlasers.',
   },
 ]
 
 const entscheidung = [
   {
     fall: 'Helle Haut, dunkles Haar',
-    empfehlung: 'Alexandrit (755nm) führt, Diode ergänzt',
+    empfehlung: '755nm (Alexandrit-Wellenlänge) führt, 810nm ergänzt',
     warum: 'Der klassische Idealfall: viel Kontrast zwischen Haar und Haut, wenig Energie nötig.',
   },
   {
     fall: 'Helle Haut, feines oder helleres Haar',
-    empfehlung: 'Alexandrit (755nm)',
+    empfehlung: '755nm (Alexandrit-Wellenlänge)',
     warum: 'Feines Haar enthält wenig Pigment — hier zählt die Wellenlänge mit der höchsten Melanin-Aufnahme.',
   },
   {
     fall: 'Mittlerer Hauttyp, kräftiges Haar',
-    empfehlung: 'Diodenlaser (810nm)',
+    empfehlung: '810nm (Dioden-Wellenlänge)',
     warum: 'Guter Kompromiss aus Eindringtiefe und Sicherheitsabstand zum Hautpigment.',
   },
   {
     fall: 'Dunkler Hauttyp (V–VI)',
-    empfehlung: 'Nd:YAG (1064nm)',
+    empfehlung: '1064nm (Nd:YAG-Wellenlänge)',
     warum: 'Wird vom Hautpigment am wenigsten aufgenommen — deshalb die Wellenlänge der Wahl, wenn Haut und Haar wenig Kontrast haben.',
   },
   {
     fall: 'Frisch gebräunte Haut',
-    empfehlung: 'Zuerst warten — unabhängig vom Gerät',
+    empfehlung: 'Zuerst warten — unabhängig von der Wellenlänge',
     warum: 'Frische Bräune erhöht das Risiko bei jeder Wellenlänge. Die Wartezeiten stehen auf unserer Seite zu gebräunter Haut.',
   },
   {
@@ -98,7 +101,7 @@ const faqSchema = {
       name: 'Alexandrit oder Diodenlaser — was ist besser?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Keiner von beiden ist grundsätzlich besser. Alexandrit (755nm) nimmt Melanin am stärksten auf und spricht feineres, helleres Haar auf heller Haut am besten an. Der Diodenlaser (810nm) dringt tiefer ein und ist der Allrounder für mittlere Haut- und Haartypen. Entscheidend ist die Kombination aus Ihrem Hauttyp und Ihrer Haarstruktur — nicht der Gerätename.',
+        text: 'Die Frage vergleicht eigentlich zwei Wellenlängen, keine zwei Gerätetypen. 755nm — die Alexandrit-Wellenlänge — nimmt Melanin am stärksten auf und spricht feineres, helleres Haar auf heller Haut am besten an. 810nm, die klassische Dioden-Wellenlänge, dringt tiefer ein und ist der Allrounder für mittlere Haut- und Haartypen. Bei uns stellt sich die Entweder-oder-Frage nicht: Unser 3-Wellenlängen-Diodenlaser gibt 755nm, 810nm und 1064nm ab, die passende Wellenlänge wird nach Hauttyp und Haarstruktur gewählt.',
       },
     },
     {
@@ -106,7 +109,15 @@ const faqSchema = {
       name: 'Was ist ein 3-Wellenlängen-Laser?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ein 3-Wellenlängen-Laser vereint 755nm (Alexandrit), 810nm (Diode) und 1064nm (Nd:YAG) in einem Handstück. Dadurch lässt sich die Wellenlänge an Hauttyp, Haarstärke und Körperregion anpassen, statt jede Zone mit derselben Einstellung zu behandeln. Wir arbeiten mit dieser Technik.',
+        text: 'Ein 3-Wellenlängen-Diodenlaser vereint 755nm (die Alexandrit-Wellenlänge), 810nm (die Dioden-Wellenlänge) und 1064nm (Nd:YAG) in einem Handstück. Dadurch lässt sich die Wellenlänge an Hauttyp, Haarstärke und Körperregion anpassen, statt jede Zone mit derselben Einstellung zu behandeln. Genau mit dieser Technik arbeiten wir — es ist ein Gerät, nicht drei.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Haben Sie einen Alexandrit-Laser?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Wir haben keinen separaten Alexandrit-Laser, sondern einen 3-Wellenlängen-Diodenlaser, der unter anderem 755nm abgibt — genau die Wellenlänge, die klassisch mit dem Alexandrit-Laser verbunden wird. Der Unterschied liegt in der Lichtquelle: Ein klassisches Alexandrit-Gerät erzeugt die 755nm über einen Kristall, unseres über Laserdioden. Auf der Haut wirkt die Wellenlänge, und die ist dieselbe.',
       },
     },
     {
@@ -114,7 +125,7 @@ const faqSchema = {
       name: 'Welcher Laser eignet sich für dunkle Haut?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Nd:YAG mit 1064nm. Diese Wellenlänge wird vom Pigment in der Haut am wenigsten aufgenommen und dringt am tiefsten ein — deshalb gilt sie für dunklere Hauttypen (Fitzpatrick IV–VI) als die sicherste Wahl. Vor der ersten Behandlung machen wir ein Probefeld.',
+        text: 'Die Nd:YAG-Wellenlänge mit 1064nm. Sie wird vom Pigment in der Haut am wenigsten aufgenommen und dringt am tiefsten ein — deshalb gilt sie für dunklere Hauttypen (Fitzpatrick IV–VI) als die sicherste Wahl. Sie ist eine der drei Wellenlängen unseres Diodenlasers, es braucht dafür also kein zweites Gerät. Vor der ersten Behandlung machen wir ein Probefeld.',
       },
     },
     {
@@ -122,7 +133,7 @@ const faqSchema = {
       name: 'Ist der Alexandrit-Laser schmerzhafter als ein Diodenlaser?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Das Empfinden hängt mehr von Energie, Kühlung und Körperregion ab als von der Wellenlänge. Nd:YAG braucht die höchste Energie und wird deshalb häufig als am spürbarsten beschrieben. Alle unsere Behandlungen laufen mit Kontaktkühlung.',
+        text: 'Das Empfinden hängt mehr von Energie, Kühlung und Körperregion ab als von der Wellenlänge. 1064nm braucht die höchste Energie und wird deshalb häufig als am spürbarsten beschrieben. Alle unsere Behandlungen laufen mit Kontaktkühlung.',
       },
     },
     {
@@ -130,7 +141,7 @@ const faqSchema = {
       name: 'Kostet eine Alexandrit-Behandlung bei Ihnen mehr als eine Diodenlaser-Behandlung?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Nein. Unsere Preise richten sich nach der behandelten Zone, nicht nach der Wellenlänge. Welche Wellenlänge zum Einsatz kommt, entscheidet die Behandlerin nach Hauttyp und Haarstruktur — ohne Aufpreis.',
+        text: 'Nein. Unsere Preise richten sich nach der behandelten Zone, nicht nach der Wellenlänge — schon deshalb, weil alle drei Wellenlängen aus demselben Gerät kommen. Welche zum Einsatz kommt, entscheidet die Behandlerin nach Hauttyp und Haarstruktur, ohne Aufpreis.',
       },
     },
     {
@@ -155,8 +166,8 @@ export default function AlexandritOderDiodenlaserSeite() {
       <MarketingHero
         eyebrow="Entscheidungshilfe vor der Studiowahl"
         title="Alexandrit oder Diodenlaser?"
-        description="755nm, 810nm oder 1064nm — welche Wellenlänge zu Ihnen passt, hängt von Ihrem Hauttyp und Ihrer Haarstruktur ab. Hier steht, was jede Wellenlänge kann, wo sie an ihre Grenze kommt, und warum wir uns nicht für eine entscheiden müssen."
-        highlights={['Alle drei Wellenlängen in einem Gerät', 'Auswahl nach Hauttyp, nicht nach Gerätename', 'Probefeld vor der ersten Behandlung']}
+        description="Die Frage klingt nach zwei Geräten — tatsächlich sind es Wellenlängen. Unser Diodenlaser gibt alle drei aus: 755nm (die Alexandrit-Wellenlänge), 810nm und 1064nm. Hier steht, was jede kann, wo sie an ihre Grenze kommt und welche zu Ihrem Hauttyp passt."
+        highlights={['Ein Diodenlaser, drei Wellenlängen — 755 / 810 / 1064nm', 'Alexandrit ist bei uns eine Wellenlänge, kein zweites Gerät', 'Auswahl nach Hauttyp, ohne Aufpreis']}
         primaryAction={{ label: 'Hauttyp kostenlos einschätzen lassen', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
@@ -176,17 +187,19 @@ export default function AlexandritOderDiodenlaserSeite() {
                   Die kurze Antwort: Die Frage ist falsch gestellt
                 </h2>
                 <p className="text-lg text-white/80">
-                  &bdquo;Alexandrit oder Diode?&ldquo; klingt nach einer Entscheidung zwischen zwei Geräten. Tatsächlich sind es{' '}
-                  <strong className="text-white">zwei Wellenlängen desselben Prinzips</strong> — und welche wirkt, entscheidet
-                  nicht der Hersteller, sondern <strong className="text-white">Ihr Hauttyp und Ihre Haarstruktur</strong>.
+                  &bdquo;Alexandrit oder Diode?&ldquo; klingt nach einer Entscheidung zwischen zwei Geräten. Tatsächlich ist{' '}
+                  <strong className="text-white">Alexandrit eine Wellenlänge, kein Gerätetyp</strong> — nämlich 755nm. Und
+                  welche Wellenlänge wirkt, entscheidet nicht der Hersteller, sondern{' '}
+                  <strong className="text-white">Ihr Hauttyp und Ihre Haarstruktur</strong>.
                 </p>
               </div>
             </div>
             <div className="space-y-4 text-white/80">
               <p>
-                Studios, die nur eine Wellenlänge im Haus haben, müssen jeden Fall damit lösen. Unser Gerät kombiniert{' '}
-                <strong className="text-white">755nm, 810nm und 1064nm</strong> — die Wellenlänge wird also an Sie angepasst,
-                nicht Sie an das Gerät.
+                <strong className="text-white">Bei uns müssen Sie deshalb nicht wählen.</strong> Wir arbeiten mit einem{' '}
+                <strong className="text-white">3-Wellenlängen-Diodenlaser</strong>: Ein Gerät, ein Handstück — und darin{' '}
+                <strong className="text-white">755nm (die Alexandrit-Wellenlänge), 810nm und 1064nm</strong>. Die Wellenlänge
+                wird an Sie angepasst, nicht Sie an das Gerät.
               </p>
               <p className="text-white/70">
                 Was das konkret heißt, steht in der Tabelle darunter. Und wenn Sie unsicher sind, welcher Fall Sie sind:
@@ -202,7 +215,7 @@ export default function AlexandritOderDiodenlaserSeite() {
         <div className="mx-auto max-w-6xl px-6">
           <div className="mb-12 text-center">
             <h2 className="section-heading">Die drei Wellenlängen im ehrlichen Vergleich</h2>
-            <p className="text-white/60">Jede hat eine Stärke — und jede hat eine Grenze. Beides steht hier.</p>
+            <p className="text-white/60">Jede hat eine Stärke — und jede hat eine Grenze. Beides steht hier. Alle drei kommen bei uns aus einem Gerät.</p>
           </div>
 
           <div className="grid gap-6 md:grid-cols-3">
@@ -220,6 +233,7 @@ export default function AlexandritOderDiodenlaserSeite() {
                 <div className="space-y-2 border-t border-white/10 pt-4 text-sm text-white/70">
                   <p><span className="text-white/50">Hauttyp:</span> {w.hauttyp}</p>
                   <p><span className="text-white/50">Haar:</span> {w.haar}</p>
+                  <p className="pt-2 font-medium text-purple-700">{w.beiUns}</p>
                 </div>
               </div>
             ))}
@@ -297,10 +311,32 @@ export default function AlexandritOderDiodenlaserSeite() {
             <p>
               Wer nach Laser-Haarentfernung sucht, stößt schnell auf Produktnamen: <em>GentleLASE</em>, <em>GentleMax</em>,{' '}
               <em>Soprano</em>, <em>Ice Laser</em>, <em>3-Wellen-Diodenlaser</em>. Dahinter stecken keine geheimen Verfahren,
-              sondern <strong className="text-white">dieselben drei Wellenlängen in unterschiedlichen Gehäusen</strong>:
-              Alexandrit-Systeme arbeiten mit 755nm, Diodensysteme mit 810nm (teils mit weiteren Dioden kombiniert),
-              Nd:YAG-Systeme mit 1064nm.
+              sondern <strong className="text-white">dieselben Wellenlängen in unterschiedlichen Gehäusen</strong>:
+              Alexandrit-Systeme arbeiten mit 755nm, Diodensysteme mit 810nm, Nd:YAG-Systeme mit 1064nm — und moderne
+              Multi-Wellenlängen-Diodenlaser wie unserer geben mehrere davon aus einem Handstück ab.
             </p>
+
+            <div className="card border-purple-500/25 bg-purple-600/5">
+              <h3 className="mb-3 text-xl font-semibold text-white">
+                Damit es keine Missverständnisse gibt: Was bei uns im Behandlungsraum steht
+              </h3>
+              <p className="mb-4">
+                Wir haben <strong className="text-white">keinen separaten Alexandrit-Laser</strong> und keine drei Geräte.
+                Wir haben <strong className="text-white">einen 3-Wellenlängen-Diodenlaser</strong>, der{' '}
+                <strong className="text-white">755nm, 810nm und 1064nm</strong> abgibt — 755nm ist dabei genau die
+                Wellenlänge, die klassisch mit dem Alexandrit-Laser verbunden wird.
+              </p>
+              <p className="mb-4 text-white/70">
+                Der Unterschied ist die Lichtquelle, nicht die Wellenlänge: Ein klassischer Alexandrit-Laser erzeugt seine
+                755nm über einen Kristall, unser Gerät über Laserdioden. Auf der Haut wirkt die Wellenlänge, und die ist
+                dieselbe.
+              </p>
+              <p className="text-white/70">
+                <strong className="text-white">Warum wir das so deutlich sagen:</strong> Wenn Sie nach
+                &bdquo;Alexandrit-Laser Frankfurt&ldquo; suchen, sollen Sie vor dem Termin wissen, was Sie bei uns erwartet —
+                und nicht erst im Behandlungsraum. Ehrlich beraten heißt auch, den eigenen Gerätepark richtig zu benennen.
+              </p>
+            </div>
 
             <div className="card">
               <div className="mb-4 flex items-start gap-4">
