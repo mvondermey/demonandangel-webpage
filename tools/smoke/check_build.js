@@ -261,7 +261,51 @@ if (vorhanden.includes('/preise')) {
 }
 
 // ---------------------------------------------------------------------------
-// 8. sitemap.xml deckt alle gebauten Seiten ab
+// 8. Wellenlaengen — eine Zahl, ueberall dieselbe
+//
+// CEO-Entscheid 09.09.2026: "Wir lassen es bei 810 nm wenn es so ueberall
+// beschrieben wird. Nicht so wichtig fuer die Kunden der Unterschied aber wie
+// du sagst wichtiger die Konsistenz."
+//
+// Damit ist Konsistenz das ausdrueckliche Kriterium — und genau deshalb steht
+// diese Pruefung hier. Die Zahlen sind auf sechs Seiten hart kodiert
+// (Startseite, /technologie, /dauerhafte-haarentfernung-frankfurt,
+// /laser-haarentfernung-gesicht, /laser-haarentfernung-bei-gebraeunter-haut,
+// /alexandrit-oder-diodenlaser). Heute stimmen sie ueberein — aber nur, weil
+// niemand danebengegriffen hat, nicht weil etwas es verhindert. Genau dieses
+// Muster hat uns schon zweimal eingeholt: die Bewertungszahl (22.08.) und die
+// Rating-Zeile in Header/Footer (08.09.).
+//
+// Herstellerbeschreibungen der Geraetekategorie nennen fuer die mittlere
+// Wellenlaenge ueblicherweise 808 nm; unsere Seiten sagen durchgaengig 810 nm.
+// Beides ist im Markt gebraeuchlich. Der Build haelt deshalb an, sobald
+// IRGENDEINE Seite eine Wellenlaenge nennt, die nicht in dieser Liste steht —
+// dann ist entweder ein Tippfehler passiert oder es wurde bewusst umgestellt,
+// und dann gehoert es hier UND auf allen Seiten gleichzeitig geaendert.
+// ---------------------------------------------------------------------------
+
+const WELLENLAENGEN_ERLAUBT = ['755', '810', '1064']
+
+for (const route of vorhanden) {
+  const text = sichtbarerText(fs.readFileSync(htmlPfad(route), 'utf8'))
+  geprueft++
+  // Nur drei- und vierstellige Werte im Laserbereich, direkt gefolgt von "nm".
+  const gefunden = new Set()
+  const rx = /\b(\d{3,4})\s?nm\b/gi
+  let m
+  while ((m = rx.exec(text)) !== null) gefunden.add(m[1])
+  const fremd = [...gefunden].filter((w) => !WELLENLAENGEN_ERLAUBT.includes(w))
+  if (fremd.length) {
+    fehler(
+      `${route}: Wellenlaenge ${fremd.map((w) => w + 'nm').join(', ')} — erlaubt sind nur ` +
+        `${WELLENLAENGEN_ERLAUBT.map((w) => w + 'nm').join(', ')}. ` +
+        'Entweder Tippfehler oder eine bewusste Umstellung, die auf ALLEN Seiten gleichzeitig gehoert.'
+    )
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 9. sitemap.xml deckt alle gebauten Seiten ab
 // ---------------------------------------------------------------------------
 
 const sitemapPfad = path.join(OUT, 'sitemap.xml')
