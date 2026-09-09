@@ -62,7 +62,10 @@ export default function TechnologiePage() {
         highlights={['755nm + 810nm + 1064nm', 'Für verschiedene Hauttypen', 'Mit Kühlung']}
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
-        supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
+        supportingLinks={[
+          { label: 'Alexandrit oder Diodenlaser?', href: '/alexandrit-oder-diodenlaser' },
+          { label: 'Preise ansehen', href: '/preise' },
+        ]}
         align="center"
       />
 

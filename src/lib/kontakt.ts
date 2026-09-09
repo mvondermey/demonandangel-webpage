@@ -33,6 +33,7 @@ export const WA_VERTRAUEN = 'Kostenlos & unverbindlich – wir antworten persön
  */
 export const WA_TEXTE: Record<string, string> = {
   '/': WA_STANDARD,
+  '/alexandrit-oder-diodenlaser': WA_KERN + '. Welche Wellenlänge passt zu meinem Hauttyp?',
   '/bewertungen': WA_KERN + '. Die Bewertungen haben mich überzeugt.',
   '/dauerhafte-haarentfernung-frankfurt': WA_STANDARD,
   '/faq': WA_KERN + '. Eine Frage ist für mich offen geblieben.',

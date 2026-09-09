@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/kontakt',
     '/faq',
     '/technologie',
+    '/alexandrit-oder-diodenlaser',
     '/wohlfuehlen',
     '/galerie',
     '/bewertungen',

@@ -19,6 +19,7 @@ const footerLinks = {
     { name: 'Sitzungen', href: '/wie-viele-sitzungen-laser-haarentfernung' },
     { name: 'Gebräunte Haut', href: '/laser-haarentfernung-bei-gebraeunter-haut' },
     { name: 'Technologie', href: '/technologie' },
+    { name: 'Alexandrit oder Diode?', href: '/alexandrit-oder-diodenlaser' },
     { name: 'Galerie', href: '/galerie' },
     { name: 'Bewertungen', href: '/bewertungen' },
     { name: 'FAQ', href: '/faq' },
