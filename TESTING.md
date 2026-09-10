@@ -40,14 +40,28 @@ stand. Am 06.09.2026 entfernt und durch diese Probe ersetzt.
 ## Manuelle Checkliste (unveraendert)
 
 ## Images Status ✅
-All images are properly included:
+Stand 10.09.2026 — jede Zeile gegen `src/` geprueft (`grep -rl` je Dateiname),
+nicht aus dem Gedaechtnis fortgeschrieben:
 
-- `/images/logo.jpg` - Used in Header and Footer
-- `/images/laser-epilation.jpg` - Used in Technology section
-- `/images/young-beautiful-woman.jpg` - Used in Treatments section
-- `/images/beautiful-female-legs.jpg` - Used in Treatments section  
-- `/images/2149134359.jpg` - Used in Treatments section
-- `/images/brunette-woman.jpg` - Available for future use
+- `/images/logo-removebg-preview.png` - Logo in Header, Footer, Favicon, OG-Bild, Preis-PDF
+- `/images/hero-1..9` (`.webp` mit `.jpg`-Fallback) - `HeroGallery.tsx`, Referenz **ohne Endung**
+  (`'/images/hero-1'` + Endung zur Laufzeit) → eine Dateinamen-Suche findet sie NICHT.
+  Wer hier aufraeumt, loescht sonst benutzte Bilder.
+- `/images/hero-bg.jpg` - Galerie
+- `/images/laser-epilation.jpg` - Startseite, `/technologie`, Galerie
+- `/images/young-beautiful-woman.jpg` - Startseite, `/wohlfuehlen`, Galerie
+- `/images/beautiful-female-legs.jpg` - Startseite, `/wohlfuehlen`, Galerie
+- `/images/2149134359.jpg` - Startseite, Galerie
+- `/images/maenner-behandlung.jpg` - Startseite
+- `/images/angel-side.png`, `/images/demon-side.png` - `/wohlfuehlen`
+- `/images/brunette-woman.jpg` - Galerie
+
+**Nicht mehr benutzt (13 Dateien, zusammen ~10,0 MB, 0 Treffer in `src/` UND in `out/`):**
+`angel-gentleness-new.png`, `demon-angel-balance-new.png`, `demon-angel-balance-newest.png`,
+`demon-angel-duality.png`, `demon-power-new.png`, `gallery-bg.jpg`, `logo.jpg`,
+`logo-large.jpg`, `logo-small.jpg`, `logo-variant1.jpg` … `logo-variant4.jpg`.
+`logo.jpg` stand hier bis heute als „Used in Header and Footer" — das war falsch,
+Header und Footer benutzen `logo-removebg-preview.png`.
 
 ## Text Content Status ✅
 All text content is included:
