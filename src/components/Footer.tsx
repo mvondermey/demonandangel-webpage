@@ -23,6 +23,7 @@ const footerLinks = {
     { name: 'Galerie', href: '/galerie' },
     { name: 'Bewertungen', href: '/bewertungen' },
     { name: 'FAQ', href: '/faq' },
+    { name: 'English', href: '/laser-hair-removal-frankfurt' },
   ],
   rechtliches: [
     { name: 'Impressum', href: '/impressum' },

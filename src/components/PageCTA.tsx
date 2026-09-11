@@ -19,6 +19,8 @@ type PageCTAProps = {
   primaryAction: CtaAction
   secondaryAction?: CtaAction
   supportingLinks?: CtaLink[]
+  /** Vertrauenszeile unter dem WhatsApp-Knopf; Standard ist die deutsche. */
+  trustLine?: string
 }
 
 function ActionIcon({ kind }: { kind?: CtaAction['kind'] }) {
@@ -43,6 +45,7 @@ export default function PageCTA({
   primaryAction,
   secondaryAction,
   supportingLinks = [],
+  trustLine = WA_VERTRAUEN,
 }: PageCTAProps) {
   return (
     <section className="py-20">
@@ -86,7 +89,7 @@ export default function PageCTA({
 
           {primaryAction.kind === 'whatsapp' ? (
             <p className="mt-3 text-sm text-white/60">
-              {WA_VERTRAUEN}
+              {trustLine}
             </p>
           ) : null}
 

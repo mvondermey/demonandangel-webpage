@@ -75,7 +75,11 @@ for (const zeile of tabelle[1].split('\n')) {
     waTexte[pfad] = WA_STANDARD
   } else {
     const kern = ausdruck.match(/^WA_KERN\s*\+\s*'([^']*)'$/)
+    // Fremdsprachige Seiten tragen einen eigenen Satz ohne WA_KERN (seit
+    // 11.09.2026: /laser-hair-removal-frankfurt) — ein reines Literal.
+    const literalOhneKern = ausdruck.match(/^'([^']*)'$/)
     if (kern) waTexte[pfad] = WA_KERN + kern[1]
+    else if (literalOhneKern) waTexte[pfad] = literalOhneKern[1]
     else hinweis(`WA_TEXTE['${pfad}'] ist kein einfaches Literal — ungeprueft.`)
   }
 }

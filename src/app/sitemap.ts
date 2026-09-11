@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/laser-haarentfernung-maenner',
     '/laser-haarentfernung-frauen',
     '/schmerzfreie-laser-haarentfernung',
+    '/laser-hair-removal-frankfurt',
     '/impressum',
     '/datenschutz',
     '/agb',

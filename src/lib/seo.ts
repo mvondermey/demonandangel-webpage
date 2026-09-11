@@ -10,6 +10,10 @@ type PageMetadataInput = {
   keywords?: string[]
   openGraph?: NonNullable<Metadata['openGraph']>
   robots?: Metadata['robots']
+  /** Sprache der Seite (Standard de_DE). Die englische Testseite setzt en_GB. */
+  locale?: string
+  /** hreflang-Alternativen, z. B. { de: '/preise', en: '/laser-hair-removal-frankfurt' } */
+  languages?: Record<string, string>
 }
 
 export function createPageMetadata({
@@ -19,8 +23,15 @@ export function createPageMetadata({
   keywords,
   openGraph,
   robots,
+  locale = 'de_DE',
+  languages,
 }: PageMetadataInput): Metadata {
   const canonical = pathname === '/' ? BASE_URL : `${BASE_URL}${pathname}`
+  const languageAlternates = languages
+    ? Object.fromEntries(
+        Object.entries(languages).map(([lang, path]) => [lang, path === '/' ? BASE_URL : `${BASE_URL}${path}`])
+      )
+    : undefined
 
   return {
     title,
@@ -29,10 +40,11 @@ export function createPageMetadata({
     robots,
     alternates: {
       canonical,
+      ...(languageAlternates ? { languages: languageAlternates } : {}),
     },
     openGraph: {
       type: 'website',
-      locale: 'de_DE',
+      locale,
       siteName: 'Demon (And) Angel',
       title,
       description,

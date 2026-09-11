@@ -22,6 +22,8 @@ type MarketingHeroProps = {
   secondaryAction?: HeroAction
   supportingLinks?: HeroLink[]
   align?: 'left' | 'center'
+  /** Vertrauenszeile unter dem WhatsApp-Knopf; Standard ist die deutsche. */
+  trustLine?: string
 }
 
 function ActionIcon({ kind }: { kind?: HeroAction['kind'] }) {
@@ -49,6 +51,7 @@ export default function MarketingHero({
   secondaryAction,
   supportingLinks = [],
   align = 'left',
+  trustLine = WA_VERTRAUEN,
 }: MarketingHeroProps) {
   const isCentered = align === 'center'
 
@@ -116,7 +119,7 @@ export default function MarketingHero({
 
           {primaryAction.kind === 'whatsapp' ? (
             <p className={`mt-3 text-sm text-white/60 ${isCentered ? 'text-center' : ''}`}>
-              {WA_VERTRAUEN}
+              {trustLine}
             </p>
           ) : null}
 

@@ -139,6 +139,8 @@ const serviceSchema = {
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/dauerhafte-haarentfernung-frankfurt',
+  // Gegenstück der englischen Testseite — hreflang in beide Richtungen.
+  languages: { de: '/dauerhafte-haarentfernung-frankfurt', en: '/laser-hair-removal-frankfurt' },
   title: `Dauerhafte Haarentfernung Frankfurt ab ${PREIS.oberlippe}€ | Bis zu 95% Haarreduktion ✓`,
   description: `Dauerhafte Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ bis zu 95% Haarreduktion möglich. 3-Wellenlängen-Laser, schonend, alle Hauttypen. Ganzkörper ${PREIS.ganzkoerper}€. ☎ 015238228127`,
   keywords: [

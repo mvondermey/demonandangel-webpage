@@ -22,6 +22,10 @@ export const WA_STANDARD = WA_KERN + '.'
 /** Vertrauenszeile unter WhatsApp-Hauptknöpfen. */
 export const WA_VERTRAUEN = 'Kostenlos & unverbindlich – wir antworten persönlich.'
 
+/** Dieselbe Zeile für die englische Testseite (Backlog 27.08.: englische
+ *  Suchanfragen aus dem Europaviertel treffen auf eine rein deutsche Site). */
+export const WA_VERTRAUEN_EN = 'Free & non-binding – a real person replies.'
+
 /** Vorbefuellter WhatsApp-Text je Seite - EINE Quelle.
  *
  *  Bis 04.09. stand dieser Text zweimal im Projekt: einmal als lokale
@@ -42,6 +46,9 @@ export const WA_TEXTE: Record<string, string> = {
   '/laser-haarentfernung-bei-gebraeunter-haut': WA_KERN + '. Ist meine Haut aktuell dafür geeignet?',
   '/laser-haarentfernung-frankfurt-preise': WA_KERN + '. Was würde das bei mir ungefähr kosten?',
   '/laser-haarentfernung-frauen': WA_KERN + ' für Frauen.',
+  // Englische Testseite: eigener Satz, damit Anja im Postfach sofort sieht,
+  // dass sie auf Englisch antworten darf.
+  '/laser-hair-removal-frankfurt': 'Hello! I am interested in a consultation and possibly a treatment. English is fine for me.',
   '/laser-haarentfernung-gesicht': WA_KERN + ' im Gesicht.',
   '/laser-haarentfernung-intimbereich': WA_KERN + ' im Intimbereich.',
   '/laser-haarentfernung-maenner': WA_KERN + ' für Männer.',
