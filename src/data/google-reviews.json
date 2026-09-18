@@ -1,17 +1,28 @@
 {
   "source": "business-profile",
-  "fetchedAt": "2026-09-04T18:45:00Z",
+  "fetchedAt": "2026-09-17T18:43:00Z",
   "placeId": "ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "rating": 5.0,
-  "userRatingCount": 25,
+  "userRatingCount": 26,
   "googleMapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "reviews": [
+    {
+      "id": "bp-nora-amel",
+      "rating": 5,
+      "text": "Sehr detail-orientiert, ordentlich, sauber, rücksichtsvoll, lieb und freundlich. Ich fühl mich rund um wohl und es gibt Ergebnisse die man sieht und spührt. Würde ich jedem weiter empfehlen. Großes Plus für mich ist auch die Kontaktaufnahme per Whatsapp und Kontaktlos Zahlungen. Alles ist bequem und unkompliziert.",
+      "publishTime": "2026-09-17T12:40:00Z",
+      "relativeTime": "vor wenigen Tagen",
+      "authorName": "Nora Amel",
+      "authorPhotoUri": "",
+      "authorUri": "",
+      "reviewUri": ""
+    },
     {
       "id": "bp-amatra",
       "rating": 5,
       "text": "Super Behandlung in sehr angenehmer Atmosphäre :)",
       "publishTime": "2026-09-04T10:45:00Z",
-      "relativeTime": "vor wenigen Tagen",
+      "relativeTime": "vor 2 Wochen",
       "authorName": "Amatra",
       "authorPhotoUri": "",
       "authorUri": "",
