@@ -140,9 +140,9 @@ export default function PreisePage() {
               'Reiner Beratungstermin ohne Behandlung: 25 € — wird bei der ersten Behandlung vollständig angerechnet.',
               'Wir akzeptieren Barzahlung, EC-Karte und alle gängigen Kreditkarten.',
               'Individuelle Angebote für größere Behandlungszonen auf Anfrage.',
-              // Bestpreis-Zusage (CEO 14.09.2026, Variante (i) "bedingt"): Wortlaut steht auch in
+              // Bestpreis-Zusage (CEO 14.09.2026, Variante (i) "bedingt"; 18.09. ohne "vorher zeigen"): Wortlaut steht auch in
               // Google Ads Description 3 und in Anjas Erstantwort (WHATSAPP_VORLAGEN.md Abschnitt 9).
-              'Bestpreis-Zusage: Haben Sie für dieselbe Zone ein aktuelles, schriftliches Angebot eines Frankfurter Studios mit vergleichbarem medizinischem Laser (Alexandrit, Diode oder ND:YAG) günstiger vorliegen? Zeigen Sie es uns vor der Behandlung — wir unterbieten es.',
+              'Bestpreis-Zusage: Haben Sie für dieselbe Zone ein aktuelles, schriftliches Angebot eines Frankfurter Studios mit vergleichbarem medizinischem Laser (Alexandrit, Diode oder ND:YAG) günstiger vorliegen? Wir unterbieten es.',
             ].map((hinweis, index) => (
               <div key={index} className="flex items-start gap-3">
                 <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0 mt-0.5" />
