@@ -36,7 +36,7 @@ export default function MaennerPage() {
         eyebrow="Speziell für Männer"
         title="Laser Haarentfernung für Männer"
         description="Rücken, Brust, Bauch, Bart und weitere Zonen behandeln wir diskret, effizient und auf dickes Männerhaar abgestimmt."
-        highlights={['Behandler oder Behandlerin – passend zu Ihnen', 'Spezialisiert auf Männerhaut', 'Rücken, Brust, Bauch']}
+        highlights={['Auf Wunsch von Mann zu Mann – Martin behandelt selbst', 'Spezialisiert auf Männerhaut', 'Rücken, Brust, Bauch']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
@@ -68,7 +68,8 @@ export default function MaennerPage() {
                 die Ihre Muskeln besser zur Geltung bringt – im Fitnessstudio, am Strand oder im Alltag.
               </p>
               <p>
-                Und ja: <strong className="text-white">Männer werden bei uns in der Regel von einem Behandler behandelt</strong> – und wenn Sie es anders möchten, sagen Sie es uns einfach. Wir verstehen, dass Diskretion wichtig ist.
+                <strong className="text-white">Sie möchten lieber von einem Mann behandelt werden?</strong> Kein Problem – Martin, unser Inhaber, behandelt Männer selbst. 
+                Sagen Sie es einfach bei der Terminanfrage, wir buchen entsprechend. Wir verstehen, dass Diskretion wichtig ist.
               </p>
             </div>
             <div className="mt-8 text-center">
