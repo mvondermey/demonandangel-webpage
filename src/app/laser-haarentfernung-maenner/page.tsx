@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { CheckCircle, MessageCircle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
+import GoogleReviews from '@/components/GoogleReviews'
 import { createPageMetadata } from '@/lib/seo'
 import { PREIS } from '@/lib/prices'
 import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
@@ -165,8 +166,18 @@ export default function MaennerPage() {
         </div>
       </section>
 
-      {/* FAQs */}
+      {/* Männer-Stimmen - echte Google-Rezensionen männlicher Kunden, siehe src/lib/reviews.ts */}
       <section className="py-16">
+        <GoogleReviews
+          limit={3}
+          heading="Das sagen Männer über uns"
+          withSection={false}
+          authors={['Paul Wagner', 'Basti', 'Enzo']}
+        />
+      </section>
+
+      {/* FAQs */}
+      <section className="py-16 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="section-heading">Fragen von Männern</h2>

@@ -131,6 +131,12 @@ type Props = {
   withSection?: boolean
   /** Zusätzlicher Button "Bewertung schreiben". */
   showWriteCta?: boolean
+  /**
+   * Nur diese Autoren zeigen, in der angegebenen Reihenfolge (z. B. Männer-
+   * Stimmen auf der Männer-Seite). Namen, die es nicht mehr gibt, fallen
+   * stillschweigend weg - die Daten kommen weiterhin nur aus dem Google-Profil.
+   */
+  authors?: string[]
   children?: React.ReactNode
 }
 
@@ -139,9 +145,15 @@ export default function GoogleReviews({
   heading = 'Was unsere Kunden sagen',
   withSection = true,
   showWriteCta = false,
+  authors,
   children,
 }: Props) {
-  const reviews = typeof limit === 'number' ? GOOGLE_REVIEWS.slice(0, limit) : GOOGLE_REVIEWS
+  const pool = authors
+    ? authors
+        .map((name) => GOOGLE_REVIEWS.find((review) => review.authorName === name))
+        .filter((review): review is GoogleReview => Boolean(review))
+    : GOOGLE_REVIEWS
+  const reviews = typeof limit === 'number' ? pool.slice(0, limit) : pool
 
   const content = (
     <div className="mx-auto max-w-7xl px-6">
