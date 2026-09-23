@@ -58,7 +58,7 @@ export default function AGBPage() {
               (2) Die Zahlung erfolgt unmittelbar nach der Behandlung in bar oder per EC-Karte.
             </p>
             <p className="text-white/70 mt-4">
-              (3) Bei Buchung von Paketen oder Aktionsangeboten ist der Gesamtbetrag vor der ersten Behandlung fällig.
+              (3) Eine Vorauszahlung ist nicht erforderlich; Behandlungen werden einzeln gebucht und einzeln abgerechnet.
             </p>
           </div>
 
