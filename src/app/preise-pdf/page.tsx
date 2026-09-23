@@ -78,6 +78,7 @@ export default function PreisePdfPage() {
             <li>• Die erste Behandlung beinhaltet ein kostenloses Beratungsgespräch</li>
             <li>• Wir akzeptieren Barzahlung, EC-Karte und alle gängigen Kreditkarten</li>
             <li>• Individuelle Angebote für größere Behandlungszonen auf Anfrage</li>
+            <li>• Keine Pakete, keine Vorkasse: Sie zahlen nach jeder Behandlung — die Preise sind bereits Aktionspreise</li>
           </ul>
         </div>
 

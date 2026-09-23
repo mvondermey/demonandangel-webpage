@@ -108,7 +108,7 @@ export default function FrauenPage() {
           <div className="text-center mb-12">
             <h2 className="section-heading">Beliebte Behandlungen</h2>
             <p className="text-white/60">
-              Unsere meistgebuchten Pakete für Frauen.
+              Zonen, die sich gut kombinieren lassen — jede Zone wird einzeln abgerechnet.
             </p>
           </div>
           
@@ -116,7 +116,7 @@ export default function FrauenPage() {
             <div className="card bg-gradient-to-br from-demon-600/20 to-angel-600/20">
               <div className="flex items-center gap-2 mb-4">
                 <Sparkles className="h-6 w-6 text-purple-400" />
-                <h3 className="text-2xl font-bold text-white">Sommer-Paket</h3>
+                <h3 className="text-2xl font-bold text-white">Für den Sommer</h3>
               </div>
               <p className="text-white/70 mb-4">Beine + Achseln + Bikinizone</p>
               <ul className="space-y-2 text-white/70 text-sm">

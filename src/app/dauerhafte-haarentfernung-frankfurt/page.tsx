@@ -1194,7 +1194,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <ul className="space-y-2 text-white/70 mb-4">
                 <li>• Barzahlung</li>
                 <li>• EC-Karte & Kreditkarte</li>
-                <li>• Paketpreise mit Rabatt möglich</li>
+                <li>• Zahlung nach jeder Behandlung — keine Vorkasse</li>
                 <li>• Kostenlose Erstberatung inklusive</li>
               </ul>
             </div>

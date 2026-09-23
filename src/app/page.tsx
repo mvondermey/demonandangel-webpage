@@ -396,7 +396,7 @@ export default function Home() {
 
           <div className="text-center">
             <p className="text-white/60 mb-4">
-              Alle Preise pro Behandlung. Bei Buchung mehrerer Sitzungen erhalten Sie attraktive Paketpreise.
+              Alle Preise pro Behandlung — Sie zahlen nach jedem Termin. Keine Pakete, keine Vorkasse, keine Bindung.
             </p>
             <Link href="/preise" className="btn-primary inline-flex items-center gap-2">
               <ArrowRight className="h-5 w-5" />
@@ -625,13 +625,14 @@ export default function Home() {
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Wir bieten transparente und faire Preise ohne versteckte Kosten. Kleine Bereiche wie die
               Oberlippe beginnen bei nur {PREIS.oberlippe}€ pro Behandlung. Größere Flächen kosten je Zone
-              zwischen {PREIS.untererRuecken}€ (Rücken) und {PREIS.unterschenkel}€ (Beine). Unser beliebtes Ganzkörper-Paket ist aktuell im Aktionsangebot
+              zwischen {PREIS.untererRuecken}€ (Rücken) und {PREIS.unterschenkel}€ (Beine). Unser Ganzkörper-Angebot ist aktuell im Aktionspreis
               für nur {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€) verfügbar.
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed">
-              Die Vereinbarung mehrerer Termine führt zu einem vergünstigten Preis. Sprechen Sie uns 
-              auf unsere attraktiven Paketangebote an und sparen Sie bei der Buchung mehrerer Sitzungen.
+              Sie buchen Termin für Termin und zahlen jede Behandlung einzeln — keine Serie im Voraus,
+              keine Laufzeit. Pakete und Rabatte bieten wir bewusst nicht an: Unsere Preise sind bereits
+              Aktionspreise, beim Ganzkörper {PREIS.ganzkoerper}€ statt {PREIS.ganzkoerperAlt}€.
             </p>
           </div>
 
@@ -745,8 +746,8 @@ export default function Home() {
               <h3 className="text-lg font-semibold text-white mb-3">Was kostet eine Laser-Haarentfernung in Frankfurt?</h3>
               <p className="text-white/70 leading-relaxed">
                 Die Kosten hängen von der Körperregion ab. Kleine Bereiche wie die Oberlippe beginnen bei {PREIS.oberlippe}€,
-                größere Flächen kosten je Zone zwischen {PREIS.untererRuecken}€ (Rücken) und {PREIS.unterschenkel}€ (Beine). Unser beliebtes
-                Ganzkörper-Paket ist aktuell für nur {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€) erhältlich.
+                größere Flächen kosten je Zone zwischen {PREIS.untererRuecken}€ (Rücken) und {PREIS.unterschenkel}€ (Beine). Unser
+                Ganzkörper-Angebot ist aktuell für nur {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€) erhältlich.
                 <Link href="/preise" className="text-purple-400 hover:text-purple-300 ml-1">Hier geht es zur vollständigen Preisliste.</Link>
               </p>
             </div>

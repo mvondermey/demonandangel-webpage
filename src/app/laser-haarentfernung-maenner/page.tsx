@@ -110,13 +110,13 @@ export default function MaennerPage() {
           <div className="text-center mb-12">
             <h2 className="section-heading">Beliebte Kombinationen</h2>
             <p className="text-white/60">
-              Unsere meistgebuchten Behandlungspakete für Männer.
+              Zonen, die sich gut kombinieren lassen — jede Zone wird einzeln abgerechnet.
             </p>
           </div>
           
           <div className="grid md:grid-cols-2 gap-6">
             <div className="card bg-gradient-to-br from-demon-600/20 to-angel-600/20">
-              <h3 className="text-2xl font-bold text-white mb-4">Athleten-Paket</h3>
+              <h3 className="text-2xl font-bold text-white mb-4">Für Sportler</h3>
               <p className="text-white/70 mb-4">Rücken + Brust + Bauch</p>
               <ul className="space-y-2 text-white/70 text-sm">
                 <li>• 4-6 Behandlungen</li>
@@ -126,12 +126,12 @@ export default function MaennerPage() {
             </div>
             
             <div className="card bg-gradient-to-br from-purple-600/20 to-demon-600/20">
-              <h3 className="text-2xl font-bold text-white mb-4">Komplett-Paket</h3>
+              <h3 className="text-2xl font-bold text-white mb-4">Komplett</h3>
               <p className="text-white/70 mb-4">Rücken + Brust + Bauch + Achseln</p>
               <ul className="space-y-2 text-white/70 text-sm">
                 <li>• 4-6 Behandlungen</li>
                 <li>• Komplett haarfrei</li>
-                <li>• Maximale Ersparnis</li>
+                <li>• Sie entscheiden Zone für Zone</li>
               </ul>
             </div>
           </div>
