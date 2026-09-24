@@ -228,7 +228,7 @@ export default function SitzungenSeite() {
               },
               { 
                 title: 'Hauttyp', 
-                text: 'Unsere 3-Wellenlängen-Technologie behandelt alle Hauttypen sicher. Bei sehr heller Haut sind oft weniger Sitzungen nötig.' 
+                text: 'Unsere 4-Wellenlängen-Technologie behandelt alle Hauttypen sicher. Bei sehr heller Haut sind oft weniger Sitzungen nötig.' 
               },
               { 
                 title: 'Hormonhaushalt', 
@@ -279,7 +279,7 @@ export default function SitzungenSeite() {
               },
               {
                 q: "Funktioniert es auch bei grauen Haaren?",
-                a: "Graue Haare enthalten wenig bis kein Melanin. Unsere 3-Wellenlängen-Technologie kann auch graue Haare behandeln, es können aber mehr Sitzungen nötig sein."
+                a: "Graue Haare enthalten wenig bis kein Melanin. Unsere 4-Wellenlängen-Technologie kann auch graue Haare behandeln, es können aber mehr Sitzungen nötig sein."
               }
             ].map((faq, index) => (
               <div key={index} className="card">

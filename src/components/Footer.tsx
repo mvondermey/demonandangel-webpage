@@ -83,7 +83,7 @@ export default function Footer() {
               <span className="text-2xl font-bold gradient-text">Demon (And) Angel</span>
             </Link>
             <p className="text-white/60 mb-6 max-w-sm">
-              Professionelle dauerhafte Laser Haarentfernung mit modernster 3-Wellenlängen-Diodenlaser Technologie in Frankfurt am Main.
+              Professionelle dauerhafte Laser Haarentfernung mit modernster 4-Wellenlängen-Diodenlaser Technologie in Frankfurt am Main.
             </p>
             <div className="mb-6 grid gap-3 sm:grid-cols-2">
               <div className="rounded-2xl border border-white/10 bg-white/5 p-4">

@@ -15,7 +15,7 @@ export const metadata: Metadata = createPageMetadata({
   keywords: ['laser haarentfernung frauen frankfurt', 'beine lasern frankfurt', 'achseln laser haarentfernung', 'bikinizone lasern frankfurt', 'dauerhafte haarentfernung frauen'],
   openGraph: {
     title: 'Laser Haarentfernung für Frauen Frankfurt | Demon (And) Angel',
-    description: 'Spezialisierte dauerhafte Haarentfernung für Frauen. Beine, Achseln, Bikinizone, Gesicht - moderne 3-Wellenlängen-Technologie.',
+    description: 'Spezialisierte dauerhafte Haarentfernung für Frauen. Beine, Achseln, Bikinizone, Gesicht - moderne 4-Wellenlängen-Technologie.',
   },
 })
 
@@ -59,7 +59,7 @@ export default function FrauenPage() {
                 Eingewachsene Haare, Rasierpickel, gereizte Haut. Das muss nicht sein.
               </p>
               <p>
-                Unsere <strong className="text-white">3-Wellenlängen-Laser-Technologie</strong> befreit Sie dauerhaft von unerwünschten Haaren – 
+                Unsere <strong className="text-white">4-Wellenlängen-Laser-Technologie</strong> befreit Sie dauerhaft von unerwünschten Haaren – 
                 an Beinen, Achseln, Bikinizone, Gesicht oder am ganzen Körper.
               </p>
               <p>
@@ -193,7 +193,7 @@ export default function FrauenPage() {
               },
               {
                 q: 'Funktioniert es auch bei hellen Haaren?',
-                a: 'Unsere 3-Wellenlängen-Technologie kann auch hellere Haare behandeln. Bei sehr hellen Haaren beraten wir Sie gerne persönlich.'
+                a: 'Unsere 4-Wellenlängen-Technologie kann auch hellere Haare behandeln. Bei sehr hellen Haaren beraten wir Sie gerne persönlich.'
               },
             ].map((faq, index) => (
               <details key={index} className="card group">

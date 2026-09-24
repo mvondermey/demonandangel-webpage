@@ -17,7 +17,7 @@ const faqSchema = {
       name: 'Wie funktioniert die Laser Haarentfernung?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Der Laserstrahl wird vom Melanin (Farbstoff) im Haar absorbiert und in Wärme umgewandelt. Diese Wärme zerstört die Haarwurzel, ohne das umliegende Gewebe zu beschädigen. Dadurch wird das Haarwachstum dauerhaft gestoppt.'
+        text: 'Der Laserstrahl wird vom Melanin (Farbstoff) im Haar absorbiert und in Wärme umgewandelt. Diese Wärme zerstört die Haarwurzel, ohne das umliegende Gewebe zu beschädigen. Dadurch wird das Haarwachstum dauerhaft gestoppt. Unser 4-Wellenlängen-Diodenlaser (755, 808, 940 und 1064 nm) erkennt per KI-Hauterkennung Ihren Haut- und Haartyp und passt die Laser-Parameter in Echtzeit an.'
       }
     },
     {
@@ -25,7 +25,7 @@ const faqSchema = {
       name: 'Ist die Behandlung schmerzhaft?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Unsere moderne 3-Wellenlängen-Technologie mit integrierter Kühlung macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme.'
+        text: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme.'
       }
     },
     {
@@ -49,7 +49,7 @@ const faqSchema = {
       name: 'Kann ich mich behandeln lassen, wenn ich gebräunt bin?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ja! Unser 3-Wellenlängen-Diodenlaser ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten.'
+        text: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten.'
       }
     },
     {
@@ -80,11 +80,11 @@ const faqCategories = [
     faqs: [
       {
         question: 'Wie funktioniert die Laser Haarentfernung?',
-        answer: 'Der Laserstrahl wird vom Melanin (Farbstoff) im Haar absorbiert und in Wärme umgewandelt. Diese Wärme zerstört die Haarwurzel, ohne das umliegende Gewebe zu beschädigen. Dadurch wird das Haarwachstum dauerhaft gestoppt.',
+        answer: 'Der Laserstrahl wird vom Melanin (Farbstoff) im Haar absorbiert und in Wärme umgewandelt. Diese Wärme zerstört die Haarwurzel, ohne das umliegende Gewebe zu beschädigen. Dadurch wird das Haarwachstum dauerhaft gestoppt. Unser 4-Wellenlängen-Diodenlaser (755, 808, 940 und 1064 nm) erkennt per KI-Hauterkennung Ihren Haut- und Haartyp und passt die Laser-Parameter in Echtzeit an.',
       },
       {
         question: 'Ist die Behandlung schmerzhaft?',
-        answer: 'Unsere moderne 3-Wellenlängen-Technologie mit integrierter Kühlung macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme.',
+        answer: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme.',
       },
       {
         question: 'Wie viele Behandlungen sind notwendig?',
@@ -101,7 +101,7 @@ const faqCategories = [
       },
       {
         question: 'Kann ich mich behandeln lassen, wenn ich gebräunt bin?',
-        answer: 'Ja! Unser 3-Wellenlängen-Diodenlaser ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten.',
+        answer: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten.',
       },
       {
         question: 'Gibt es ein kostenloses Beratungsgespräch?',

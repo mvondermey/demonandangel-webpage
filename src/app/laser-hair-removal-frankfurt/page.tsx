@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: 'Does it work on dark skin or light hair?',
-    a: 'Our diode laser emits three wavelengths – 755, 810 and 1064 nm – and we choose the one that fits your skin type and hair. Dark skin is treated with 1064 nm. Very light, grey or red hair contains little pigment; there we test a small patch first and tell you honestly what to expect.',
+    a: 'Our diode laser emits four wavelengths – 755, 808, 940 and 1064 nm – and we choose the one that fits your skin type and hair. Dark skin is treated with 1064 nm. Very light, grey or red hair contains little pigment; there we test a small patch first and tell you honestly what to expect.',
   },
   {
     q: 'Does it hurt?',
@@ -113,7 +113,7 @@ export default function LaserHairRemovalFrankfurtPage() {
         eyebrow="English-speaking studio in Frankfurt's Europaviertel"
         title="Laser Hair Removal in Frankfurt"
         description={`Permanent hair removal with a 3-wavelength diode laser – for all skin types, run by a NiSV-certified team. Single zones from ${MIN_PREIS} €, full body ${PREIS.ganzkoerper} € instead of ${PREIS.ganzkoerperAlt} €. Open every day until 10 pm. Write to us in English.`}
-        highlights={['We reply in English', 'All skin types – 755 / 810 / 1064 nm', 'Open daily 9 am – 10 pm', `${GOOGLE_RATING.toFixed(1)} ★ on Google (${GOOGLE_REVIEW_COUNT} reviews)`]}
+        highlights={['We reply in English', 'All skin types – 755 / 808 / 940 / 1064 nm', 'Open daily 9 am – 10 pm', `${GOOGLE_RATING.toFixed(1)} ★ on Google (${GOOGLE_REVIEW_COUNT} reviews)`]}
         primaryAction={{ label: 'Book via WhatsApp', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Call us', href: TEL_HREF, kind: 'phone' }}
         trustLine={WA_VERTRAUEN_EN}
@@ -138,9 +138,9 @@ export default function LaserHairRemovalFrankfurtPage() {
             </div>
             <div className="card">
               <CheckCircle className="h-10 w-10 text-demon-400 mb-4" />
-              <h3 className="text-xl font-bold text-white mb-2">One laser, three wavelengths</h3>
+              <h3 className="text-xl font-bold text-white mb-2">One laser, four wavelengths</h3>
               <p className="text-white/70">
-                755 nm for light skin and fine hair, 810 nm as the all-rounder, 1064 nm for dark skin. We pick the wavelength for you – no extra charge.
+                755 nm for light skin and fine hair, 808 nm as the all-rounder, 940 nm as an extra step between 808 and 1064 nm, 1064 nm for dark skin. AI skin detection recognises your skin and hair type and adjusts the laser settings in real time. We pick the wavelength for you – no extra charge.
               </p>
             </div>
             <div className="card">

@@ -13,8 +13,8 @@ export const metadata: Metadata = {
     default: 'Dauerhafte Laser Haarentfernung Frankfurt | Demon (And) Angel',
     template: '%s | Demon (And) Angel Frankfurt'
   },
-  description: 'Professionelle dauerhafte Haarentfernung mit 3-Wellenlängen-Diodenlaser in Frankfurt. Schmerzfrei, effektiv & für alle Hauttypen. Jetzt Termin buchen! ☎ 015238228127',
-  keywords: ['dauerhafte haarentfernung frankfurt', 'laser haarentfernung frankfurt', 'diodenlaser haarentfernung', 'haarentfernung permanent frankfurt', 'alexandrit laser frankfurt', 'haarentfernung frauen frankfurt', 'haarentfernung männer frankfurt', 'intimbereich laser frankfurt', 'beine lasern frankfurt', 'achseln lasern frankfurt', 'schmerzfreie haarentfernung', 'NiSV zertifiziert', '3 wellenlängen laser', 'bikinizone lasern'],
+  description: 'Professionelle dauerhafte Haarentfernung mit 4-Wellenlängen-Diodenlaser in Frankfurt. Schmerzfrei, effektiv & für alle Hauttypen. Jetzt Termin buchen! ☎ 015238228127',
+  keywords: ['dauerhafte haarentfernung frankfurt', 'laser haarentfernung frankfurt', 'diodenlaser haarentfernung', 'haarentfernung permanent frankfurt', 'alexandrit laser frankfurt', 'haarentfernung frauen frankfurt', 'haarentfernung männer frankfurt', 'intimbereich laser frankfurt', 'beine lasern frankfurt', 'achseln lasern frankfurt', 'schmerzfreie haarentfernung', 'NiSV zertifiziert', '4 wellenlängen laser', 'bikinizone lasern'],
   authors: [{ name: 'Demon (And) Angel' }],
   creator: 'Demon (And) Angel',
   publisher: 'Demon (And) Angel',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     url: 'https://demonandangel.eu',
     siteName: 'Demon (And) Angel',
     title: 'Dauerhafte Laser Haarentfernung Frankfurt | Demon (And) Angel',
-    description: 'Professionelle dauerhafte Haarentfernung mit modernster 3-Wellenlängen-Diodenlaser Technologie in Frankfurt. Schmerzfrei & für alle Hauttypen.',
+    description: 'Professionelle dauerhafte Haarentfernung mit modernster 4-Wellenlängen-Diodenlaser Technologie in Frankfurt. Schmerzfrei & für alle Hauttypen.',
     images: [
       {
         url: '/images/logo-removebg-preview.png',
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Dauerhafte Laser Haarentfernung Frankfurt | Demon (And) Angel',
-    description: 'Professionelle dauerhafte Haarentfernung mit 3-Wellenlängen-Diodenlaser in Frankfurt. Schmerzfrei & effektiv.',
+    description: 'Professionelle dauerhafte Haarentfernung mit 4-Wellenlängen-Diodenlaser in Frankfurt. Schmerzfrei & effektiv.',
     images: ['/images/logo-removebg-preview.png'],
   },
   robots: {
@@ -101,7 +101,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               url: 'https://demonandangel.eu',
               telephone: '+49 152 38228127',
               email: 'info@demonandangel.com',
-              description: 'Professionelle dauerhafte Haarentfernung mit 3-Wellenlängen-Diodenlaser in Frankfurt am Main. Schmerzfrei, effektiv und für alle Hauttypen geeignet. NiSV-zertifiziertes Fachpersonal.',
+              description: 'Professionelle dauerhafte Haarentfernung mit 4-Wellenlängen-Diodenlaser (755/808/940/1064 nm) und KI-Hauterkennung in Frankfurt am Main. Schmerzfrei, effektiv und für alle Hauttypen (Fitzpatrick I–VI) geeignet. NiSV-zertifiziertes Fachpersonal.',
               'medicalSpecialty': 'Dermatology',
               'availableService': [
                 {
@@ -152,7 +152,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     itemOffered: {
                       '@type': 'Service',
                       name: 'Dauerhafte Laser Haarentfernung',
-                      description: '3-Wellenlängen-Diodenlaser Behandlung',
+                      description: '4-Wellenlängen-Diodenlaser Behandlung',
                     },
                   },
                 ],

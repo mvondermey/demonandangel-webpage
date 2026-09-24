@@ -286,9 +286,12 @@ if (vorhanden.includes('/preise')) {
 // IRGENDEINE Seite eine Wellenlaenge nennt, die nicht in dieser Liste steht —
 // dann ist entweder ein Tippfehler passiert oder es wurde bewusst umgestellt,
 // und dann gehoert es hier UND auf allen Seiten gleichzeitig geaendert.
+//
+// Umstellung (Branch neues-geraet-ki, 24.09.2026): neues Geraet Alix BlueIce
+// Smart KI mit 755 / 808 / 940 / 1064 nm laut Herstellerangabe — 810 entfaellt.
 // ---------------------------------------------------------------------------
 
-const WELLENLAENGEN_ERLAUBT = ['755', '810', '1064']
+const WELLENLAENGEN_ERLAUBT = ['755', '808', '940', '1064']
 
 for (const route of vorhanden) {
   const text = sichtbarerText(fs.readFileSync(htmlPfad(route), 'utf8'))

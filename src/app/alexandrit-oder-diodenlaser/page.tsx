@@ -11,7 +11,7 @@ export const metadata: Metadata = createPageMetadata({
   pathname: '/alexandrit-oder-diodenlaser',
   title: 'Alexandrit oder Diodenlaser? Der ehrliche Vergleich',
   description:
-    'Alexandrit ist eine Wellenlänge (755nm), kein Gerätetyp. Unser 3-Wellenlängen-Diodenlaser gibt 755nm, 810nm und 1064nm ab. Der ehrliche Vergleich: was jede Wellenlänge kann, wo sie an ihre Grenze kommt und welche zu Ihrem Hauttyp passt.',
+    'Alexandrit ist eine Wellenlänge (755nm), kein Gerätetyp. Unser 4-Wellenlängen-Diodenlaser gibt 755nm, 808nm, 940nm und 1064nm ab. Der ehrliche Vergleich: was jede Wellenlänge kann, wo sie an ihre Grenze kommt und welche zu Ihrem Hauttyp passt.',
   keywords: [
     'alexandrit laser oder diodenlaser',
     'alexandrit laser frankfurt',
@@ -19,7 +19,7 @@ export const metadata: Metadata = createPageMetadata({
     'diodenlaser haarentfernung',
     'diodenlaser frankfurt',
     'nd yag laser haarentfernung',
-    '3 wellenlängen laser',
+    '4 wellenlängen laser',
   ],
 })
 
@@ -32,43 +32,55 @@ const wellenlaengen = [
     name: 'Alexandrit-Wellenlänge',
     herkunft: 'Benannt nach dem Alexandrit-Kristall, der sie klassisch erzeugt.',
     farbe: 'text-demon-700',
-    staerke: 'Die höchste Melanin-Aufnahme der drei — spricht feines und helleres Haar am besten an.',
+    staerke: 'Die höchste Melanin-Aufnahme der vier — spricht feines und helleres Haar am besten an.',
     grenze: 'Wirkt am oberflächlichsten und erreicht tief liegende Haarwurzeln schlechter. Die hohe Melanin-Aufnahme macht sie auf gebräunter und dunkler Haut zugleich riskanter.',
     tiefe: 'Oberflächlich',
     hauttyp: 'Heller Hauttyp (I–III)',
     haar: 'Fein, hell, oberflächlich liegend',
-    beiUns: 'Eine der drei Wellenlängen unseres Diodenlasers.',
+    beiUns: 'Eine der vier Wellenlängen unseres Diodenlasers.',
   },
   {
-    nm: '810nm',
+    nm: '808nm',
     name: 'Klassische Diodenlaser-Wellenlänge',
-    herkunft: 'Als einzige nicht nach einem Kristall benannt, sondern nach der Bauart — weil es keinen Kristall gibt: 810nm entsteht direkt in einem Galliumarsenid-Halbleiter.',
+    herkunft: 'Nicht nach einem Kristall benannt, sondern nach der Bauart — weil es keinen Kristall gibt: 808nm entsteht direkt in einem Halbleiter auf Galliumarsenid-Basis.',
     farbe: 'text-purple-700',
     staerke: 'Der Allrounder und Branchenstandard: dringt deutlich tiefer ein als 755nm und deckt die meisten Haar- und Hauttypen ab.',
     grenze: 'Bei sehr hellem Flaum schwächer als 755nm, bei sehr dunkler Haut vorsichtiger zu dosieren als 1064nm.',
     tiefe: 'Tief',
     hauttyp: 'Hell bis mittel (I–IV)',
     haar: 'Mittelstark bis kräftig',
-    beiUns: 'Eine der drei Wellenlängen unseres Diodenlasers.',
+    beiUns: 'Eine der vier Wellenlängen unseres Diodenlasers.',
+  },
+  {
+    nm: '940nm',
+    name: 'Zusätzliche Dioden-Wellenlänge',
+    herkunft: 'Wie 808nm ohne Kristallnamen — sie entsteht ebenfalls direkt in einer Laserdiode.',
+    farbe: 'text-fuchsia-700',
+    staerke: 'Liegt zwischen 808nm und 1064nm: dringt tiefer ein als 808nm und wird vom Hautpigment weniger aufgenommen — eine zusätzliche Abstufung für mittlere bis dunklere Hauttypen.',
+    grenze: 'Bei sehr hellem Flaum schwächer als 755nm und 808nm.',
+    tiefe: 'Tief',
+    hauttyp: 'Mittel bis dunkler (III–V)',
+    haar: 'Mittelstark bis kräftig',
+    beiUns: 'Eine der vier Wellenlängen unseres Diodenlasers.',
   },
   {
     nm: '1064nm',
     name: 'Nd:YAG-Wellenlänge',
     herkunft: 'Benannt nach dem Nd:YAG-Kristall — Neodym-dotierter Yttrium-Aluminium-Granat.',
     farbe: 'text-angel-700',
-    staerke: 'Die größte Eindringtiefe der drei und die geringste Melanin-Aufnahme — dadurch die Wahl für dunklere Hauttypen und für tief liegende Haare.',
+    staerke: 'Die größte Eindringtiefe der vier und die geringste Melanin-Aufnahme — dadurch die Wahl für dunklere Hauttypen und für tief liegende Haare.',
     grenze: 'Braucht mehr Energie, wird deshalb oft als spürbarer beschrieben; feines helles Haar spricht schlechter an.',
     tiefe: 'Am tiefsten',
     hauttyp: 'Mittel bis dunkel (IV–VI)',
     haar: 'Kräftig, dunkel, tief liegend',
-    beiUns: 'Eine der drei Wellenlängen unseres Diodenlasers.',
+    beiUns: 'Eine der vier Wellenlängen unseres Diodenlasers.',
   },
 ]
 
 const entscheidung = [
   {
     fall: 'Helle Haut, dunkles Haar',
-    empfehlung: '755nm (Alexandrit-Wellenlänge) führt, 810nm ergänzt',
+    empfehlung: '755nm (Alexandrit-Wellenlänge) führt, 808nm ergänzt',
     warum: 'Der klassische Idealfall: viel Kontrast zwischen Haar und Haut, wenig Energie nötig.',
   },
   {
@@ -78,7 +90,7 @@ const entscheidung = [
   },
   {
     fall: 'Mittlerer Hauttyp, kräftiges Haar',
-    empfehlung: '810nm (klassische Diodenlaser-Wellenlänge)',
+    empfehlung: '808nm (klassische Diodenlaser-Wellenlänge)',
     warum: 'Guter Kompromiss aus Eindringtiefe und Sicherheitsabstand zum Hautpigment.',
   },
   {
@@ -107,23 +119,23 @@ const faqSchema = {
       name: 'Alexandrit oder Diodenlaser — was ist besser?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Die Frage vergleicht eigentlich zwei Wellenlängen, keine zwei Gerätetypen. 755nm — nach dem Alexandrit-Kristall benannt — nimmt Melanin am stärksten auf und spricht feineres, helleres Haar auf heller Haut am besten an. 810nm dringt tiefer ein und ist der Allrounder für mittlere Haut- und Haartypen. Bei uns stellt sich die Entweder-oder-Frage nicht: Unser 3-Wellenlängen-Diodenlaser gibt 755nm, 810nm und 1064nm ab, die passende Wellenlänge wird nach Hauttyp und Haarstruktur gewählt.',
+        text: 'Die Frage vergleicht eigentlich zwei Wellenlängen, keine zwei Gerätetypen. 755nm — nach dem Alexandrit-Kristall benannt — nimmt Melanin am stärksten auf und spricht feineres, helleres Haar auf heller Haut am besten an. 808nm dringt tiefer ein und ist der Allrounder für mittlere Haut- und Haartypen. Bei uns stellt sich die Entweder-oder-Frage nicht: Unser 4-Wellenlängen-Diodenlaser gibt 755nm, 808nm, 940nm und 1064nm ab, die passende Wellenlänge wird nach Hauttyp und Haarstruktur gewählt.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Was ist ein 3-Wellenlängen-Laser?',
+      name: 'Was ist ein 4-Wellenlängen-Laser?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ein 3-Wellenlängen-Diodenlaser vereint 755nm (Alexandrit-Wellenlänge), 810nm und 1064nm (Nd:YAG-Wellenlänge) in einem Handstück. Dadurch lässt sich die Wellenlänge an Hauttyp, Haarstärke und Körperregion anpassen, statt jede Zone mit derselben Einstellung zu behandeln. Genau mit dieser Technik arbeiten wir — es ist ein Gerät, nicht drei.',
+        text: 'Ein 4-Wellenlängen-Diodenlaser vereint 755nm (Alexandrit-Wellenlänge), 808nm, 940nm und 1064nm (Nd:YAG-Wellenlänge) in einem Gerät. Dadurch lässt sich die Wellenlänge an Hauttyp, Haarstärke und Körperregion anpassen, statt jede Zone mit derselben Einstellung zu behandeln. Genau mit dieser Technik arbeiten wir — es ist ein Gerät, nicht vier.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Warum heißt 810nm einfach „Diodenlaser“ und die anderen tragen Kristallnamen?',
+      name: 'Warum heißt 808nm einfach „Diodenlaser“ und die anderen tragen Kristallnamen?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Weil 755nm und 1064nm nach dem Kristall benannt sind, der sie klassisch erzeugt — Alexandrit beziehungsweise Neodym-YAG. Für 810nm gibt es keinen solchen Kristall: Diese Wellenlänge ist die Eigenemission eines Halbleiters aus Galliumarsenid. Sie trägt deshalb als einzige keinen Materialnamen, sondern nur die Bauart im Namen. In einem 3-Wellenlängen-Diodenlaser ist die Bezeichnung doppelt missverständlich, weil dort alle drei Wellenlängen aus Laserdioden stammen — nicht nur die 810nm.',
+        text: 'Weil 755nm und 1064nm nach dem Kristall benannt sind, der sie klassisch erzeugt — Alexandrit beziehungsweise Neodym-YAG. Für 808nm gibt es keinen solchen Kristall: Diese Wellenlänge ist die Eigenemission eines Halbleiters auf Galliumarsenid-Basis. Sie trägt deshalb keinen Materialnamen, sondern nur die Bauart im Namen — ebenso wie 940nm. In einem 4-Wellenlängen-Diodenlaser ist die Bezeichnung doppelt missverständlich, weil dort alle vier Wellenlängen aus Laserdioden stammen — nicht nur die 808nm.',
       },
     },
     {
@@ -131,7 +143,7 @@ const faqSchema = {
       name: 'Haben Sie einen Alexandrit-Laser?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Wir haben keinen separaten Alexandrit-Laser, sondern einen 3-Wellenlängen-Diodenlaser, der unter anderem 755nm abgibt — genau die Wellenlänge, die klassisch mit dem Alexandrit-Laser verbunden wird. Der Unterschied liegt in der Lichtquelle: Ein klassisches Alexandrit-Gerät erzeugt die 755nm über einen Kristall, unseres über Laserdioden. Auf der Haut wirkt die Wellenlänge, und die ist dieselbe.',
+        text: 'Wir haben keinen separaten Alexandrit-Laser, sondern einen 4-Wellenlängen-Diodenlaser, der unter anderem 755nm abgibt — genau die Wellenlänge, die klassisch mit dem Alexandrit-Laser verbunden wird. Der Unterschied liegt in der Lichtquelle: Ein klassisches Alexandrit-Gerät erzeugt die 755nm über einen Kristall, unseres über Laserdioden. Auf der Haut wirkt die Wellenlänge, und die ist dieselbe.',
       },
     },
     {
@@ -139,7 +151,7 @@ const faqSchema = {
       name: 'Welcher Laser eignet sich für dunkle Haut?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Die Nd:YAG-Wellenlänge mit 1064nm. Sie wird vom Pigment in der Haut am wenigsten aufgenommen und dringt am tiefsten ein — deshalb gilt sie für dunklere Hauttypen (Fitzpatrick IV–VI) als die sicherste Wahl. Sie ist eine der drei Wellenlängen unseres Diodenlasers, es braucht dafür also kein zweites Gerät. Vor der ersten Behandlung machen wir ein Probefeld.',
+        text: 'Die Nd:YAG-Wellenlänge mit 1064nm. Sie wird vom Pigment in der Haut am wenigsten aufgenommen und dringt am tiefsten ein — deshalb gilt sie für dunklere Hauttypen (Fitzpatrick IV–VI) als die sicherste Wahl. Sie ist eine der vier Wellenlängen unseres Diodenlasers, es braucht dafür also kein zweites Gerät. Vor der ersten Behandlung machen wir ein Probefeld.',
       },
     },
     {
@@ -155,7 +167,7 @@ const faqSchema = {
       name: 'Kostet eine Alexandrit-Behandlung bei Ihnen mehr als eine Diodenlaser-Behandlung?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Nein. Unsere Preise richten sich nach der behandelten Zone, nicht nach der Wellenlänge — schon deshalb, weil alle drei Wellenlängen aus demselben Gerät kommen. Welche zum Einsatz kommt, entscheidet die Behandlerin nach Hauttyp und Haarstruktur, ohne Aufpreis.',
+        text: 'Nein. Unsere Preise richten sich nach der behandelten Zone, nicht nach der Wellenlänge — schon deshalb, weil alle vier Wellenlängen aus demselben Gerät kommen. Welche zum Einsatz kommt, entscheidet die Behandlerin nach Hauttyp und Haarstruktur, ohne Aufpreis.',
       },
     },
     {
@@ -180,8 +192,8 @@ export default function AlexandritOderDiodenlaserSeite() {
       <MarketingHero
         eyebrow="Entscheidungshilfe vor der Studiowahl"
         title="Alexandrit oder Diodenlaser?"
-        description="Die Frage klingt nach zwei Geräten — tatsächlich sind es Wellenlängen. Unser Diodenlaser gibt alle drei aus: 755nm (die Alexandrit-Wellenlänge), 810nm und 1064nm. Hier steht, was jede kann, wo sie an ihre Grenze kommt und welche zu Ihrem Hauttyp passt."
-        highlights={['Ein Diodenlaser, drei Wellenlängen — 755 / 810 / 1064nm', 'Alexandrit ist bei uns eine Wellenlänge, kein zweites Gerät', 'Auswahl nach Hauttyp, ohne Aufpreis']}
+        description="Die Frage klingt nach zwei Geräten — tatsächlich sind es Wellenlängen. Unser Diodenlaser gibt alle vier aus: 755nm (die Alexandrit-Wellenlänge), 808nm, 940nm und 1064nm. Hier steht, was jede kann, wo sie an ihre Grenze kommt und welche zu Ihrem Hauttyp passt."
+        highlights={['Ein Diodenlaser, vier Wellenlängen — 755 / 808 / 940 / 1064nm', 'Alexandrit ist bei uns eine Wellenlänge, kein zweites Gerät', 'Auswahl nach Hauttyp, ohne Aufpreis']}
         primaryAction={{ label: 'Hauttyp kostenlos einschätzen lassen', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
@@ -211,8 +223,8 @@ export default function AlexandritOderDiodenlaserSeite() {
             <div className="space-y-4 text-white/80">
               <p>
                 <strong className="text-white">Bei uns müssen Sie deshalb nicht wählen.</strong> Wir arbeiten mit einem{' '}
-                <strong className="text-white">3-Wellenlängen-Diodenlaser</strong>: Ein Gerät, ein Handstück — und darin{' '}
-                <strong className="text-white">755nm (die Alexandrit-Wellenlänge), 810nm und 1064nm</strong>. Die Wellenlänge
+                <strong className="text-white">4-Wellenlängen-Diodenlaser</strong>: Ein Gerät — und darin{' '}
+                <strong className="text-white">755nm (die Alexandrit-Wellenlänge), 808nm, 940nm und 1064nm</strong>. Die Wellenlänge
                 wird an Sie angepasst, nicht Sie an das Gerät.
               </p>
               <p className="text-white/70">
@@ -224,15 +236,15 @@ export default function AlexandritOderDiodenlaserSeite() {
         </div>
       </section>
 
-      {/* Die drei Wellenlängen */}
+      {/* Die vier Wellenlängen */}
       <section className="bg-white/5 py-16">
         <div className="mx-auto max-w-6xl px-6">
           <div className="mb-12 text-center">
-            <h2 className="section-heading">Die drei Wellenlängen im ehrlichen Vergleich</h2>
-            <p className="text-white/60">Jede hat eine Stärke — und jede hat eine Grenze. Beides steht hier. Alle drei kommen bei uns aus einem Gerät.</p>
+            <h2 className="section-heading">Die vier Wellenlängen im ehrlichen Vergleich</h2>
+            <p className="text-white/60">Jede hat eine Stärke — und jede hat eine Grenze. Beides steht hier. Alle vier kommen bei uns aus einem Gerät.</p>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2">
             {wellenlaengen.map((w) => (
               <div key={w.nm} className="card">
                 <div className={`mb-1 text-4xl font-bold ${w.farbe}`}>{w.nm}</div>
@@ -328,8 +340,8 @@ export default function AlexandritOderDiodenlaserSeite() {
               Wer nach Laser-Haarentfernung sucht, stößt schnell auf Produktnamen: <em>GentleLASE</em>, <em>GentleMax</em>,{' '}
               <em>Soprano</em>, <em>Ice Laser</em>, <em>3-Wellen-Diodenlaser</em>. Dahinter stecken keine geheimen Verfahren,
               sondern <strong className="text-white">dieselben Wellenlängen in unterschiedlichen Gehäusen</strong>:
-              Alexandrit-Systeme arbeiten mit 755nm, Diodensysteme mit 810nm, Nd:YAG-Systeme mit 1064nm — und moderne
-              Multi-Wellenlängen-Diodenlaser wie unserer geben mehrere davon aus einem Handstück ab.
+              Alexandrit-Systeme arbeiten mit 755nm, Diodensysteme mit 808nm, Nd:YAG-Systeme mit 1064nm — und moderne
+              Multi-Wellenlängen-Diodenlaser wie unserer geben mehrere davon aus einem Gerät ab.
             </p>
 
             <div className="card border-purple-500/25 bg-purple-600/5">
@@ -337,9 +349,9 @@ export default function AlexandritOderDiodenlaserSeite() {
                 Damit es keine Missverständnisse gibt: Was bei uns im Behandlungsraum steht
               </h3>
               <p className="mb-4">
-                Wir haben <strong className="text-white">keinen separaten Alexandrit-Laser</strong> und keine drei Geräte.
-                Wir haben <strong className="text-white">einen 3-Wellenlängen-Diodenlaser</strong>, der{' '}
-                <strong className="text-white">755nm, 810nm und 1064nm</strong> abgibt — 755nm ist dabei genau die
+                Wir haben <strong className="text-white">keinen separaten Alexandrit-Laser</strong> und keine vier Geräte.
+                Wir haben <strong className="text-white">einen 4-Wellenlängen-Diodenlaser</strong>, der{' '}
+                <strong className="text-white">755nm, 808nm, 940nm und 1064nm</strong> abgibt — 755nm ist dabei genau die
                 Wellenlänge, die klassisch mit dem Alexandrit-Laser verbunden wird.
               </p>
               <p className="mb-4 text-white/70">
@@ -350,11 +362,11 @@ export default function AlexandritOderDiodenlaserSeite() {
 
               <p className="mb-4 text-white/70">
                 <strong className="text-white">Nebenbei der Grund für die schiefen Namen:</strong> 755nm und 1064nm heißen
-                nach ihrem Kristall. 810nm hat keinen — diese Wellenlänge entsteht direkt in einem
-                Galliumarsenid-Halbleiter, es gibt also kein Material, nach dem man sie benennen könnte. Deshalb trägt sie
-                als einzige die Bauart im Namen: „klassische Diodenlaser-Wellenlänge“. Bei einem
-                3-Wellenlängen-Diodenlaser ist genau das doppelt schief — dort kommen
-                <strong className="text-white"> alle drei</strong> aus Laserdioden, nicht nur die 810nm.
+                nach ihrem Kristall. 808nm hat keinen — diese Wellenlänge entsteht direkt in einem
+                Halbleiter auf Galliumarsenid-Basis, es gibt also kein Material, nach dem man sie benennen könnte. Deshalb trägt sie
+                die Bauart im Namen: „klassische Diodenlaser-Wellenlänge“. Bei einem
+                4-Wellenlängen-Diodenlaser ist genau das doppelt schief — dort kommen
+                <strong className="text-white"> alle vier</strong> aus Laserdioden, nicht nur die 808nm.
               </p>
               <p className="text-white/70">
                 <strong className="text-white">Warum wir das so deutlich sagen:</strong> Wenn Sie nach
@@ -373,7 +385,8 @@ export default function AlexandritOderDiodenlaserSeite() {
                   <CheckCircle className="mt-1 h-5 w-5 flex-shrink-0 text-green-600" />
                   <span>
                     <strong className="text-white">Die Einstellung.</strong> Dasselbe Gerät kann bei zu wenig Energie wirkungslos
-                    und bei zu viel gefährlich sein. Die Parameter macht der Mensch, nicht die Maschine.
+                    und bei zu viel gefährlich sein. Unser Gerät erkennt per KI-Hauterkennung Haut- und Haartyp und passt die
+                    Parameter in Echtzeit an — kontrolliert und verantwortet wird die Einstellung trotzdem vom Menschen.
                   </span>
                 </li>
                 <li className="flex items-start gap-3">

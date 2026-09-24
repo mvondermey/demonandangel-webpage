@@ -15,7 +15,7 @@ export const metadata: Metadata = createPageMetadata({
   keywords: ['laser haarentfernung intimbereich frankfurt', 'bikinizone lasern frankfurt', 'intimbereich laser frankfurt', 'intim lasern frankfurt'],
   openGraph: {
     title: 'Laser Haarentfernung Intimbereich Frankfurt | Demon (And) Angel',
-    description: 'Diskrete dauerhafte Haarentfernung im Intimbereich. Bikinizone & Intimbereich - moderne 3-Wellenlängen-Technologie.',
+    description: 'Diskrete dauerhafte Haarentfernung im Intimbereich. Bikinizone & Intimbereich - moderne 4-Wellenlängen-Technologie.',
   },
 })
 
@@ -40,7 +40,7 @@ const medizinInfo = [
   },
   {
     title: 'Hautverträglichkeit',
-    content: 'Die 3-Wellenlängen-Technologie ist besonders schonend zur empfindlichen Haut im Intimbereich und minimiert das Risiko von Hautirritationen.'
+    content: 'Die 4-Wellenlängen-Technologie ist besonders schonend zur empfindlichen Haut im Intimbereich und minimiert das Risiko von Hautirritationen.'
   },
   {
     title: 'Langzeitergebnisse',

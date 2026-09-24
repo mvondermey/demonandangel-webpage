@@ -15,7 +15,7 @@ export const metadata: Metadata = createPageMetadata({
   keywords: ['laser haarentfernung gesicht frankfurt', 'oberlippe lasern frankfurt', 'kinn haarentfernung laser', 'gesicht haare lasern', 'dauerhafte haarentfernung gesicht'],
   openGraph: {
     title: 'Laser Haarentfernung Gesicht Frankfurt | Demon (And) Angel',
-    description: 'Schmerzfreie dauerhafte Haarentfernung im Gesicht. Oberlippe, Kinn, Koteletten - moderne 3-Wellenlängen-Technologie.',
+    description: 'Schmerzfreie dauerhafte Haarentfernung im Gesicht. Oberlippe, Kinn, Koteletten - moderne 4-Wellenlängen-Technologie.',
   },
 })
 
@@ -35,8 +35,8 @@ const vorteile = [
 
 const wissenschaftInfo = [
   {
-    title: '3-Wellenlängen-Technologie',
-    content: 'Unsere kombinierte 755nm (Alexandrit), 810nm (Diode) und 1064nm (YAG) Technologie ermöglicht die Behandlung aller Haarfarben und Hauttypen.'
+    title: '4-Wellenlängen-Technologie',
+    content: 'Unsere kombinierte 755nm (Alexandrit), 808nm + 940nm (Diode) und 1064nm (YAG) Technologie ermöglicht die Behandlung aller Haarfarben und Hauttypen.'
   },
   {
     title: 'FDA-zugelassene Methode',
@@ -84,7 +84,7 @@ export default function GesichtPage() {
                 Unsere Laser-Behandlung befreit Sie dauerhaft von unerwünschten Gesichtshaaren.
               </p>
               <p>
-                Ob <strong className="text-white">Oberlippe, Kinn, Wangen oder Koteletten</strong> – unsere präzise 3-Wellenlängen-Technologie 
+                Ob <strong className="text-white">Oberlippe, Kinn, Wangen oder Koteletten</strong> – unsere präzise 4-Wellenlängen-Technologie 
                 behandelt selbst feinste Härchen schonend und effektiv. Ohne Hautirritationen, ohne Narben.
               </p>
               <p>
@@ -225,7 +225,7 @@ export default function GesichtPage() {
             {[
               {
                 q: 'Ist die Gesichtslaserung schmerzhaft?',
-                a: 'Nein! Unsere 3-Wellenlängen-Technologie mit integrierter Kühlung macht die Behandlung nahezu schmerzfrei. Sie fühlen nur ein leichtes Kribbeln.'
+                a: 'Nein! Unsere 4-Wellenlängen-Technologie mit integrierter Kühlung macht die Behandlung nahezu schmerzfrei. Sie fühlen nur ein leichtes Kribbeln.'
               },
               {
                 q: 'Kann ich mich direkt nach der Behandlung schminken?',
@@ -237,7 +237,7 @@ export default function GesichtPage() {
               },
               {
                 q: 'Funktioniert die Gesichtslaserung auch bei dunkler Haut?',
-                a: 'Ja! Unser 3-Wellenlängen-Diodenlaser ist für alle Hauttypen geeignet, auch für gebräunte Haut.'
+                a: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist für alle Hauttypen geeignet, auch für gebräunte Haut.'
               },
             ].map((faq, index) => (
               <details key={index} className="card group">

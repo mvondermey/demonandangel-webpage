@@ -9,12 +9,12 @@ const WA_TEXT = WA_TEXTE['/technologie']
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/technologie',
-  title: 'Diodenlaser 3-Wellenlängen-Technologie',
-  description: 'Entdecken Sie die Vorteile der dauerhaften Haarentfernung durch den Diodenlaser 3 in 1 – eine moderne, effiziente und hautschonende Methode.',
-  keywords: ['Diodenlaser', '3-Wellenlängen', 'Alexandrit-Laser', 'Yag-Laser', 'Haarentfernungstechnologie'],
+  title: 'Diodenlaser 4-Wellenlängen-Technologie',
+  description: 'Entdecken Sie die Vorteile der dauerhaften Haarentfernung durch den 4-Wellenlängen-Diodenlaser mit KI-Hauterkennung – eine moderne, effiziente und hautschonende Methode.',
+  keywords: ['Diodenlaser', '4-Wellenlängen', 'KI-Hauterkennung', 'Alexandrit-Laser', 'Yag-Laser', 'Haarentfernungstechnologie'],
   openGraph: {
-    title: 'Diodenlaser 3-Wellenlängen-Technologie | Demon (And) Angel',
-    description: 'Moderne 3-Wellenlängen-Diodenlaser Technologie für eine angenehme und dauerhafte Haarentfernung in Frankfurt.',
+    title: 'Diodenlaser 4-Wellenlängen-Technologie | Demon (And) Angel',
+    description: 'Moderne 4-Wellenlängen-Diodenlaser Technologie für eine angenehme und dauerhafte Haarentfernung in Frankfurt.',
     images: ['/images/logo-removebg-preview.png'],
   },
 })
@@ -28,7 +28,7 @@ const technologieVorteile = [
   {
     icon: Shield,
     title: 'Sicher auch bei gebräunter Haut',
-    description: 'Sicher auch bei gebräunter Haut durch unsere 3-Wellenlängen-Technologie.',
+    description: 'Sicher auch bei gebräunter Haut durch unsere 4-Wellenlängen-Technologie.',
   },
   {
     icon: Clock,
@@ -57,9 +57,9 @@ export default function TechnologiePage() {
     <>
       <MarketingHero
         eyebrow="So arbeitet unsere Technik"
-        title="Diodenlaser 3-Wellenlängen-Technologie"
-        description="Unsere Technologie kombiniert 755nm, 810nm und 1064nm, um unterschiedliche Haar- und Hauttypen gezielt, schonend und effizient zu behandeln."
-        highlights={['755nm + 810nm + 1064nm', 'Für verschiedene Hauttypen', 'Mit Kühlung']}
+        title="Diodenlaser 4-Wellenlängen-Technologie"
+        description="Unsere Technologie kombiniert 755nm, 808nm, 940nm und 1064nm, um unterschiedliche Haar- und Hauttypen gezielt, schonend und effizient zu behandeln. Die KI-Hauterkennung passt die Laser-Parameter in Echtzeit an Ihren Haut- und Haartyp an."
+        highlights={['755 + 808 + 940 + 1064nm', 'KI-Hauterkennung', 'Kühlung bis −36 °C']}
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
@@ -74,19 +74,22 @@ export default function TechnologiePage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="max-w-4xl mx-auto">
             <p className="text-xl text-white/70 mb-8">
-              Unsere innovative Technologie (Haarentfernungstechnologie) kombiniert drei wirksame Laser-Wellenlängen, die alle Bereiche der Haarwurzel in den verschiedenen Tiefen der Haut ansprechen.
+              Unsere innovative Technologie (Haarentfernungstechnologie) kombiniert vier wirksame Laser-Wellenlängen, die alle Bereiche der Haarwurzel in den verschiedenen Tiefen der Haut ansprechen.
+            </p>
+            <p className="text-xl text-white/70 mb-8">
+              Unser Gerät, der Alix BlueIce Smart KI, arbeitet mit einer KI-Hauterkennung (KI Smart Scanner 2.0): Sie erkennt Ihren Haut- und Haartyp und passt die Laser-Parameter in Echtzeit an. Dazu kommt eine Kontaktkühlung bis −36 °C. Das Gerät ist für die Hauttypen Fitzpatrick I–VI geeignet.
             </p>
             <p className="text-xl text-white/70 mb-8">
               Mit der Kombination aus Alexandrit, Dioden- und Yag-Laser können nun selbst hellere oder dünnere Haare, die bisher nur schwer oder gar nicht zu entfernen waren, erfolgreich behandelt werden.
             </p>
             <p className="text-xl text-white/70 mb-8">
-              Unser Diodenlaser 3 in 1 bietet Ihnen eine schnelle und nahezu schmerzfreie Behandlung, ohne Nebenwirkungen und mit besserem Hautschutz als herkömmliche Systeme. Die Wellenlängen von 755nm, 810nm und 1064nm sind jeweils speziell auf verschiedene Haartypen und Hautfarben abgestimmt.
+              Unser 4-Wellenlängen-Diodenlaser bietet Ihnen eine schnelle und nahezu schmerzfreie Behandlung, ohne Nebenwirkungen und mit besserem Hautschutz als herkömmliche Systeme. Die Wellenlängen von 755nm, 808nm, 940nm und 1064nm sind jeweils speziell auf verschiedene Haartypen und Hautfarben abgestimmt.
             </p>
             <p className="text-xl text-white/70 mb-8">
-              Die Alexandrit-Wellenlänge eignet sich besonders für helles und dünnes Haar, die Diodenlaser-Wellenlänge ist eine klassische Lösung für mittlere Haarstärken und die Yag-Wellenlänge bietet eine fokussierte Lösung für dunklere Hauttypen.
+              Die Alexandrit-Wellenlänge eignet sich besonders für helles und dünnes Haar, die Diodenlaser-Wellenlänge 808nm ist eine klassische Lösung für mittlere Haarstärken, 940nm ergänzt sie als zusätzliche Stufe zwischen 808nm und 1064nm, und die Yag-Wellenlänge bietet eine fokussierte Lösung für dunklere Hauttypen.
             </p>
             <p className="text-xl text-white/70">
-              Verabschieden Sie sich von lästigen Haaren an Armen, Beinen oder im Intimbereich und genießen Sie seidig glatte Haut nach nur 4 Anwendungen. Mit dem Diodenlaser 3 in 1 erreichen Sie ein ganzheitliches und dauerhaftes Ergebnis der Haarentfernung. Entdecken Sie die Vorteile unserer innovativen Technologie und lassen Sie sich von uns begeistern.
+              Verabschieden Sie sich von lästigen Haaren an Armen, Beinen oder im Intimbereich und genießen Sie seidig glatte Haut nach nur 4 Anwendungen. Mit dem 4-Wellenlängen-Diodenlaser erreichen Sie ein ganzheitliches und dauerhaftes Ergebnis der Haarentfernung. Entdecken Sie die Vorteile unserer innovativen Technologie und lassen Sie sich von uns begeistern.
             </p>
           </div>
         </div>
@@ -96,7 +99,7 @@ export default function TechnologiePage() {
       <section className="py-24 bg-white/5">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="section-heading">Die drei Wellenlängen im Detail</h2>
+            <h2 className="section-heading">Die vier Wellenlängen im Detail</h2>
           </div>
           
           <div className="grid lg:grid-cols-2 gap-12 mb-12">
@@ -107,9 +110,14 @@ export default function TechnologiePage() {
                 <p className="text-white/60">Ideal für helles und dünnes Haar</p>
               </div>
               <div className="card text-center">
-                <div className="text-4xl font-bold text-purple-700 mb-2">810nm</div>
+                <div className="text-4xl font-bold text-purple-700 mb-2">808nm</div>
                 <h3 className="text-xl font-semibold text-white mb-2">Diodenlaser</h3>
                 <p className="text-white/60">Klassische Lösung für mittlere Haarstärken</p>
+              </div>
+              <div className="card text-center">
+                <div className="text-4xl font-bold text-fuchsia-700 mb-2">940nm</div>
+                <h3 className="text-xl font-semibold text-white mb-2">Diodenlaser</h3>
+                <p className="text-white/60">Zusätzliche Stufe zwischen 808nm und 1064nm</p>
               </div>
               <div className="card text-center">
                 <div className="text-4xl font-bold text-angel-700 mb-2">1064nm</div>
@@ -120,7 +128,7 @@ export default function TechnologiePage() {
             <div className="relative">
               <img 
                 src="/images/laser-epilation.jpg" 
-                alt="3-Wellenlängen-Diodenlaser Technologie"
+                alt="4-Wellenlängen-Diodenlaser Technologie"
                 className="w-full h-96 object-cover rounded-2xl shadow-2xl"
               />
             </div>
@@ -132,7 +140,7 @@ export default function TechnologiePage() {
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="section-heading">Vorteile der 3-Wellenlängen-Diodenlaser-Methode</h2>
+            <h2 className="section-heading">Vorteile der 4-Wellenlängen-Diodenlaser-Methode</h2>
           </div>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

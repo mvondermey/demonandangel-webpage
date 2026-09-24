@@ -16,7 +16,7 @@ export const metadata: Metadata = createPageMetadata({
   keywords: ['laser haarentfernung männer frankfurt', 'rücken lasern männer frankfurt', 'brust haarentfernung laser männer', 'bart laser frankfurt', 'intimbereich männer laser'],
   openGraph: {
     title: 'Laser Haarentfernung für Männer Frankfurt | Demon (And) Angel',
-    description: 'Spezialisierte dauerhafte Haarentfernung für Männer. Rücken, Brust, Bart, Intimbereich - moderne 3-Wellenlängen-Technologie.',
+    description: 'Spezialisierte dauerhafte Haarentfernung für Männer. Rücken, Brust, Bart, Intimbereich - moderne 4-Wellenlängen-Technologie.',
   },
 })
 
@@ -61,7 +61,7 @@ export default function MaennerPage() {
                 Genau dafür haben wir unsere Behandlung optimiert.
               </p>
               <p>
-                Ob <strong className="text-white">Rücken, Brust, Schultern oder Intimbereich</strong> – unsere 3-Wellenlängen-Technologie 
+                Ob <strong className="text-white">Rücken, Brust, Schultern oder Intimbereich</strong> – unsere 4-Wellenlängen-Technologie 
                 ist speziell für dickes, dunkles Männerhaar entwickelt. Das Ergebnis: schnellere Ergebnisse, weniger Behandlungen.
               </p>
               <p>
@@ -187,7 +187,7 @@ export default function MaennerPage() {
             {[
               {
                 q: 'Ist die Laserbehandlung für Männer schmerzhaft?',
-                a: 'Nein! Unsere moderne 3-Wellenlängen-Technologie mit Kühlung macht die Behandlung nahezu schmerzfrei. Männerhaut ist oft unempfindlicher als Frauenhaut.'
+                a: 'Nein! Unsere moderne 4-Wellenlängen-Technologie mit Kühlung macht die Behandlung nahezu schmerzfrei. Männerhaut ist oft unempfindlicher als Frauenhaut.'
               },
               {
                 q: 'Funktioniert die Laserung auch bei dichten/männlichen Haaren?',

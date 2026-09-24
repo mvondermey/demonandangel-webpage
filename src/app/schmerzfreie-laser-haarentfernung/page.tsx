@@ -10,18 +10,18 @@ const WA_TEXT = WA_TEXTE['/schmerzfreie-laser-haarentfernung']
 export const metadata: Metadata = createPageMetadata({
   pathname: '/schmerzfreie-laser-haarentfernung',
   title: 'Schmerzfreie Laser Haarentfernung Frankfurt | Ohne Schmerzen',
-  description: 'Schonende Laser Haarentfernung in Frankfurt mit 3-Wellenlängen-Technologie und Kühlung. Für alle Körperzonen. Jetzt Termin buchen!',
+  description: 'Schonende Laser Haarentfernung in Frankfurt mit 4-Wellenlängen-Technologie und Kühlung. Für alle Körperzonen. Jetzt Termin buchen!',
   keywords: ['schmerzfreie laser haarentfernung frankfurt', 'schmerzlos haare lasern frankfurt', 'laser haarentfernung ohne schmerzen', 'painless laser hair removal frankfurt'],
   openGraph: {
     title: 'Schmerzfreie Laser Haarentfernung Frankfurt | Demon (And) Angel',
-    description: 'Schonende dauerhafte Haarentfernung. Moderne 3-Wellenlängen-Technologie mit integrierter Kühlung.',
+    description: 'Schonende dauerhafte Haarentfernung. Moderne 4-Wellenlängen-Technologie mit integrierter Kühlung.',
   },
 })
 
 const technologieVorteile = [
   {
-    title: '3-Wellenlängen-Technologie',
-    beschreibung: 'Drei verschiedene Wellenlängen behandeln alle Hauttypen und Haarfarben optimal',
+    title: '4-Wellenlängen-Technologie',
+    beschreibung: 'Vier verschiedene Wellenlängen behandeln alle Hauttypen und Haarfarben optimal',
     icon: Zap,
   },
   {
@@ -30,8 +30,8 @@ const technologieVorteile = [
     icon: Heart,
   },
   {
-    title: 'Saphir-Kühlkopf',
-    beschreibung: 'Professionelle Kühlung wie bei medizinischen Geräten',
+    title: 'Kühlung bis −36 °C',
+    beschreibung: 'Kontaktkühlung bis −36 °C – professionelle Kühlung wie bei medizinischen Geräten',
     icon: Zap,
   },
   {
@@ -80,7 +80,7 @@ export default function SchmerzfreiPage() {
       <MarketingHero
         eyebrow="Komfort als Behandlungsziel"
         title="Schmerzfreie Laser Haarentfernung"
-        description="Unsere moderne 3-Wellenlängen-Technologie mit integrierter Kühlung sorgt für eine besonders angenehme Behandlung ohne Betäubung."
+        description="Unsere moderne 4-Wellenlängen-Technologie mit integrierter Kühlung sorgt für eine besonders angenehme Behandlung ohne Betäubung."
         highlights={['Besonders angenehm', 'Integrierte Kühlung', 'Für empfindliche Haut']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
@@ -268,7 +268,7 @@ export default function SchmerzfreiPage() {
             {[
               {
                 q: 'Wie angenehm ist die Behandlung?',
-                a: 'Unsere 3-Wellenlängen-Technologie mit integrierter Saphir-Kühlung macht die Behandlung für die meisten Kundinnen und Kunden sehr angenehm. Oft wird nur ein leichtes Wärmegefühl wahrgenommen.'
+                a: 'Unsere 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung für die meisten Kundinnen und Kunden sehr angenehm. Oft wird nur ein leichtes Wärmegefühl wahrgenommen.'
               },
               {
                 q: 'Brauche ich eine Betäubungscreme?',

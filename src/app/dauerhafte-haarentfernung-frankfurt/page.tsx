@@ -72,7 +72,7 @@ const faqSchema = {
       name: 'Ist die Laser-Haarentfernung schmerzhaft?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Unsere moderne 3-Wellenlängen-Technologie mit integrierter Kontaktkühlung macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder angenehme Wärme. Eine Betäubung ist nicht notwendig.'
+        text: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder angenehme Wärme. Eine Betäubung ist nicht notwendig.'
       }
     },
     {
@@ -80,7 +80,7 @@ const faqSchema = {
       name: 'Welche Körperstellen können behandelt werden?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Fast alle Körperregionen können behandelt werden: Gesicht (Oberlippe, Kinn, Wangen), Achseln, Arme, Beine, Rücken, Brust, Bauch, Bikinizone und Intimbereich. Unser 3-Wellenlängen-Diodenlaser ist für alle Hauttypen (I-VI) geeignet.'
+        text: 'Fast alle Körperregionen können behandelt werden: Gesicht (Oberlippe, Kinn, Wangen), Achseln, Arme, Beine, Rücken, Brust, Bauch, Bikinizone und Intimbereich. Unser 4-Wellenlängen-Diodenlaser ist für alle Hauttypen (I-VI) geeignet.'
       }
     },
     {
@@ -96,7 +96,7 @@ const faqSchema = {
       name: 'Kann ich mich auch mit gebräunter Haut behandeln lassen?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ja! Unser 3-Wellenlängen-Diodenlaser mit 755nm, 810nm und 1064nm Wellenlängen ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten, um optimale Ergebnisse zu erzielen.'
+        text: 'Ja! Unser 4-Wellenlängen-Diodenlaser mit 755nm, 808nm, 940nm und 1064nm Wellenlängen ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten, um optimale Ergebnisse zu erzielen.'
       }
     }
   ]
@@ -124,7 +124,7 @@ const serviceSchema = {
     '@type': 'City',
     name: 'Frankfurt am Main'
   },
-  description: 'Professionelle dauerhafte Haarentfernung mit modernster 3-Wellenlängen-Diodenlaser Technologie in Frankfurt. Schmerzfrei, sicher und effektiv für alle Hauttypen.',
+  description: 'Professionelle dauerhafte Haarentfernung mit modernster 4-Wellenlängen-Diodenlaser Technologie in Frankfurt. Schmerzfrei, sicher und effektiv für alle Hauttypen.',
   offers: {
     '@type': 'Offer',
     priceSpecification: {
@@ -142,7 +142,7 @@ export const metadata: Metadata = createPageMetadata({
   // Gegenstück der englischen Testseite — hreflang in beide Richtungen.
   languages: { de: '/dauerhafte-haarentfernung-frankfurt', en: '/laser-hair-removal-frankfurt' },
   title: `Dauerhafte Haarentfernung Frankfurt ab ${PREIS.oberlippe}€ | Bis zu 95% Haarreduktion ✓`,
-  description: `Dauerhafte Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ bis zu 95% Haarreduktion möglich. 3-Wellenlängen-Laser, schonend, alle Hauttypen. Ganzkörper ${PREIS.ganzkoerper}€. ☎ 015238228127`,
+  description: `Dauerhafte Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ bis zu 95% Haarreduktion möglich. 4-Wellenlängen-Laser, schonend, alle Hauttypen. Ganzkörper ${PREIS.ganzkoerper}€. ☎ 015238228127`,
   keywords: [
     'dauerhafte haarentfernung frankfurt',
     'laser haarentfernung frankfurt',
@@ -157,7 +157,7 @@ export const metadata: Metadata = createPageMetadata({
   ],
   openGraph: {
     title: 'Dauerhafte Haarentfernung Frankfurt | Demon (And) Angel',
-    description: 'Professionelle dauerhafte Laser-Haarentfernung in Frankfurt. Moderne 3-Wellenlängen-Technologie, schonend und für alle Hauttypen geeignet.',
+    description: 'Professionelle dauerhafte Laser-Haarentfernung in Frankfurt. Moderne 4-Wellenlängen-Technologie, schonend und für alle Hauttypen geeignet.',
     type: 'website',
   },
 })
@@ -208,7 +208,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
       <MarketingHero
         eyebrow="Hauptseite für lokale Suche"
         title="Dauerhafte Haarentfernung in Frankfurt"
-        description="Professionelle Laser-Haarentfernung mit moderner 3-Wellenlängen-Diodenlaser-Technologie. Schonend, diskret und für Frauen und Männer geeignet."
+        description="Professionelle Laser-Haarentfernung mit moderner 4-Wellenlängen-Diodenlaser-Technologie. Schonend, diskret und für Frauen und Männer geeignet."
         highlights={['NiSV-zertifiziert', `Ab ${PREIS.oberlippe} EUR`, 'Für alle Hauttypen']}
         primaryAction={{ label: 'Kostenlose Beratung', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
@@ -291,7 +291,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Die Behandlung ist für <strong>alle Hauttypen (I-VI)</strong> geeignet und kann an fast jeder 
-              Körperregion durchgeführt werden. Moderne Lasergeräte wie unser 3-Wellenlängen-System ermöglichen 
+              Körperregion durchgeführt werden. Moderne Lasergeräte wie unser 4-Wellenlängen-System ermöglichen 
               eine sichere und effektive Behandlung selbst bei empfindlicher Haut oder gebräunter Hauttypen.
             </p>
 
@@ -379,7 +379,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                 <strong>Schmerzempfinden:</strong> Leicht unangenehm wie kurzer Stich, keine Betäubung notwendig
               </p>
               <p className="text-white/70 leading-relaxed">
-                Die integrierte Kontaktkühlung sorgt für maximalen Komfort während der Behandlung.
+                Die integrierte Kontaktkühlung bis −36 °C sorgt für maximalen Komfort während der Behandlung.
               </p>
             </div>
 
@@ -436,13 +436,13 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <span className="gradient-text">Unsere Laser-Technologie</span>
             </h2>
             <p className="text-white/60 max-w-2xl mx-auto">
-              Modernste 3-Wellenlängen-Diodenlaser Technologie für optimale Ergebnisse bei allen Haut- und Haartypen
+              Modernste 4-Wellenlängen-Diodenlaser Technologie für optimale Ergebnisse bei allen Haut- und Haartypen
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-white/5 backdrop-blur-lg rounded-2xl p-8 border border-white/10">
-              <h3 className="text-2xl font-bold text-white mb-6">Medizinisches 3-Wellenlängen-Diodenlaser System</h3>
+              <h3 className="text-2xl font-bold text-white mb-6">Medizinisches 4-Wellenlängen-Diodenlaser System</h3>
               
               <div className="mb-6">
                 <div className="flex items-center gap-2 mb-4">
@@ -450,8 +450,9 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                   <span className="text-green-400 font-semibold">Medizinproduktklasse IIa • CE-zertifiziert</span>
                 </div>
                 <p className="text-white/70">
-                  Unser fortschrittliches Laser-System kombiniert drei bewährte Wellenlängen in einem Gerät – 
-                  entwickelt von führenden Herstellern der medizinischen Lasertechnologie.
+                  Unser fortschrittliches Laser-System kombiniert vier bewährte Wellenlängen in einem Gerät – 
+                  entwickelt von führenden Herstellern der medizinischen Lasertechnologie. Die KI-Hauterkennung
+                  erkennt Haut- und Haartyp und passt die Laser-Parameter in Echtzeit an.
                 </p>
               </div>
               
@@ -463,11 +464,16 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                 </div>
                 
                 <div className="border-l-4 border-purple-500 pl-4">
-                  <h4 className="font-bold text-purple-400">810nm Dioden-Wellenlänge</h4>
+                  <h4 className="font-bold text-purple-400">808nm Dioden-Wellenlänge</h4>
                   <p className="text-white/70">Der Goldstandard für alle Hauttypen. Tiefe Penetration für dauerhafte Ergebnisse 
                   bei maximaler Sicherheit.</p>
                 </div>
-                
+
+                <div className="border-l-4 border-fuchsia-500 pl-4">
+                  <h4 className="font-bold text-fuchsia-400">940nm Dioden-Wellenlänge</h4>
+                  <p className="text-white/70">Zusätzliche Stufe zwischen 808nm und 1064nm.</p>
+                </div>
+
                 <div className="border-l-4 border-angel-500 pl-4">
                   <h4 className="font-bold text-angel-400">1064nm Nd:YAG-Wellenlänge</h4>
                   <p className="text-white/70">Perfekt für dunklere Hauttypen und tief sitzende Haarfollikel – 
@@ -482,23 +488,23 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <div className="space-y-4">
                 <div className="flex justify-between items-center py-3 border-b border-white/10">
                   <span className="text-white/70">Wellenlängen</span>
-                  <span className="text-white font-semibold">755nm, 810nm, 1064nm</span>
+                  <span className="text-white font-semibold">755nm, 808nm, 940nm, 1064nm</span>
                 </div>
                 <div className="flex justify-between items-center py-3 border-b border-white/10">
                   <span className="text-white/70">Hauttypen</span>
-                  <span className="text-white font-semibold">I - VI (alle Typen)</span>
+                  <span className="text-white font-semibold">Fitzpatrick I - VI (alle Typen)</span>
                 </div>
                 <div className="flex justify-between items-center py-3 border-b border-white/10">
                   <span className="text-white/70">Kühlung</span>
-                  <span className="text-white font-semibold">Saphir-Applikator Kontaktkühlung</span>
+                  <span className="text-white font-semibold">Kontaktkühlung bis −36 °C</span>
                 </div>
                 <div className="flex justify-between items-center py-3 border-b border-white/10">
-                  <span className="text-white/70">Spotgrößen</span>
-                  <span className="text-white font-semibold">12mm x 12mm und 23mm x 38mm</span>
+                  <span className="text-white/70">Gerät</span>
+                  <span className="text-white font-semibold">Alix BlueIce Smart KI</span>
                 </div>
                 <div className="flex justify-between items-center py-3 border-b border-white/10">
-                  <span className="text-white/70">Maximale Frequenz</span>
-                  <span className="text-white font-semibold">3 Hz im gliding mode</span>
+                  <span className="text-white/70">KI-Hauterkennung</span>
+                  <span className="text-white font-semibold">Haut- und Haartyp, Anpassung in Echtzeit</span>
                 </div>
                 <div className="flex justify-between items-center py-3 border-b border-white/10">
                   <span className="text-white/70">Impulsoptionen</span>

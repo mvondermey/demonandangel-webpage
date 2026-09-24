@@ -98,25 +98,29 @@ export default function GebraeunteHautSeite() {
       <section className="py-16">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
-            <h2 className="section-heading">Unsere 3-Wellenlängen-Technologie</h2>
+            <h2 className="section-heading">Unsere 4-Wellenlängen-Technologie</h2>
           </div>
           
           <div className="card bg-gradient-to-br from-demon-600/10 to-angel-600/10">
             <div className="space-y-6 text-white/80">
               <p className="text-lg">
-                Unsere moderne <strong className="text-white">3-Wellenlängen-Diodenlaser-Technologie</strong> ist 
+                Unsere moderne <strong className="text-white">4-Wellenlängen-Diodenlaser-Technologie</strong> ist 
                 besonders sicher und kann verschiedene Hauttypen behandeln – aber auch wir halten uns 
                 an die Sicherheitsrichtlinien.
               </p>
               
-              <div className="grid md:grid-cols-3 gap-4 pt-6">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6">
                 <div className="text-center">
                   <div className="text-3xl font-bold text-demon-400 mb-2">755nm</div>
                   <p className="text-sm">Alexandrit - für helle Haut</p>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-purple-400 mb-2">810nm</div>
+                  <div className="text-3xl font-bold text-purple-400 mb-2">808nm</div>
                   <p className="text-sm">Diode - für mittlere Hauttypen</p>
+                </div>
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-fuchsia-400 mb-2">940nm</div>
+                  <p className="text-sm">Diode - Stufe zwischen 808nm und 1064nm</p>
                 </div>
                 <div className="text-center">
                   <div className="text-3xl font-bold text-angel-400 mb-2">1064nm</div>
@@ -383,7 +387,7 @@ export default function GebraeunteHautSeite() {
               },
               {
                 q: "Funktioniert die Behandlung auch bei dunkler Haut?",
-                a: "Ja! Unsere 3-Wellenlängen-Technologie ist für alle Hauttypen geeignet. Bei dunkler Haut sind die Wartezeiten oft kürzer, da die Haut natürlichen Schutz hat."
+                a: "Ja! Unsere 4-Wellenlängen-Technologie ist für alle Hauttypen (Fitzpatrick I–VI) geeignet, die KI-Hauterkennung passt die Laser-Parameter in Echtzeit an Haut- und Haartyp an. Bei dunkler Haut sind die Wartezeiten oft kürzer, da die Haut natürlichen Schutz hat."
               },
               {
                 q: "Kann ich meine normale Bräune durch Laser entfernen?",

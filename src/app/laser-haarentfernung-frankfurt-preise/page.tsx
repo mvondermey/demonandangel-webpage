@@ -292,7 +292,7 @@ export default function PreiseSeite() {
             <div className="pt-6 mt-6 border-t border-white/10 text-white/60">
               <p>
                 Behandelt wird ausschließlich von NiSV-zertifiziertem Fachpersonal, mit
-                3-Wellenlängen-Diodenlaser. Vor Ihrer ersten Behandlung erhalten Sie die
+                4-Wellenlängen-Diodenlaser. Vor Ihrer ersten Behandlung erhalten Sie die
                 gesetzlich vorgeschriebene Aufklärung.
               </p>
             </div>

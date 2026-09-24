@@ -13,7 +13,7 @@ const WA_TEXT = WA_TEXTE['/']
 export const metadata: Metadata = createPageMetadata({
   pathname: '/',
   title: `Laser Haarentfernung Frankfurt ab ${PREIS.oberlippe}€ | Schmerzfrei & Dauerhaft ✓`,
-  description: `Laser Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ Schmerzfrei mit 3-Wellenlängen-Diodenlaser. NiSV-zertifiziert, für alle Hauttypen. Ganzkörper nur ${PREIS.ganzkoerper}€. ☎ Jetzt Termin: 015238228127`,
+  description: `Laser Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ Schmerzfrei mit 4-Wellenlängen-Diodenlaser. NiSV-zertifiziert, für alle Hauttypen. Ganzkörper nur ${PREIS.ganzkoerper}€. ☎ Jetzt Termin: 015238228127`,
 })
 
 const vorteile = [
@@ -25,7 +25,7 @@ const vorteile = [
   {
     icon: Shield,
     title: 'Sicher auch bei gebräunter Haut',
-    description: 'Sicher auch bei gebräunter Haut durch unsere 3-Wellenlängen-Technologie.',
+    description: 'Sicher auch bei gebräunter Haut durch unsere 4-Wellenlängen-Technologie.',
   },
   {
     icon: Clock,
@@ -123,7 +123,7 @@ export default function Home() {
             {[
               { value: '4', label: 'Behandlungen' },
               { value: 'Schonend', label: 'Mit Kühlung' },
-              { value: '3', label: 'Wellenlängen' },
+              { value: '4', label: 'Wellenlängen' },
               { value: '5★', label: 'Bewertungen' },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
@@ -143,7 +143,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <h2 className="section-heading">Unsere Preise – alle Zonen im Überblick</h2>
             <p className="text-white/60 max-w-3xl mx-auto">
-              Wir behandeln nahezu alle Körperregionen mit unserem modernsten 3-Wellenlängen-Diodenlaser. 
+              Wir behandeln nahezu alle Körperregionen mit unserem modernsten 4-Wellenlängen-Diodenlaser. 
               Ob Gesicht, Körper oder Intimbereich – für jede Zone haben wir die optimale Lösung.
             </p>
           </div>
@@ -243,11 +243,12 @@ export default function Home() {
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="section-heading">3-Wellenlängen-Diodenlaser Technologie</h2>
+            <h2 className="section-heading">4-Wellenlängen-Diodenlaser Technologie</h2>
             <p className="text-white/60 max-w-3xl mx-auto">
-              Unser innovativer Diodenlaser 3 in 1 kombiniert drei wirksame Laser-Wellenlängen 
-              (Alexandrit 755nm, Diode 810nm, Yag 1064nm), die alle Bereiche der Haarwurzel 
-              in verschiedenen Tiefen der Haut ansprechen.
+              Unser innovativer 4-Wellenlängen-Diodenlaser kombiniert vier wirksame Laser-Wellenlängen 
+              (Alexandrit 755nm, Diode 808nm und 940nm, Yag 1064nm), die alle Bereiche der Haarwurzel
+              in verschiedenen Tiefen der Haut ansprechen. Die KI-Hauterkennung erkennt Ihren Haut- und
+              Haartyp und passt die Laser-Parameter in Echtzeit an.
             </p>
           </div>
           
@@ -259,9 +260,14 @@ export default function Home() {
                 <p className="text-white/60">Ideal für helles und dünnes Haar</p>
               </div>
               <div className="card text-center">
-                <div className="text-4xl font-bold text-purple-400 mb-2">810nm</div>
+                <div className="text-4xl font-bold text-purple-400 mb-2">808nm</div>
                 <h3 className="text-xl font-semibold text-white mb-2">Diodenlaser</h3>
                 <p className="text-white/60">Klassische Lösung für mittlere Haarstärken</p>
+              </div>
+              <div className="card text-center">
+                <div className="text-4xl font-bold text-fuchsia-500 mb-2">940nm</div>
+                <h3 className="text-xl font-semibold text-white mb-2">Diodenlaser</h3>
+                <p className="text-white/60">Zusätzliche Stufe zwischen 808nm und 1064nm</p>
               </div>
               <div className="card text-center">
                 <div className="text-4xl font-bold text-angel-400 mb-2">1064nm</div>
@@ -272,7 +278,7 @@ export default function Home() {
             <div className="relative">
               <img 
                 src="/images/laser-epilation.jpg" 
-                alt="3-Wellenlängen-Diodenlaser Technologie bei Demon (And) Angel Frankfurt"
+                alt="4-Wellenlängen-Diodenlaser Technologie bei Demon (And) Angel Frankfurt"
                 className="w-full h-96 object-cover rounded-2xl shadow-2xl"
                 loading="lazy"
               />
@@ -698,7 +704,7 @@ export default function Home() {
             <div className="card">
               <h3 className="text-lg font-semibold text-white mb-3">Ist die Laser-Haarentfernung wirklich schmerzfrei?</h3>
               <p className="text-white/70 leading-relaxed">
-                Ja! Unsere moderne 3-Wellenlängen-Technologie mit integrierter Saphir-Kontaktkühlung macht die Behandlung 
+                Ja! Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung 
                 nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder angenehme Wärme. 
                 Eine Betäubung ist nicht notwendig.
               </p>
@@ -717,9 +723,10 @@ export default function Home() {
             <div className="card">
               <h3 className="text-lg font-semibold text-white mb-3">Funktioniert die Behandlung auch bei dunkler Haut?</h3>
               <p className="text-white/70 leading-relaxed">
-                Absolut! Unser 3-Wellenlängen-Diodenlaser mit 755nm, 810nm und 1064nm Wellenlängen ist für alle 
-                Hauttypen (I-VI) geeignet. Die 1064nm Nd:YAG-Wellenlänge wurde speziell für dunklere Hauttypen 
-                entwickelt und arbeitet besonders sicher und effektiv.
+                Absolut! Unser 4-Wellenlängen-Diodenlaser mit 755nm, 808nm, 940nm und 1064nm Wellenlängen ist für alle 
+                Hauttypen (Fitzpatrick I-VI) geeignet. Die 1064nm Nd:YAG-Wellenlänge wurde speziell für dunklere Hauttypen
+                entwickelt und arbeitet besonders sicher und effektiv. Zusätzlich erkennt die KI-Hauterkennung
+                Ihren Haut- und Haartyp und passt die Laser-Parameter in Echtzeit an.
               </p>
             </div>
 
@@ -843,7 +850,7 @@ export default function Home() {
             <div className="relative aspect-video overflow-hidden rounded-xl">
               <img 
                 src="/images/laser-epilation.jpg" 
-                alt="Moderster 3-Wellenlängen-Diodenlaser - Hochauflösende Technologie"
+                alt="Moderster 4-Wellenlängen-Diodenlaser - Hochauflösende Technologie"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                 loading="lazy"
               />
