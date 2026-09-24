@@ -137,6 +137,67 @@ export default function Home() {
 
       <div className="homepage-light">
 
+      {/* Preise – direkt unter dem Hero (CEO 24.09.2026, Weg 1) */}
+      <section className="py-24 bg-white/5">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="section-heading">Unsere Preise – alle Zonen im Überblick</h2>
+            <p className="text-white/60 max-w-3xl mx-auto">
+              Wir behandeln nahezu alle Körperregionen mit unserem modernsten 3-Wellenlängen-Diodenlaser. 
+              Ob Gesicht, Körper oder Intimbereich – für jede Zone haben wir die optimale Lösung.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
+            <div className="card">
+              <h3 className="text-xl font-semibold text-white mb-4">Gesicht & Hals</h3>
+              <ul className="space-y-2 text-white/70">
+                <li>• Oberlippe – {PREIS.oberlippe}€</li>
+                <li>• Kinn – {PREIS.kinnOderKiefer}€</li>
+                <li>• Wangen – {PREIS.wangen}€</li>
+                <li>• Hals – {PREIS.hals}€</li>
+                <li>• Gesicht komplett – {PREIS.gesichtKomplett}€</li>
+                <li>• Seitenbart (Männer)</li>
+              </ul>
+            </div>
+
+            <div className="card">
+              <h3 className="text-xl font-semibold text-white mb-4">Körper & Extremitäten</h3>
+              <ul className="space-y-2 text-white/70">
+                <li>• Achseln – {PREIS.achseln}€</li>
+                <li>• Arme (Ober/Unter) – je {PREIS.oberarme}€</li>
+                <li>• Beine (Ober/Unter) – je {PREIS.unterschenkel}€</li>
+                <li>• Rücken (Ober/Unter) – je {PREIS.obererRuecken}€</li>
+                <li>• Brust – {PREIS.brust}€</li>
+                <li>• Ganzkörper – {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€)</li>
+              </ul>
+            </div>
+
+            <div className="card">
+              <h3 className="text-xl font-semibold text-white mb-4">Intimbereich</h3>
+              <ul className="space-y-2 text-white/70">
+                <li>• Bikini – {PREIS.bikini}€</li>
+                <li>• Intimzone – {PREIS.intimzone}€</li>
+                <li>• Po-Falte – {PREIS.poFalte}€</li>
+                <li>• Gesäß – {PREIS.gesaess}€</li>
+                <li>• Diskret & professionell</li>
+                <li>• Behandlerin oder Behandler, passend zu Ihnen</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="text-center">
+            <p className="text-white/60 mb-4">
+              Alle Preise pro Behandlung — Sie zahlen nach jedem Termin. Keine Pakete, keine Vorkasse, keine Bindung.
+            </p>
+            <Link href="/preise" className="btn-primary inline-flex items-center gap-2">
+              <ArrowRight className="h-5 w-5" />
+              Vollständige Preisliste ansehen
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Professionelle Laser-Haarentfernung Einführung */}
       <section className="py-24 bg-white/5">
         <div className="max-w-4xl mx-auto px-6">
@@ -340,67 +401,6 @@ export default function Home() {
             <Link href="/wohlfuehlen" className="btn-primary inline-flex items-center gap-2">
               Mehr über unser Wohlfühl-Konzept
               <ArrowRight className="h-5 w-5" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Detaillierte Behandlungsbereiche */}
-      <section className="py-24 bg-white/5">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="section-heading">Alle Behandlungsbereiche im Überblick</h2>
-            <p className="text-white/60 max-w-3xl mx-auto">
-              Wir behandeln nahezu alle Körperregionen mit unserem modernsten 3-Wellenlängen-Diodenlaser. 
-              Ob Gesicht, Körper oder Intimbereich – für jede Zone haben wir die optimale Lösung.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 mb-12">
-            <div className="card">
-              <h3 className="text-xl font-semibold text-white mb-4">Gesicht & Hals</h3>
-              <ul className="space-y-2 text-white/70">
-                <li>• Oberlippe – {PREIS.oberlippe}€</li>
-                <li>• Kinn – {PREIS.kinnOderKiefer}€</li>
-                <li>• Wangen – {PREIS.wangen}€</li>
-                <li>• Hals – {PREIS.hals}€</li>
-                <li>• Gesicht komplett – {PREIS.gesichtKomplett}€</li>
-                <li>• Seitenbart (Männer)</li>
-              </ul>
-            </div>
-
-            <div className="card">
-              <h3 className="text-xl font-semibold text-white mb-4">Körper & Extremitäten</h3>
-              <ul className="space-y-2 text-white/70">
-                <li>• Achseln – {PREIS.achseln}€</li>
-                <li>• Arme (Ober/Unter) – je {PREIS.oberarme}€</li>
-                <li>• Beine (Ober/Unter) – je {PREIS.unterschenkel}€</li>
-                <li>• Rücken (Ober/Unter) – je {PREIS.obererRuecken}€</li>
-                <li>• Brust – {PREIS.brust}€</li>
-                <li>• Ganzkörper – {PREIS.ganzkoerper}€ (statt {PREIS.ganzkoerperAlt}€)</li>
-              </ul>
-            </div>
-
-            <div className="card">
-              <h3 className="text-xl font-semibold text-white mb-4">Intimbereich</h3>
-              <ul className="space-y-2 text-white/70">
-                <li>• Bikini – {PREIS.bikini}€</li>
-                <li>• Intimzone – {PREIS.intimzone}€</li>
-                <li>• Po-Falte – {PREIS.poFalte}€</li>
-                <li>• Gesäß – {PREIS.gesaess}€</li>
-                <li>• Diskret & professionell</li>
-                <li>• Behandlerin oder Behandler, passend zu Ihnen</li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="text-center">
-            <p className="text-white/60 mb-4">
-              Alle Preise pro Behandlung — Sie zahlen nach jedem Termin. Keine Pakete, keine Vorkasse, keine Bindung.
-            </p>
-            <Link href="/preise" className="btn-primary inline-flex items-center gap-2">
-              <ArrowRight className="h-5 w-5" />
-              Vollständige Preisliste ansehen
             </Link>
           </div>
         </div>
