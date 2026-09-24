@@ -1,11 +1,22 @@
 {
   "source": "business-profile",
-  "fetchedAt": "2026-09-17T18:43:00Z",
+  "fetchedAt": "2026-09-24T06:08:00Z",
   "placeId": "ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "rating": 5.0,
-  "userRatingCount": 26,
+  "userRatingCount": 28,
   "googleMapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "reviews": [
+    {
+      "id": "bp-johanna-gutjahr",
+      "rating": 5,
+      "text": "Ich bin wirklich sehr zufrieden mit der Laser-Haarentfernung! Von der ersten Beratung bis zu den bisherigen Behandlungen habe ich mich rundum wohl und gut aufgehoben gefühlt. Alles wurde verständlich erklärt und die Behandlung selbst ist sehr professionell. Schon nach wenigen Behandlungen konnte ich einen deutlichen Unterschied feststellen – die Haare sind viel weniger geworden. Das Ergebnis hat mich wirklich überzeugt! Auch die freundliche und herzliche Atmosphäre möchte ich hervorheben. Ich kann die Behandlung absolut weiterempfehlen und freue mich schon auf das endgültige Ergebnis. 😊",
+      "publishTime": "2026-09-23T06:10:00Z",
+      "relativeTime": "vor wenigen Tagen",
+      "authorName": "Johanna Gutjahr",
+      "authorPhotoUri": "",
+      "authorUri": "",
+      "reviewUri": ""
+    },
     {
       "id": "bp-nora-amel",
       "rating": 5,
