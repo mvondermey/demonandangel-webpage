@@ -79,6 +79,22 @@ export default function TechnologiePage() {
             <p className="text-xl text-white/70 mb-8">
               Unser Gerät, der Alix BlueIce Smart KI, arbeitet mit einer KI-Hauterkennung (KI Smart Scanner 2.0): Sie erkennt Ihren Haut- und Haartyp und passt die Laser-Parameter in Echtzeit an. Dazu kommt eine Kontaktkühlung bis −36 °C. Das Gerät ist für die Hauttypen Fitzpatrick I–VI geeignet.
             </p>
+            <figure className="mb-8 mx-auto max-w-sm">
+              <picture>
+                <source srcSet="/images/alix-blueice-studio.webp" type="image/webp" />
+                <img
+                  src="/images/alix-blueice-studio.jpg"
+                  alt="Der Alix BlueIce Smart KI Diodenlaser in unserem Studio in der Europa-Allee, Frankfurt"
+                  width={720}
+                  height={1280}
+                  loading="lazy"
+                  className="w-full h-auto rounded-2xl"
+                />
+              </picture>
+              <figcaption className="mt-3 text-center text-sm text-white/50">
+                Unser Alix BlueIce Smart KI – seit September 2026 im Studio.
+              </figcaption>
+            </figure>
             <p className="text-xl text-white/70 mb-8">
               Mit der Kombination aus Alexandrit, Dioden- und Yag-Laser können nun selbst hellere oder dünnere Haare, die bisher nur schwer oder gar nicht zu entfernen waren, erfolgreich behandelt werden.
             </p>
