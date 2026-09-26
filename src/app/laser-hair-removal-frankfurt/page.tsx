@@ -35,7 +35,7 @@ const BERATUNG_NUR = 25 // Nur-Beratung in Euro, wie auf /preise
 export const metadata: Metadata = createPageMetadata({
   pathname: PATH,
   title: `Laser Hair Removal Frankfurt | From ${MIN_PREIS} € | English-speaking studio`,
-  description: `Permanent laser hair removal in Frankfurt's Europaviertel. 3-wavelength diode laser for all skin types, NiSV-certified, open daily 9 am – 10 pm. Single zones from ${MIN_PREIS} €, full body ${PREIS.ganzkoerper} €. Book via WhatsApp – we reply in English.`,
+  description: `Permanent laser hair removal in Frankfurt's Europaviertel. 4-wavelength diode laser for all skin types, NiSV-certified, open daily 9 am – 10 pm. Single zones from ${MIN_PREIS} €, full body ${PREIS.ganzkoerper} €. Book via WhatsApp – we reply in English.`,
   keywords: ['laser hair removal frankfurt', 'hair removal frankfurt', 'permanent hair removal frankfurt', 'laser hair removal near me', 'laser hair removal frankfurt english', 'diode laser frankfurt'],
   locale: 'en_GB',
   languages: { de: '/dauerhafte-haarentfernung-frankfurt', en: PATH },
@@ -112,7 +112,7 @@ export default function LaserHairRemovalFrankfurtPage() {
       <MarketingHero
         eyebrow="English-speaking studio in Frankfurt's Europaviertel"
         title="Laser Hair Removal in Frankfurt"
-        description={`Permanent hair removal with a 3-wavelength diode laser – for all skin types, run by a NiSV-certified team. Single zones from ${MIN_PREIS} €, full body ${PREIS.ganzkoerper} € instead of ${PREIS.ganzkoerperAlt} €. Open every day until 10 pm. Write to us in English.`}
+        description={`Permanent hair removal with a 4-wavelength diode laser – for all skin types, run by a NiSV-certified team. Single zones from ${MIN_PREIS} €, full body ${PREIS.ganzkoerper} € instead of ${PREIS.ganzkoerperAlt} €. Open every day until 10 pm. Write to us in English.`}
         highlights={['We reply in English', 'All skin types – 755 / 808 / 940 / 1064 nm', 'Open daily 9 am – 10 pm', `${GOOGLE_RATING.toFixed(1)} ★ on Google (${GOOGLE_REVIEW_COUNT} reviews)`]}
         primaryAction={{ label: 'Book via WhatsApp', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Call us', href: TEL_HREF, kind: 'phone' }}
