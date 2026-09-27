@@ -77,7 +77,7 @@ export default function TechnologiePage() {
               Unsere innovative Technologie (Haarentfernungstechnologie) kombiniert vier wirksame Laser-Wellenlängen, die alle Bereiche der Haarwurzel in den verschiedenen Tiefen der Haut ansprechen.
             </p>
             <p className="text-xl text-white/70 mb-8">
-              Unser Gerät, der Alix BlueIce Smart KI, arbeitet mit einer KI-Hauterkennung (KI Smart Scanner 2.0): Sie erkennt Ihren Haut- und Haartyp und passt die Laser-Parameter in Echtzeit an. Dazu kommt eine Kontaktkühlung bis −36 °C. Das Gerät ist für die Hauttypen Fitzpatrick I–VI geeignet.
+              Unser Gerät, der Alix BlueIce Smart KI, arbeitet mit einer KI-Hauterkennung (KI Smart Scanner 2.0): Sie erkennt Ihren Haut- und Haartyp und passt die Laser-Parameter in Echtzeit an. Dazu kommt eine Kontaktkühlung bis −36 °C – Ultraschallgel ist dabei nicht mehr nötig. Das Gerät ist für die Hauttypen Fitzpatrick I–VI geeignet.
             </p>
             <figure className="mb-8 mx-auto max-w-sm">
               <picture>

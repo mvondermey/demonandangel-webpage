@@ -25,7 +25,7 @@ const faqSchema = {
       name: 'Ist die Behandlung schmerzhaft?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme.'
+        text: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme. Ultraschallgel ist mit dem neuen Gerät nicht mehr nötig.'
       }
     },
     {
@@ -84,7 +84,7 @@ const faqCategories = [
       },
       {
         question: 'Ist die Behandlung schmerzhaft?',
-        answer: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme.',
+        answer: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme. Ultraschallgel ist mit dem neuen Gerät nicht mehr nötig.',
       },
       {
         question: 'Wie viele Behandlungen sind notwendig?',
