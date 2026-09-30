@@ -54,10 +54,10 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
-      name: 'Gibt es ein kostenloses Beratungsgespräch?',
+      name: 'Kostet die Erstberatung etwas?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ja! Das persönliche Beratungsgespräch ist kostenlos und als Teil Ihrer ersten Behandlung enthalten. Wir analysieren Ihren Hauttyp, besprechen Ihre Ziele und erstellen einen maßgeschneiderten Behandlungsplan für optimale Ergebnisse.'
+        text: 'Die Beratung vor Ihrer ersten Behandlung ist kostenlos und im Behandlungspreis enthalten. Ein reiner Beratungstermin ohne anschließende Behandlung kostet 25 € — dieser Betrag wird bei der ersten Behandlung vollständig angerechnet. Wir analysieren Ihren Hauttyp, besprechen Ihre Ziele und erstellen einen maßgeschneiderten Behandlungsplan für optimale Ergebnisse.'
       }
     }
   ]
@@ -104,8 +104,8 @@ const faqCategories = [
         answer: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten.',
       },
       {
-        question: 'Gibt es ein kostenloses Beratungsgespräch?',
-        answer: 'Ja! Das persönliche Beratungsgespräch ist kostenlos und als Teil Ihrer ersten Behandlung enthalten. Wir analysieren Ihren Hauttyp, besprechen Ihre Ziele und erstellen einen maßgeschneiderten Behandlungsplan für optimale Ergebnisse.',
+        question: 'Kostet die Erstberatung etwas?',
+        answer: 'Die Beratung vor Ihrer ersten Behandlung ist kostenlos und im Behandlungspreis enthalten. Ein reiner Beratungstermin ohne anschließende Behandlung kostet 25 € — dieser Betrag wird bei der ersten Behandlung vollständig angerechnet. Wir analysieren Ihren Hauttyp, besprechen Ihre Ziele und erstellen einen maßgeschneiderten Behandlungsplan für optimale Ergebnisse.',
       },
     ],
   },
@@ -170,7 +170,7 @@ export default function FAQPage() {
         eyebrow="Antworten vor dem ersten Termin"
         title="FAQ zur Laser Haarentfernung"
         description="Hier finden Sie die wichtigsten Antworten zu Behandlung, Vorbereitung, Preisen, Hauttypen und Nachsorge bei Demon (And) Angel in Frankfurt."
-        highlights={['Kostenlose Erstberatung', 'Fragen zu Preisen', 'Antworten zur Nachsorge']}
+        highlights={['Erstberatung inklusive', 'Fragen zu Preisen', 'Antworten zur Nachsorge']}
         primaryAction={{ label: 'WhatsApp schreiben', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Kontakt aufnehmen', href: '/kontakt' }}
         supportingLinks={[

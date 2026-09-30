@@ -197,7 +197,7 @@ export default function GesichtPage() {
           
           <div className="grid md:grid-cols-4 gap-6">
             {[
-              { step: '1', title: 'Beratung', desc: 'Kostenlose Analyse Ihres Hauttyps' },
+              { step: '1', title: 'Beratung', desc: 'Analyse Ihres Hauttyps, inklusive' },
               { step: '2', title: 'Vorbereitung', desc: 'Rasieren 1-2 Tage vorher' },
               { step: '3', title: 'Behandlung', desc: 'Schmerzfreie Laseranwendung' },
               { step: '4', title: 'Ergebnis', desc: 'Haare fallen nach 1-3 Wochen aus' },
@@ -253,8 +253,8 @@ export default function GesichtPage() {
 
       <PageCTA
         title="Bereit für ein haarfreies Gesicht?"
-        description="Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin und erfahren Sie, welche Gesichtszone für Sie sinnvoll und hautschonend behandelbar ist."
-        primaryAction={{ label: 'Kostenlos beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        description="Schreiben Sie uns per WhatsApp und erfahren Sie, welche Gesichtszone für Sie sinnvoll und hautschonend behandelbar ist."
+        primaryAction={{ label: 'Per WhatsApp beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Alle Preise ansehen', href: '/preise' }]}
       />

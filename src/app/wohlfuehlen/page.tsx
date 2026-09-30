@@ -116,7 +116,7 @@ export default function WohlfuehlenPage() {
               In einer angenehmen Studioatmosphäre verbinden wir hochmoderne Technik mit kompetenter Behandlung zu fabelhaften Preisen. Die neueste Laser-Generation (Alexandrit-Laser, Diodenlaser Haarentfernung) sichert beste Ergebnisse für eine permanente Haarentfernung und ein angenehmes Behandlungserlebnis um Haare mit Laser zu entfernen.
             </p>
             <p className="text-xl text-white/70 mb-8">
-              Schreiben Sie uns einfach per WhatsApp an <span className="text-purple-400 font-bold">015238228127</span> — wir antworten persönlich und beraten Sie kostenlos.
+              Schreiben Sie uns einfach per WhatsApp an <span className="text-purple-400 font-bold">015238228127</span> — wir antworten persönlich.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href={waHref(WA_TEXT)} className="btn-primary inline-flex items-center gap-2">
@@ -202,7 +202,7 @@ export default function WohlfuehlenPage() {
       <PageCTA
         title="Bereit für ein unbeschwertes Körpergefühl?"
         description="Lassen Sie sich beraten, welche Zonen Ihnen im Alltag wirklich Entlastung bringen – Behandlerin oder Behandler, so, wie es zu Ihnen passt."
-        primaryAction={{ label: 'Kostenlos beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        primaryAction={{ label: 'Per WhatsApp beraten lassen', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
       />

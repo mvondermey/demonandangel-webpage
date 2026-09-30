@@ -20,7 +20,7 @@ const SITZUNGEN_MAX = 6
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-frankfurt-preise',
   title: `Was kostet Laser Haarentfernung in Frankfurt? Preise ab ${MIN_PREIS} €`,
-  description: `Was kostet Laser Haarentfernung in Frankfurt? Einzelsitzung ab ${MIN_PREIS} €, Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €, Erstberatung kostenlos. Alle Preise pro Behandlung, keine versteckten Kosten.`,
+  description: `Was kostet Laser Haarentfernung in Frankfurt? Einzelsitzung ab ${MIN_PREIS} €, Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €, Erstberatung inklusive. Alle Preise pro Behandlung, keine versteckten Kosten.`,
   keywords: [
     'laser haarentfernung frankfurt preise',
     'laser haarentfernung kosten',
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: 'Wie viele Sitzungen brauche ich?',
-    a: `In der Regel ${SITZUNGEN_MIN} bis ${SITZUNGEN_MAX} Sitzungen im Abstand von 4–8 Wochen. Die genaue Zahl hängt von Haar- und Hauttyp ab. Was das für Ihre Zone bedeutet, rechnen wir in der kostenlosen Erstberatung offen mit Ihnen durch — bevor Sie sich entscheiden.`,
+    a: `In der Regel ${SITZUNGEN_MIN} bis ${SITZUNGEN_MAX} Sitzungen im Abstand von 4–8 Wochen. Die genaue Zahl hängt von Haar- und Hauttyp ab. Was das für Ihre Zone bedeutet, rechnen wir in der Erstberatung offen mit Ihnen durch — bevor Sie sich entscheiden.`,
   },
   {
     q: 'Kostet die Erstberatung etwas?',
@@ -114,7 +114,7 @@ export default function PreiseSeite() {
       <MarketingHero
         eyebrow="Preise ohne versteckte Kosten"
         title="Was kostet Laser Haarentfernung in Frankfurt?"
-        description={`Die kurze Antwort: Eine Einzelsitzung beginnt bei ${MIN_PREIS} €, der Ganzkörper liegt im Aktionsangebot bei ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €. Was für Ihre Zone sinnvoll ist und wie viele Sitzungen Sie brauchen, sagen wir Ihnen vorher — kostenlos und ehrlich.`}
+        description={`Die kurze Antwort: Eine Einzelsitzung beginnt bei ${MIN_PREIS} €, der Ganzkörper liegt im Aktionsangebot bei ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €. Was für Ihre Zone sinnvoll ist und wie viele Sitzungen Sie brauchen, sagen wir Ihnen vorher — offen und ehrlich.`}
         highlights={[
           `Einzelsitzung ab ${MIN_PREIS} €`,
           `Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €`,
@@ -166,7 +166,7 @@ export default function PreiseSeite() {
                 Alle Preise verstehen sich pro Behandlung und inklusive Mehrwertsteuer. Es gibt
                 keine Aufnahmegebühr, keine Mitgliedschaft und keine Vertragsbindung — Sie zahlen
                 Sitzung für Sitzung. Was das für Ihre Zone insgesamt bedeutet, rechnen wir in der
-                kostenlosen Erstberatung offen mit Ihnen durch.
+                Erstberatung offen mit Ihnen durch.
               </p>
             </div>
           </div>
@@ -261,7 +261,7 @@ export default function PreiseSeite() {
                 <h3 className="text-lg font-bold text-white mb-3">Vor der Behandlung</h3>
                 <ul className="space-y-2">
                   {[
-                    'Kostenlose Erstberatung',
+                    'Erstberatung inklusive',
                     'Hauttyp-Analyse',
                     'Individueller Behandlungsplan',
                   ].map((punkt) => (

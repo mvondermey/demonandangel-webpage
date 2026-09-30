@@ -293,7 +293,7 @@ export default function SitzungenSeite() {
 
       <PageCTA
         title="Individuelle Beratung für Ihren Behandlungsplan"
-        description="In einem kostenlosen Beratungsgespräch analysieren wir Haut, Haare und Zielzonen und planen realistische Abstände und Sitzungszahlen."
+        description="In der Erstberatung vor Ihrer ersten Behandlung analysieren wir Haut, Haare und Zielzonen und planen realistische Abstände und Sitzungszahlen."
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Kontakt aufnehmen', href: '/kontakt' }]}

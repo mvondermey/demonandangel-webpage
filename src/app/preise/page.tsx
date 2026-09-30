@@ -160,7 +160,7 @@ export default function PreisePage() {
 
       <PageCTA
         title="Bereit für Ihre erste Behandlung?"
-        description="Vereinbaren Sie jetzt Ihren kostenlosen Beratungstermin und erfahren Sie, welche Zonen für Sie sinnvoll sind und wie viele Sitzungen realistisch benötigt werden."
+        description="Schreiben Sie uns per WhatsApp und erfahren Sie, welche Zonen für Sie sinnvoll sind und wie viele Sitzungen realistisch benötigt werden."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Kontakt aufnehmen', href: '/kontakt' }]}

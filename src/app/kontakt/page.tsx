@@ -149,7 +149,7 @@ export default function KontaktPage() {
               </div>
 
               <div className="card bg-gradient-to-br from-demon-600/20 to-angel-600/20">
-                <h3 className="text-lg font-semibold text-white mb-2">Kostenlose Beratung</h3>
+                <h3 className="text-lg font-semibold text-white mb-2">Erstberatung inklusive</h3>
                 <p className="text-white/70 mb-4">
                   Mit Ihrer ersten Behandlung bieten wir Ihnen ein kostenloses 
                   Beratungsgespräch an. Wir beantworten alle Ihre Fragen und erstellen einen 

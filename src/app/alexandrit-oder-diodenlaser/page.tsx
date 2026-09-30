@@ -229,7 +229,7 @@ export default function AlexandritOderDiodenlaserSeite() {
               </p>
               <p className="text-white/70">
                 Was das konkret heißt, steht in der Tabelle darunter. Und wenn Sie unsicher sind, welcher Fall Sie sind:
-                Die Erstberatung ist kostenlos, dafür müssen Sie nichts buchen.
+                Schreiben Sie uns vorab per WhatsApp — die Einschätzung kostet nichts, und die Erstberatung ist bei Ihrer ersten Behandlung inklusive.
               </p>
             </div>
           </div>
@@ -460,7 +460,7 @@ export default function AlexandritOderDiodenlaserSeite() {
 
       <PageCTA
         title="Sagen Sie uns Ihren Hauttyp — wir sagen Ihnen, was realistisch ist"
-        description="Die Erstberatung ist kostenlos und unverbindlich. Sie bekommen eine ehrliche Einschätzung, welche Wellenlänge bei Ihnen sinnvoll ist und mit wie vielen Sitzungen Sie rechnen sollten."
+        description="Schreiben Sie uns per WhatsApp — die Erstberatung ist bei Ihrer ersten Behandlung inklusive. Sie bekommen eine ehrliche Einschätzung, welche Wellenlänge bei Ihnen sinnvoll ist und mit wie vielen Sitzungen Sie rechnen sollten."
         primaryAction={{ label: 'Beratung per WhatsApp', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[

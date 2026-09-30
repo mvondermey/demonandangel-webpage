@@ -429,9 +429,9 @@ export default function Home() {
                 <span className="text-2xl font-bold text-white">1</span>
               </div>
               <div className="flex-1">
-                <h3 className="text-xl font-semibold text-white mb-3">Kostenlose Erstberatung & Hautanalyse</h3>
+                <h3 className="text-xl font-semibold text-white mb-3">Erstberatung & Hautanalyse inklusive</h3>
                 <p className="text-white/70 leading-relaxed mb-3">
-                  In einem unverbindlichen Gespräch analysieren wir Ihren Haut- und Haartyp, besprechen Ihre 
+                  Vor Ihrer ersten Behandlung analysieren wir Ihren Haut- und Haartyp, besprechen Ihre 
                   Wünsche und Ziele. Wir erklären Ihnen den Ablauf, die erwarteten Ergebnisse und beantworten 
                   alle Ihre Fragen.
                 </p>
@@ -683,8 +683,8 @@ export default function Home() {
             </div>
             <div className="card">
               <Clock className="h-12 w-12 text-purple-400 mx-auto mb-4" />
-              <h3 className="font-semibold text-white mb-2">Kostenlose Beratung</h3>
-              <p className="text-white/60 text-sm">Unverbindliches Erstgespräch inkl. Hautanalyse</p>
+              <h3 className="font-semibold text-white mb-2">Erstberatung inklusive</h3>
+              <p className="text-white/60 text-sm">Erstgespräch inkl. Hautanalyse bei der ersten Behandlung</p>
             </div>
           </div>
         </div>
@@ -877,7 +877,7 @@ export default function Home() {
 
       <PageCTA
         title="Bereit für dauerhafte Haarentfernung?"
-        description="Schmerzfrei, effektiv und für alle Hauttypen geeignet. Starten Sie mit einer kostenlosen Beratung und klären Sie Preise, Zonen und realistische Sitzungszahlen direkt am Anfang."
+        description="Schmerzfrei, effektiv und für alle Hauttypen geeignet. Schreiben Sie uns per WhatsApp und klären Sie Preise, Zonen und realistische Sitzungszahlen direkt am Anfang."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

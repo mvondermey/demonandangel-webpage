@@ -76,6 +76,7 @@ export default function PreisePdfPage() {
             <li>• Für ein dauerhaftes Ergebnis sind in der Regel 4-6 Behandlungen erforderlich</li>
             <li>• Der Abstand zwischen den Behandlungen beträgt 4-8 Wochen</li>
             <li>• Die erste Behandlung beinhaltet ein kostenloses Beratungsgespräch</li>
+            <li>• Reiner Beratungstermin ohne Behandlung: 25 € — wird bei der ersten Behandlung vollständig angerechnet</li>
             <li>• Wir akzeptieren Barzahlung, EC-Karte und alle gängigen Kreditkarten</li>
             <li>• Individuelle Angebote für größere Behandlungszonen auf Anfrage</li>
             <li>• Keine Pakete, keine Vorkasse: Sie zahlen nach jeder Behandlung — die Preise sind bereits Aktionspreise</li>

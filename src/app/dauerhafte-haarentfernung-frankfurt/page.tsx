@@ -210,7 +210,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
         title="Dauerhafte Haarentfernung in Frankfurt"
         description="Professionelle Laser-Haarentfernung mit moderner 4-Wellenlängen-Diodenlaser-Technologie. Schonend, diskret und für Frauen und Männer geeignet."
         highlights={['NiSV-zertifiziert', `Ab ${PREIS.oberlippe} EUR`, 'Für alle Hauttypen']}
-        primaryAction={{ label: 'Kostenlose Beratung', href: waHref(WA_TEXT), kind: 'whatsapp' }}
+        primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Preise ansehen', href: '/preise' }}
         align="center"
       />
@@ -334,7 +334,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             <div className="bg-white/5 backdrop-blur-lg rounded-2xl p-6 border border-white/10">
               <h3 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
                 <Calendar className="h-6 w-6 text-purple-400" />
-                1. Kostenlose Erstberatung & Testbehandlung
+                1. Erstberatung & Testbehandlung
               </h3>
               <p className="text-white/70 leading-relaxed mb-3">
                 In Ihrer persönlichen Erstberatung führen wir eine detaillierte Hautanalyse durch und 
@@ -1064,7 +1064,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             </div>
             <p className="text-white/80 mb-4">
               Nur noch <strong className="text-white">3 Termine</strong> diese Woche verfügbar. 
-              Sichern Sie sich jetzt Ihren kostenlosen Beratungstermin!
+              Sichern Sie sich jetzt Ihren ersten Termin — Erstberatung inklusive!
             </p>
             <a 
               href={waHref(WA_TEXT)} 
@@ -1157,9 +1157,9 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             <div className="flex items-start gap-4">
               <CheckCircle className="h-8 w-8 text-green-400 flex-shrink-0" />
               <div>
-                <h3 className="text-lg font-bold text-white mb-2">Kostenlose Vorab-Beratung</h3>
+                <h3 className="text-lg font-bold text-white mb-2">Erstberatung inklusive</h3>
                 <p className="text-white/70">
-                  Unsicher, ob die Behandlung für Sie geeignet ist? In unserer kostenlosen Erstberatung 
+                  Unsicher, ob die Behandlung für Sie geeignet ist? In der Erstberatung vor Ihrer ersten Behandlung 
                   klären wir alle Fragen und prüfen, ob eine Laserbehandlung für Sie in Frage kommt.
                 </p>
               </div>
@@ -1201,7 +1201,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                 <li>• Barzahlung</li>
                 <li>• EC-Karte & Kreditkarte</li>
                 <li>• Zahlung nach jeder Behandlung — keine Vorkasse</li>
-                <li>• Kostenlose Erstberatung inklusive</li>
+                <li>• Erstberatung bei der ersten Behandlung inklusive</li>
               </ul>
             </div>
           </div>
@@ -1332,7 +1332,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
 
       <PageCTA
         title="Bereit für dauerhaft glatte Haut?"
-        description="Vereinbaren Sie jetzt Ihre kostenlose Beratung und erfahren Sie, welche Zonen sinnvoll sind, mit welchen Abständen Sie rechnen sollten und welche Preise realistisch sind."
+        description="Schreiben Sie uns per WhatsApp und erfahren Sie, welche Zonen sinnvoll sind, mit welchen Abständen Sie rechnen sollten und welche Preise realistisch sind."
         primaryAction={{ label: 'WhatsApp: 0152 38228127', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Kontaktformular', href: '/kontakt' }}
       />
