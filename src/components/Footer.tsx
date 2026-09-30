@@ -44,7 +44,7 @@ export default function Footer() {
         <div className="mb-12 grid gap-6 rounded-[2rem] border border-white/10 bg-white/5 p-8 lg:grid-cols-[1.6fr_1fr] lg:items-center">
           <div>
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.24em] text-white/50">
-              Erstberatung inklusive
+              Fragen vorab? Per WhatsApp kostenlos
             </p>
             <h2 className="text-3xl font-bold text-white">
               Lassen Sie sich ehrlich beraten, bevor Sie sich entscheiden.

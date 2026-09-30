@@ -87,7 +87,7 @@ export default function BewertungenPage() {
 
       <PageCTA
         title="Werden Sie unser nächster zufriedener Kunde"
-        description="Vereinbaren Sie jetzt Ihren ersten Termin — die Erstberatung ist inklusive — und prüfen Sie in Ruhe, welche Behandlung für Sie sinnvoll ist."
+        description="Schreiben Sie uns per WhatsApp und klären Sie in Ruhe, welche Behandlung für Sie sinnvoll ist – die Erstberatung ist bei der ersten Behandlung inklusive."
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

@@ -197,7 +197,7 @@ export default function GesichtPage() {
           
           <div className="grid md:grid-cols-4 gap-6">
             {[
-              { step: '1', title: 'Beratung', desc: 'Analyse Ihres Hauttyps, inklusive' },
+              { step: '1', title: 'Beratung', desc: 'Hauttyp-Analyse inklusive' },
               { step: '2', title: 'Vorbereitung', desc: 'Rasieren 1-2 Tage vorher' },
               { step: '3', title: 'Behandlung', desc: 'Schmerzfreie Laseranwendung' },
               { step: '4', title: 'Ergebnis', desc: 'Haare fallen nach 1-3 Wochen aus' },

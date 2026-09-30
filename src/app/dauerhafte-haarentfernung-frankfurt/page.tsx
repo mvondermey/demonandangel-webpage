@@ -1159,7 +1159,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <div>
                 <h3 className="text-lg font-bold text-white mb-2">Erstberatung inklusive</h3>
                 <p className="text-white/70">
-                  Unsicher, ob die Behandlung für Sie geeignet ist? In der Erstberatung vor Ihrer ersten Behandlung 
+                  Unsicher, ob die Behandlung für Sie geeignet ist? Schreiben Sie uns vorab per WhatsApp – die Einschätzung kostet nichts. In der Erstberatung vor Ihrer ersten Behandlung 
                   klären wir alle Fragen und prüfen, ob eine Laserbehandlung für Sie in Frage kommt.
                 </p>
               </div>

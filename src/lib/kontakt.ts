@@ -20,11 +20,11 @@ export const WA_KERN =
 export const WA_STANDARD = WA_KERN + '.'
 
 /** Vertrauenszeile unter WhatsApp-Hauptknöpfen. */
-export const WA_VERTRAUEN = 'Kostenlos & unverbindlich – wir antworten persönlich.'
+export const WA_VERTRAUEN = 'Ihre Frage per WhatsApp kostet nichts – wir antworten persönlich.'
 
 /** Dieselbe Zeile für die englische Testseite (Backlog 27.08.: englische
  *  Suchanfragen aus dem Europaviertel treffen auf eine rein deutsche Site). */
-export const WA_VERTRAUEN_EN = 'Free & non-binding – a real person replies.'
+export const WA_VERTRAUEN_EN = 'Messaging us is free – a real person replies.'
 
 /** Vorbefuellter WhatsApp-Text je Seite - EINE Quelle.
  *

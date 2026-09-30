@@ -460,7 +460,7 @@ export default function AlexandritOderDiodenlaserSeite() {
 
       <PageCTA
         title="Sagen Sie uns Ihren Hauttyp — wir sagen Ihnen, was realistisch ist"
-        description="Schreiben Sie uns per WhatsApp — die Erstberatung ist bei Ihrer ersten Behandlung inklusive. Sie bekommen eine ehrliche Einschätzung, welche Wellenlänge bei Ihnen sinnvoll ist und mit wie vielen Sitzungen Sie rechnen sollten."
+        description="Schreiben Sie uns per WhatsApp – die Einschätzung kostet nichts. Sie bekommen eine ehrliche Einschätzung, welche Wellenlänge bei Ihnen sinnvoll ist und mit wie vielen Sitzungen Sie rechnen sollten."
         primaryAction={{ label: 'Beratung per WhatsApp', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[

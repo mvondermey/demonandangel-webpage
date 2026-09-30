@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: 'Kostet die Erstberatung etwas?',
-    a: 'Die Beratung vor Ihrer ersten Behandlung ist kostenlos und im Behandlungspreis enthalten. Ein reiner Beratungstermin ohne anschließende Behandlung kostet 25 € — dieser Betrag wird bei der ersten Behandlung vollständig angerechnet.',
+    a: 'Die Beratung vor Ihrer ersten Behandlung ist im Behandlungspreis inklusive. Ein reiner Beratungstermin ohne anschließende Behandlung kostet 25 € — dieser Betrag wird bei der ersten Behandlung vollständig angerechnet.',
   },
   {
     q: 'Gibt es versteckte Zusatzkosten?',
