@@ -59,7 +59,8 @@ export interface PreisKategorie {
 export const kategorien: PreisKategorie[] = [
   {
     name: 'Ganzkörper',
-    beschreibung: 'Aktionsangebot.',
+    // CEO 30.09.: zahlenfreier Umfang-Satz (Lead-Frage 29.09.), Zonenzahl weiter nicht publiziert
+    beschreibung: 'Aktion: Sie stellen Ihre Zonen selbst zusammen – was genau dazugehört, klären wir in der Erstberatung oder per WhatsApp.',
     zonen: [
       { zone: 'Ganzkörper AKTION', preis: eur(PREIS.ganzkoerper), altPreis: eur(PREIS.ganzkoerperAlt) },
     ],
