@@ -334,16 +334,12 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             <div className="bg-white/5 backdrop-blur-lg rounded-2xl p-6 border border-white/10">
               <h3 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
                 <Calendar className="h-6 w-6 text-purple-400" />
-                1. Erstberatung & Testbehandlung
+                1. Erstberatung
               </h3>
-              <p className="text-white/70 leading-relaxed mb-3">
-                In Ihrer persönlichen Erstberatung führen wir eine detaillierte Hautanalyse durch und 
-                erstellen einen maßgeschneiderten Behandlungsplan. Wir klären alle Fragen zum Ablauf, 
-                Kosten und erwarteten Ergebnissen.
-              </p>
               <p className="text-white/70 leading-relaxed">
-                <strong>Optional:</strong> Kleine Testbehandlung zur Einschätzung der Verträglichkeit und 
-                Demonstration des Behandlungsgefühls.
+                In Ihrer persönlichen Erstberatung führen wir eine detaillierte Hautanalyse durch und
+                erstellen einen maßgeschneiderten Behandlungsplan. Wir klären alle Fragen zum Ablauf,
+                Kosten und erwarteten Ergebnissen.
               </p>
             </div>
 
@@ -1056,14 +1052,13 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             </div>
           </div>
 
-          {/* Urgency Banner */}
+          {/* Termin-Banner (CEO 30.09.: keine künstliche Verknappung) */}
           <div className="bg-gradient-to-r from-demon-500/20 to-angel-500/20 rounded-2xl p-6 border border-demon-500/30 text-center">
             <div className="flex items-center justify-center gap-2 mb-3">
               <Clock className="h-6 w-6 text-demon-400" />
-              <span className="text-demon-400 font-bold">Begrenzte Verfügbarkeit</span>
+              <span className="text-demon-400 font-bold">Täglich 9–22 Uhr</span>
             </div>
             <p className="text-white/80 mb-4">
-              Nur noch <strong className="text-white">3 Termine</strong> diese Woche verfügbar. 
               Sichern Sie sich jetzt Ihren ersten Termin — Erstberatung inklusive!
             </p>
             <a 

@@ -430,14 +430,10 @@ export default function Home() {
               </div>
               <div className="flex-1">
                 <h3 className="text-xl font-semibold text-white mb-3">Erstberatung & Hautanalyse inklusive</h3>
-                <p className="text-white/70 leading-relaxed mb-3">
-                  Vor Ihrer ersten Behandlung analysieren wir Ihren Haut- und Haartyp, besprechen Ihre 
-                  Wünsche und Ziele. Wir erklären Ihnen den Ablauf, die erwarteten Ergebnisse und beantworten 
-                  alle Ihre Fragen.
-                </p>
                 <p className="text-white/70 leading-relaxed">
-                  Bei Bedarf führen wir eine kleine Testbehandlung durch, damit Sie das Gefühl kennenlernen 
-                  und sich von der Verträglichkeit überzeugen können.
+                  Vor Ihrer ersten Behandlung analysieren wir Ihren Haut- und Haartyp, besprechen Ihre
+                  Wünsche und Ziele. Wir erklären Ihnen den Ablauf, die erwarteten Ergebnisse und beantworten
+                  alle Ihre Fragen.
                 </p>
               </div>
             </div>
