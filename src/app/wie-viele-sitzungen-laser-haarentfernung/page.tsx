@@ -51,6 +51,10 @@ export default function SitzungenSeite() {
               </p>
               <p>
                 <CheckCircle className="h-5 w-5 text-green-400 inline mr-2" />
+                <strong className="text-white">Planungstipp:</strong> Wer im Herbst beginnt, hat die Sitzungen bei 4-8 Wochen Abstand meist bis zum Frühsommer hinter sich – die Serie läuft dann über die Monate, in denen die Haut ohnehin wenig Sonne bekommt.
+              </p>
+              <p>
+                <CheckCircle className="h-5 w-5 text-green-400 inline mr-2" />
                 <strong className="text-white">Ergebnis:</strong> Dauerhaft glatte Haut
               </p>
             </div>
