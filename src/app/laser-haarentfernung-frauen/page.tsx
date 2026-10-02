@@ -120,8 +120,8 @@ export default function FrauenPage() {
               </div>
               <p className="text-white/70 mb-4">Beine + Achseln + Bikinizone</p>
               <ul className="space-y-2 text-white/70 text-sm">
-                <li>• 4-6 Behandlungen</li>
-                <li>• Abstand 4-8 Wochen – wer im Herbst beginnt, hat die Serie meist bis zum Frühsommer durch</li>
+                <li>• 4-8 Behandlungen</li>
+                <li>• Abstand 4-8 Wochen – wer im Oktober beginnt, ist meist bis zum Frühsommer durch</li>
                 <li>• Nie wieder rasieren</li>
               </ul>
             </div>
