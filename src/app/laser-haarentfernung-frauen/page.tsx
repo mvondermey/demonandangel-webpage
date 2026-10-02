@@ -122,7 +122,7 @@ export default function FrauenPage() {
               <ul className="space-y-2 text-white/70 text-sm">
                 <li>• 4-8 Behandlungen</li>
                 <li>• Abstand 4-8 Wochen – wer im Oktober beginnt, ist meist bis zum Frühsommer durch</li>
-                <li>• Nie wieder rasieren</li>
+                <li>• Deutlich seltener rasieren</li>
               </ul>
             </div>
             
@@ -189,7 +189,7 @@ export default function FrauenPage() {
               },
               {
                 q: 'Wie viele Behandlungen brauche ich?',
-                a: 'Für optimale Ergebnisse empfehlen wir 4-6 Behandlungen im Abstand von 4-8 Wochen. Danach sind Sie dauerhaft haarfrei.'
+                a: 'Für optimale Ergebnisse empfehlen wir 4-6 Behandlungen im Abstand von 4-8 Wochen. Danach ist der Haarwuchs meist dauerhaft deutlich reduziert; einzelne Auffrischungen können sinnvoll sein.'
               },
               {
                 q: 'Funktioniert es auch bei hellen Haaren?',
