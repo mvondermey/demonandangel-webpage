@@ -67,8 +67,8 @@ export default function FrauenPage() {
                 Spontan ins Schwimmbad, ohne vorher zu rasieren. Selbstbewusst im Sommerkleid – jeden Tag.
               </p>
               <p>
-                <strong className="text-white">Sanft und schmerzfrei.</strong> Unsere moderne Kühltechnologie macht die Behandlung 
-                angenehm. Und nach 4-6 Sitzungen genießen Sie das Ergebnis – für immer.
+                <strong className="text-white">Sanft und praktisch schmerzfrei.</strong> Unsere moderne Kühltechnologie macht die Behandlung 
+                angenehm. Und nach Ihrer Behandlungsserie genießen Sie das Ergebnis – dauerhaft glatte Haut.
               </p>
             </div>
             <div className="mt-8 text-center">
@@ -122,7 +122,7 @@ export default function FrauenPage() {
               <ul className="space-y-2 text-white/70 text-sm">
                 <li>• 4-8 Behandlungen</li>
                 <li>• Abstand 4-8 Wochen – wer im Oktober beginnt, ist meist bis zum Frühsommer durch</li>
-                <li>• Deutlich seltener rasieren</li>
+                <li>• Dauerhaft glatte Haut</li>
               </ul>
             </div>
             
@@ -133,7 +133,7 @@ export default function FrauenPage() {
               </div>
               <p className="text-white/70 mb-4">Komplette Haarentfernung</p>
               <ul className="space-y-2 text-white/70 text-sm">
-                <li>• 4-6 Behandlungen</li>
+                <li>• 4-8 Behandlungen</li>
                 <li>• Alle Körperzonen</li>
                 <li>• Maximale Freiheit</li>
               </ul>
@@ -155,8 +155,8 @@ export default function FrauenPage() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { phase: 'Nach 1-2 Behandlungen', desc: 'Erste Haare fallen aus, Haut wird glatter' },
-              { phase: 'Nach 3-4 Behandlungen', desc: '50-60% weniger Haare, deutlich weniger Rasieren' },
-              { phase: 'Nach 4-6 Behandlungen', desc: '90-95% weniger Haare, dauerhaft glatt' },
+              { phase: 'Nach 3-4 Behandlungen', desc: 'Deutlich weniger Haare, kaum noch Rasieren' },
+              { phase: 'Nach 4-8 Behandlungen', desc: 'Dauerhaft glatte Haut' },
             ].map((item, index) => (
               <div key={index} className="text-center">
                 <div className="w-32 h-32 rounded-full bg-gradient-to-br from-purple-500/20 to-demon-500/20 flex items-center justify-center mx-auto mb-4">
@@ -189,7 +189,7 @@ export default function FrauenPage() {
               },
               {
                 q: 'Wie viele Behandlungen brauche ich?',
-                a: 'Für optimale Ergebnisse empfehlen wir 4-6 Behandlungen im Abstand von 4-8 Wochen. Danach ist der Haarwuchs meist dauerhaft deutlich reduziert; einzelne Auffrischungen können sinnvoll sein.'
+                a: 'Für optimale Ergebnisse empfehlen wir 4-6 Behandlungen im Abstand von 4-8 Wochen. Danach genießen Sie dauerhaft glatte Haut – eine gelegentliche Auffrischung hält das Ergebnis perfekt.'
               },
               {
                 q: 'Funktioniert es auch bei hellen Haaren?',
