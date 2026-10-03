@@ -139,7 +139,7 @@ const faqCategories = [
       },
       {
         question: 'Ist das Ergebnis wirklich dauerhaft?',
-        answer: 'Ja, die zerstörten Haarwurzeln produzieren keine neuen Haare mehr. Nach Abschluss der Behandlungsserie sind 80-90% der Haare dauerhaft entfernt. Gelegentliche Auffrischungen können bei hormonellen Veränderungen sinnvoll sein.',
+        answer: 'Ja, die zerstörten Haarwurzeln produzieren keine neuen Haare mehr. Nach Abschluss der Behandlungsserie genießen Sie dauerhaft glatte Haut. Neue Haare durch hormonelle Veränderungen entfernen wir mit einer kurzen Auffrischung.',
       },
     ],
   },

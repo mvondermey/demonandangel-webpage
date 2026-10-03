@@ -43,8 +43,8 @@ const wissenschaftInfo = [
     content: 'Der Diodenlaser ist von der FDA als sichere und effektive Methode zur dauerhaften Haarentfernung zugelassen.'
   },
   {
-    title: 'Studienbestätigte Wirksamkeit',
-    content: 'Klinische Studien zeigen eine permanente Haarreduktion von 80-95% nach 4-6 Behandlungen.'
+    title: 'Dauerhaftes Ergebnis',
+    content: 'Nach Ihrer Behandlungsserie ist Ihr Gesicht dauerhaft glatt.'
   },
 ]
 

@@ -151,8 +151,8 @@ export default function MaennerPage() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { phase: 'Vor Behandlung', desc: 'Starke Behaarung, Hautirritationen' },
-              { phase: 'Nach 3 Behandlungen', desc: '60% weniger Haare, glattere Haut' },
-              { phase: 'Nach 4-6 Behandlungen', desc: '95% weniger Haare, perfekt glatt' },
+              { phase: 'Nach 3 Behandlungen', desc: 'Deutlich weniger Haare, glattere Haut' },
+              { phase: 'Nach 4-6 Behandlungen', desc: 'Dauerhaft glatt' },
             ].map((item, index) => (
               <div key={index} className="text-center">
                 <div className="w-32 h-32 rounded-full bg-gradient-to-br from-purple-500/20 to-demon-500/20 flex items-center justify-center mx-auto mb-4">

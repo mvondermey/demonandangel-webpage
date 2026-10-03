@@ -26,7 +26,7 @@ const vorteile = [
   'Schmerzfrei mit fortschrittlicher Kühltechnologie',
   'Keine eingewachsenen Haare mehr',
   'Keine Hautirritationen mehr',
-  'Bis zu 95% permanente Haarreduktion',
+  'Dauerhaft glatte Haut',
   'Hygienisch und besonders hautschonend',
   'Behandlung auch bei empfindlicher Haut möglich',
   'Schnelle Behandlung (15-30 Minuten)',
@@ -44,7 +44,7 @@ const medizinInfo = [
   },
   {
     title: 'Langzeitergebnisse',
-    content: 'Klinische Studien zeigen eine dauerhafte Haarreduktion von 80-95% nach durchschnittlich 4-6 Behandlungen im Intimbereich.'
+    content: 'Nach Ihrer Behandlungsserie ist der Intimbereich dauerhaft glatt.'
   },
 ]
 

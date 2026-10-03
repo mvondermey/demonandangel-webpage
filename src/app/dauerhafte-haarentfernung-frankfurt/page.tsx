@@ -141,7 +141,7 @@ export const metadata: Metadata = createPageMetadata({
   pathname: '/dauerhafte-haarentfernung-frankfurt',
   // Gegenstück der englischen Testseite — hreflang in beide Richtungen.
   languages: { de: '/dauerhafte-haarentfernung-frankfurt', en: '/laser-hair-removal-frankfurt' },
-  title: `Dauerhafte Haarentfernung Frankfurt ab ${PREIS.oberlippe}€ | Bis zu 95% Haarreduktion ✓`,
+  title: `Dauerhafte Haarentfernung Frankfurt ab ${PREIS.oberlippe}€ | Dauerhaft glatte Haut ✓`,
   description: `Dauerhafte Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ dauerhaft glatte Haut. 4-Wellenlängen-Laser, schonend, alle Hauttypen. Ganzkörper ${PREIS.ganzkoerper}€. ☎ 015238228127`,
   keywords: [
     'dauerhafte haarentfernung frankfurt',
@@ -564,7 +564,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                 Was Sie erwarten können
               </h3>
               <ul className="space-y-2 text-white/70">
-                <li>• Bis zu 95% permanente Haarreduktion</li>
+                <li>• Dauerhaft glatte Haut</li>
                 <li>• Deutlich feinere und hellere Resthaare</li>
                 <li>• Keine eingewachsenen Haare mehr</li>
                 <li>• Keine Hautirritationen durch Rasieren</li>
@@ -669,7 +669,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-lg font-semibold text-white mb-1">Dritte Behandlung</h3>
-                  <p className="text-white/70">Deutliche Verbesserung der Ergebnisse. Bis zu 50% der Haare sind bereits dauerhaft entfernt.</p>
+                  <p className="text-white/70">Deutliche Verbesserung der Ergebnisse. Ein Großteil der Haare ist bereits dauerhaft entfernt.</p>
                 </div>
               </div>
             </div>
@@ -681,7 +681,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-lg font-semibold text-white mb-1">Sechste Behandlung</h3>
-                  <p className="text-white/70">Bis zu 95% permanente Haarreduktion erreicht. Die wenigen verbleibenden Haare sind deutlich feiner und heller.</p>
+                  <p className="text-white/70">Ziel erreicht: dauerhaft glatte Haut.</p>
                 </div>
               </div>
             </div>

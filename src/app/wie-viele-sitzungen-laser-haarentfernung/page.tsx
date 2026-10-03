@@ -183,7 +183,7 @@ export default function SitzungenSeite() {
                   <ul className="space-y-2 text-sm">
                     <li>• Abstand: 4-6 Wochen</li>
                     <li>• Ziel: Aktive Haarfollikel behandeln</li>
-                    <li>• Ergebnis: 30-50% Reduktion</li>
+                    <li>• Ergebnis: sichtbar weniger Haare</li>
                     <li>• Haare werden dünner und wachsen langsamer</li>
                   </ul>
                 </div>
@@ -192,7 +192,7 @@ export default function SitzungenSeite() {
                   <ul className="space-y-2 text-sm">
                     <li>• Abstand: 6-8 Wochen</li>
                     <li>• Ziel: Verbliebene Haare behandeln</li>
-                    <li>• Ergebnis: 80-95% Reduktion</li>
+                    <li>• Ergebnis: dauerhaft glatte Haut</li>
                     <li>• Nur noch feine, helle Haare</li>
                   </ul>
                 </div>
@@ -278,7 +278,7 @@ export default function SitzungenSeite() {
               },
               {
                 q: "Wie lange hält das Ergebnis?",
-                a: "Nach Abschluss der Behandlung sind Sie 80-95% haarfrei. Viele Kunden benötigen nur noch 1-2 Auffrischungen pro Jahr."
+                a: "Dauerhaft. Nach Abschluss der Behandlung sind Sie haarfrei – die behandelten Haarwurzeln bilden keine neuen Haare."
               },
               {
                 q: "Funktioniert es auch bei grauen Haaren?",
