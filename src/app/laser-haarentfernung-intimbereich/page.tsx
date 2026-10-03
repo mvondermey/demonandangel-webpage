@@ -225,7 +225,7 @@ export default function IntimbereichPage() {
             {[
               {
                 q: 'Ist die Behandlung im Intimbereich schmerzhaft?',
-                a: 'Nein! Unsere moderne Laser-Technologie mit Kühlung macht die Behandlung nahezu schmerzfrei. Sie fühlen nur ein leichtes Wärmegefühl.'
+                a: 'Nein! Unsere moderne Laser-Technologie mit Kühlung macht die Behandlung schmerzfrei. Sie fühlen nur ein leichtes Wärmegefühl.'
               },
               {
                 q: 'Wer behandelt mich?',

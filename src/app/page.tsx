@@ -143,7 +143,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <h2 className="section-heading">Unsere Preise – alle Zonen im Überblick</h2>
             <p className="text-white/60 max-w-3xl mx-auto">
-              Wir behandeln nahezu alle Körperregionen mit unserem modernsten 4-Wellenlängen-Diodenlaser. 
+              Wir behandeln alle Körperregionen mit unserem modernsten 4-Wellenlängen-Diodenlaser. 
               Ob Gesicht, Körper oder Intimbereich – für jede Zone haben wir die optimale Lösung.
             </p>
           </div>
@@ -479,8 +479,7 @@ export default function Home() {
               <div className="flex-1">
                 <h3 className="text-xl font-semibold text-white mb-3">Langfristige Ergebnisse & Nachsorge</h3>
                 <p className="text-white/70 leading-relaxed mb-3">
-                  Nach Abschluss der Behandlungsserie können Sie mit bis zu 95% dauerhafter Haarreduktion 
-                  rechnen. Die verbleibenden Haare sind deutlich feiner und heller.
+                  Nach Abschluss der Behandlungsserie genießen Sie dauerhaft glatte Haut.
                 </p>
                 <p className="text-white/70 leading-relaxed">
                   Bei hormonellen Veränderungen oder besonders hartnäckigen Haaren empfehlen wir nach 
@@ -502,7 +501,7 @@ export default function Home() {
           <div className="prose prose-lg prose-invert max-w-none mb-12">
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Die gründliche, auf dauerhafte Ergebnisse ausgerichtete Vorgehensweise der bei uns praktizierten 
-              Laser-Haarentfernung führt dazu, dass meist mehrere Sitzungen eingeplant werden sollten. Der Grund 
+              Laser-Haarentfernung führt dazu, dass mehrere Sitzungen eingeplant werden sollten. Der Grund 
               liegt vor allem in den unterschiedlichen Wachstumsphasen der Haare sowie weiteren individuellen 
               Dispositionen, denn die Anzahl der Haare, deren Durchmesser und Wachstum sind bei jeder Person unterschiedlich.
             </p>
@@ -528,7 +527,7 @@ export default function Home() {
             </div>
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
-              Eine bestimmte Körperstelle benötigt meist mehrere Behandlungen, da die sichtbaren Haare nur einen 
+              Eine bestimmte Körperstelle benötigt mehrere Behandlungen, da die sichtbaren Haare nur einen 
               Teil der vorhandenen Behaarung darstellen. Haare entstehen und wachsen in Zyklen. Alle Körperhaare 
               befinden sich an unterschiedlichen Zeitpunkten ihres Haarzyklus. Das hat zur Folge, dass manche 
               Haare noch in der Haut „schlummern“, während eine bestimmte Stelle behandelt wird.
@@ -544,7 +543,7 @@ export default function Home() {
 
             <p className="text-white/80 text-lg leading-relaxed">
               Die Geduld zahlt sich jedoch aus, denn der Vorteil liegt auf der Hand: Wurden die Haarwurzeln 
-              einmal verödet, produzieren sie in der Regel keine neuen Haare. Der Weg zur permanent haarfreien 
+              einmal verödet, produzieren sie keine neuen Haare. Der Weg zur permanent haarfreien 
               Haut wird so geebnet.
             </p>
           </div>
@@ -567,21 +566,17 @@ export default function Home() {
           
           <div className="prose prose-lg prose-invert max-w-none mb-12">
             <p className="text-white/80 text-lg leading-relaxed mb-6">
-              Haare weglasern ist die derzeit beste Methode, unerwünschte Haare dauerhaft zu entfernen. 
-              Nach Abschluss der empfohlenen Behandlungsserie können Sie mit bis zu 95% dauerhafter 
-              Haarreduktion rechnen. Die verbleibenden Haare sind deutlich feiner und heller.
+              Ja. Haare weglasern ist die beste Methode, unerwünschte Haare dauerhaft zu entfernen. 
+              Nach Abschluss Ihrer Behandlungsserie genießen Sie dauerhaft glatte Haut.
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
-              Allerdings kann es auch bei diesem fortschrittlichen Verfahren vorkommen, dass einzelne 
-              Haarwurzeln sich soweit regenerieren können, dass sie wieder, meist kleine, Haare nachbilden. 
-              Dies kann auch erst nach einigen Jahren in Gang gesetzt werden. Auch hormonelle Schwankungen 
-              des Körpers können dafür sorgen, dass es zu einem erneuten Wachstum von Haaren kommt.
+              Ändert sich Ihr Hormonhaushalt – etwa in der Schwangerschaft oder den Wechseljahren –, 
+              bildet der Körper neue Haarwurzeln. Auch dafür sind wir da.
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed">
-              Sollte dies der Fall sein, kann mit einer Nachbehandlung Abhilfe geschaffen werden. 
-              Diese Auffrischungsbehandlungen sind in der Regel deutlich kürzer und günstiger als 
+              Eine kurze Auffrischung entfernt diese neuen Haare dauerhaft – schneller und günstiger als 
               die ursprüngliche Behandlungsserie.
             </p>
           </div>
@@ -701,7 +696,7 @@ export default function Home() {
               <h3 className="text-lg font-semibold text-white mb-3">Ist die Laser-Haarentfernung wirklich schmerzfrei?</h3>
               <p className="text-white/70 leading-relaxed">
                 Ja! Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung 
-                nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder angenehme Wärme. 
+                schmerzfrei. Sie spüren nur ein leichtes Kribbeln oder angenehme Wärme. 
                 Eine Betäubung ist nicht notwendig.
               </p>
             </div>
@@ -738,10 +733,9 @@ export default function Home() {
             <div className="card">
               <h3 className="text-lg font-semibold text-white mb-3">Ist das Ergebnis wirklich dauerhaft?</h3>
               <p className="text-white/70 leading-relaxed">
-                Ja, nach Abschluss der empfohlenen Behandlungsserie können Sie mit bis zu 95% dauerhafter 
-                Haarreduktion rechnen. Die verbleibenden Haare sind deutlich feiner und heller. Bei hormonellen 
-                Veränderungen können gelegentlich einzelne Haare nachwachsen, die mit wenigen 
-                Auffrischungsbehandlungen dauerhaft entfernt werden können.
+                Ja, nach Abschluss Ihrer Behandlungsserie genießen Sie dauerhaft glatte Haut. Neue Haare 
+                durch hormonelle Veränderungen entfernen wir mit einer kurzen Auffrischung 
+                ebenfalls dauerhaft.
               </p>
             </div>
 

@@ -25,7 +25,7 @@ const faqSchema = {
       name: 'Ist die Behandlung schmerzhaft?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme. Ultraschallgel ist mit dem neuen Gerät nicht mehr nötig.'
+        text: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung schmerzfrei. Sie spüren nur ein leichtes Kribbeln oder Wärme. Ultraschallgel ist mit dem neuen Gerät nicht mehr nötig.'
       }
     },
     {
@@ -84,7 +84,7 @@ const faqCategories = [
       },
       {
         question: 'Ist die Behandlung schmerzhaft?',
-        answer: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder Wärme. Ultraschallgel ist mit dem neuen Gerät nicht mehr nötig.',
+        answer: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung schmerzfrei. Sie spüren nur ein leichtes Kribbeln oder Wärme. Ultraschallgel ist mit dem neuen Gerät nicht mehr nötig.',
       },
       {
         question: 'Wie viele Behandlungen sind notwendig?',
@@ -135,7 +135,7 @@ const faqCategories = [
       },
       {
         question: 'Wann sehe ich erste Ergebnisse?',
-        answer: 'Die behandelten Haare fallen innerhalb von 1-3 Wochen nach der Behandlung aus. Bereits nach der ersten Sitzung bemerken die meisten Kunden eine deutliche Reduzierung des Haarwuchses.',
+        answer: 'Die behandelten Haare fallen innerhalb von 1-3 Wochen nach der Behandlung aus. Bereits nach der ersten Sitzung sehen Sie eine deutliche Reduzierung des Haarwuchses.',
       },
       {
         question: 'Ist das Ergebnis wirklich dauerhaft?',

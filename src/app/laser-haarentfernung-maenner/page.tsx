@@ -187,15 +187,15 @@ export default function MaennerPage() {
             {[
               {
                 q: 'Ist die Laserbehandlung für Männer schmerzhaft?',
-                a: 'Nein! Unsere moderne 4-Wellenlängen-Technologie mit Kühlung macht die Behandlung nahezu schmerzfrei. Männerhaut ist oft unempfindlicher als Frauenhaut.'
+                a: 'Nein! Unsere moderne 4-Wellenlängen-Technologie mit Kühlung macht die Behandlung schmerzfrei. Männerhaut ist zudem unempfindlicher als Frauenhaut.'
               },
               {
                 q: 'Funktioniert die Laserung auch bei dichten/männlichen Haaren?',
-                a: 'Ja! Männliche Haare sind oft dunkler und dicker, was die Laserbehandlung sogar effektiver macht. Die Ergebnisse sind bei Männern oft noch besser.'
+                a: 'Ja! Männliche Haare sind oft dunkler und dicker, was die Laserbehandlung sogar effektiver macht. Die Ergebnisse sind bei Männern besonders stark.'
               },
               {
                 q: 'Wie viele Behandlungen brauche ich als Mann?',
-                a: 'Für Männer empfehlen wir 4-6 Behandlungen im Abstand von 4-8 Wochen. Männerhaut reagiert oft etwas langsamer, aber die Ergebnisse sind dauerhaft.'
+                a: 'Für Männer empfehlen wir 4-6 Behandlungen im Abstand von 4-8 Wochen. Die Ergebnisse sind dauerhaft.'
               },
               {
                 q: 'Kann ich während des Trainings behandelt werden?',

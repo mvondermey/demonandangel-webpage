@@ -20,8 +20,8 @@ export default function SitzungenSeite() {
       <MarketingHero
         eyebrow="Eine der häufigsten Fragen"
         title="Wie viele Sitzungen braucht man?"
-        description="Die meisten Zonen benötigen mehrere Sitzungen, weil Haare in unterschiedlichen Wachstumsphasen aktiv sind. Hier sehen Sie, womit Sie realistisch planen können."
-        highlights={['Meist 4-6 Sitzungen', 'Abstand 4-8 Wochen', 'Individueller Plan']}
+        description="Jede Zone benötigt mehrere Sitzungen, weil Haare in unterschiedlichen Wachstumsphasen aktiv sind. Hier sehen Sie, womit Sie realistisch planen können."
+        highlights={['4-6 Sitzungen', 'Abstand 4-8 Wochen', 'Individueller Plan']}
         primaryAction={{ label: 'Beratung per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}
@@ -35,8 +35,8 @@ export default function SitzungenSeite() {
               <div className="text-6xl font-bold text-purple-400 mb-4">4-6</div>
               <h2 className="text-3xl font-bold text-white mb-4">Behandlungen im Durchschnitt</h2>
               <p className="text-white/70 text-lg">
-                Für die meisten Körperzonen benötigen Sie <strong className="text-white">4 bis 6 Sitzungen</strong>, 
-                um dauerhaft haarfrei zu werden.
+                In nur <strong className="text-white">4 bis 6 Sitzungen</strong> 
+                werden Sie dauerhaft haarfrei.
               </p>
             </div>
             
@@ -51,7 +51,7 @@ export default function SitzungenSeite() {
               </p>
               <p>
                 <CheckCircle className="h-5 w-5 text-green-400 inline mr-2" />
-                <strong className="text-white">Planungstipp:</strong> Wer im Oktober beginnt, hat die Sitzungen bei 4-8 Wochen Abstand meist bis zum Frühsommer hinter sich – die Serie läuft dann über die Monate, in denen die Haut ohnehin wenig Sonne bekommt.
+                <strong className="text-white">Planungstipp:</strong> Wer im Oktober beginnt, startet glatt in den Sommer – die Serie läuft dann über die Monate, in denen die Haut ohnehin wenig Sonne bekommt.
               </p>
               <p>
                 <CheckCircle className="h-5 w-5 text-green-400 inline mr-2" />
@@ -201,11 +201,10 @@ export default function SitzungenSeite() {
               <div className="pt-6 border-t border-white/10">
                 <h3 className="text-lg font-bold text-white mb-3">Nachbehandlung (Optional)</h3>
                 <p className="mb-3">
-                  Nach 6-12 Monaten können 1-2 Auffrischungssitzungen sinnvoll sein, 
-                  um eventuell nachgewachsene Haare zu behandeln.
+                  Nach 6-12 Monaten sorgen 1-2 Auffrischungssitzungen für das perfekte Finish.
                 </p>
                 <p className="text-sm text-white/60">
-                  <strong className="text-white">Tipp:</strong> Viele Kunden benötigen nur alle 1-2 Jahre eine Auffrischung.
+                  <strong className="text-white">Tipp:</strong> Eine Auffrischung alle 1-2 Jahre hält Ihr Ergebnis perfekt.
                 </p>
               </div>
             </div>

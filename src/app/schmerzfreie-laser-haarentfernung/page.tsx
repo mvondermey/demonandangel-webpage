@@ -194,7 +194,7 @@ export default function SchmerzfreiPage() {
           <div className="card bg-gradient-to-br from-purple-600/20 to-demon-600/20">
             <div className="space-y-4 text-white/70">
               <p>
-                Der Laserimpuls wird meist als kurze, warme Welle wahrgenommen -
+                Der Laserimpuls fühlt sich an wie eine kurze, warme Welle -
                 vergleichbar mit einem sanften Druck auf der Haut. Die integrierte
                 Kontaktkühlung senkt die Hauttemperatur unmittelbar vor und nach
                 jedem Impuls und nimmt dem Impuls damit die Spitze.
@@ -268,7 +268,7 @@ export default function SchmerzfreiPage() {
             {[
               {
                 q: 'Wie angenehm ist die Behandlung?',
-                a: 'Unsere 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung für die meisten Kundinnen und Kunden sehr angenehm. Oft wird nur ein leichtes Wärmegefühl wahrgenommen.'
+                a: 'Unsere 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung sehr angenehm. Sie spüren nur ein leichtes Wärmegefühl.'
               },
               {
                 q: 'Brauche ich eine Betäubungscreme?',

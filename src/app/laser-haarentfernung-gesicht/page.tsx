@@ -25,7 +25,7 @@ const vorteile = [
   'Für alle Hauttypen geeignet (Fitzpatrick I-VI)',
   'Keine Narben oder Hautirritationen',
   'Sofort sichtbare Ergebnisse nach 1-3 Wochen',
-  'Dauerhafte Haarentfernung (bis zu 95% Reduktion)',
+  'Dauerhafte Haarentfernung',
   'Keine Wartezeiten zwischen Behandlungen',
   'Behandlung auch bei gebräunter Haut möglich',
   'Keine eingewachsenen Haare',
@@ -225,7 +225,7 @@ export default function GesichtPage() {
             {[
               {
                 q: 'Ist die Gesichtslaserung schmerzhaft?',
-                a: 'Nein! Unsere 4-Wellenlängen-Technologie mit integrierter Kühlung macht die Behandlung nahezu schmerzfrei. Sie fühlen nur ein leichtes Kribbeln.'
+                a: 'Nein! Unsere 4-Wellenlängen-Technologie mit integrierter Kühlung macht die Behandlung schmerzfrei. Sie fühlen nur ein leichtes Kribbeln.'
               },
               {
                 q: 'Kann ich mich direkt nach der Behandlung schminken?',

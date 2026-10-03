@@ -72,7 +72,7 @@ const faqSchema = {
       name: 'Ist die Laser-Haarentfernung schmerzhaft?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung nahezu schmerzfrei. Die meisten Kunden beschreiben das Gefühl als leichtes Kribbeln oder angenehme Wärme. Eine Betäubung ist nicht notwendig.'
+        text: 'Unsere moderne 4-Wellenlängen-Technologie mit Kontaktkühlung bis −36 °C macht die Behandlung schmerzfrei. Sie spüren nur ein leichtes Kribbeln oder angenehme Wärme. Eine Betäubung ist nicht notwendig.'
       }
     },
     {
@@ -142,7 +142,7 @@ export const metadata: Metadata = createPageMetadata({
   // Gegenstück der englischen Testseite — hreflang in beide Richtungen.
   languages: { de: '/dauerhafte-haarentfernung-frankfurt', en: '/laser-hair-removal-frankfurt' },
   title: `Dauerhafte Haarentfernung Frankfurt ab ${PREIS.oberlippe}€ | Bis zu 95% Haarreduktion ✓`,
-  description: `Dauerhafte Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ bis zu 95% Haarreduktion möglich. 4-Wellenlängen-Laser, schonend, alle Hauttypen. Ganzkörper ${PREIS.ganzkoerper}€. ☎ 015238228127`,
+  description: `Dauerhafte Haarentfernung Frankfurt ⭐ ab ${PREIS.oberlippe}€ ⭐ dauerhaft glatte Haut. 4-Wellenlängen-Laser, schonend, alle Hauttypen. Ganzkörper ${PREIS.ganzkoerper}€. ☎ 015238228127`,
   keywords: [
     'dauerhafte haarentfernung frankfurt',
     'laser haarentfernung frankfurt',
@@ -279,8 +279,8 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Das <strong>Melanin</strong> (der natürliche Farbstoff im Haar) absorbiert die Lichtenergie und 
               wandelt sie in kontrollierte Wärme um. Diese thermische Energie verödet die Haarwurzel selektiv, 
-              ohne das umliegende Gewebe zu beschädigen. Das Ergebnis: Eine dauerhafte Reduktion des Haarwachstums 
-              von bis zu 95% nach Abschluss der Behandlungsserie.
+              ohne das umliegende Gewebe zu beschädigen. Das Ergebnis: Nach Abschluss der Behandlungsserie 
+              genießen Sie dauerhaft glatte Haut.
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
@@ -547,8 +547,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
           <div className="prose prose-lg prose-invert max-w-none mb-8">
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Die Ergebnisse der Laser-Haarentfernung sind <strong>permanent und dauerhaft</strong>. Nach Abschluss 
-              der empfohlenen 4-6 Behandlungen können Sie mit einer Haarreduktion von bis zu 95% in den 
-              behandelten Bereichen rechnen. Die wenigen verbleibenden Haare sind deutlich feiner und heller.
+              der empfohlenen 4-6 Behandlungen sind die behandelten Bereiche dauerhaft glatt.
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
