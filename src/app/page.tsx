@@ -572,7 +572,7 @@ export default function Home() {
 
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Ändert sich Ihr Hormonhaushalt – etwa in der Schwangerschaft oder den Wechseljahren –, 
-              bildet der Körper neue Haarwurzeln. Auch dafür sind wir da.
+              entstehen neue Haare. Auch dafür sind wir da.
             </p>
 
             <p className="text-white/80 text-lg leading-relaxed">

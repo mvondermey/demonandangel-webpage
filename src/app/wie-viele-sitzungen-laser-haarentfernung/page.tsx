@@ -35,7 +35,7 @@ export default function SitzungenSeite() {
               <div className="text-6xl font-bold text-purple-400 mb-4">4-6</div>
               <h2 className="text-3xl font-bold text-white mb-4">Behandlungen im Durchschnitt</h2>
               <p className="text-white/70 text-lg">
-                In nur <strong className="text-white">4 bis 6 Sitzungen</strong> 
+                In nur <strong className="text-white">4 bis 6 Sitzungen</strong>{" "}
                 werden Sie dauerhaft haarfrei.
               </p>
             </div>
