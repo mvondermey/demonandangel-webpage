@@ -681,7 +681,7 @@ export default function Home() {
             <Link href="/preise" className="card block hover:bg-white/10 transition-colors">
               <CheckCircle className="h-12 w-12 text-green-400 mx-auto mb-4" />
               <h3 className="font-semibold text-white mb-2">Bestpreis-Zusage</h3>
-              <p className="text-white/60 text-sm">Günstigeres schriftliches Angebot eines Frankfurter Studios mit medizinischem Laser? Wir unterbieten es.</p>
+              <p className="text-white/60 text-sm">Günstigeres aktuelles, schriftliches Angebot eines Frankfurter Studios für dieselbe Zone mit vergleichbarem medizinischem Laser? Wir unterbieten es.</p>
             </Link>
           </div>
         </div>
