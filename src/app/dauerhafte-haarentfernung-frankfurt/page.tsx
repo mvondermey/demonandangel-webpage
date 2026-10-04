@@ -362,7 +362,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             <div className="bg-white/5 backdrop-blur-lg rounded-2xl p-6 border border-white/10">
               <h3 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
                 <Zap className="h-6 w-6 text-purple-400" />
-                3. Behandlungsserie (6-8 Sitzungen)
+                3. Behandlungsserie (4-6 Sitzungen)
               </h3>
               <p className="text-white/70 leading-relaxed mb-3">
                 <strong>Behandlungsdauer:</strong> 10-60 Minuten pro Sitzung je nach Körperregion
@@ -417,8 +417,8 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <div className="text-white/70">Jahre Erfahrung</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">98%</div>
-              <div className="text-white/70">Kundenzufriedenheit</div>
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">5,0 ★</div>
+              <div className="text-white/70">Google-Bewertung</div>
             </div>
           </div>
         </div>

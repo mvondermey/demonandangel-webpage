@@ -134,7 +134,7 @@ export default function PreisePage() {
           <div className="space-y-4">
             {[
               'Alle Preise verstehen sich pro Behandlung inklusive Mehrwertsteuer.',
-              'Für ein dauerhaftes Ergebnis sind in der Regel 4-6 Behandlungen erforderlich.',
+              'Für ein dauerhaftes Ergebnis sind 4-6 Behandlungen erforderlich.',
               'Der Abstand zwischen den Behandlungen beträgt 4-8 Wochen.',
               'Das Beratungsgespräch ist in der ersten Behandlung inklusive.',
               'Reiner Beratungstermin ohne Behandlung: 25 € — wird bei der ersten Behandlung vollständig angerechnet.',

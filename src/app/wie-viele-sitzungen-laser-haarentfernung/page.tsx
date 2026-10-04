@@ -223,7 +223,7 @@ export default function SitzungenSeite() {
             {[
               { 
                 title: 'Körperzone', 
-                text: 'Gesicht und Intimbereich reagieren oft schneller als Beine oder Rücken. Gesicht: 4-6 Sitzungen, Beine: 6-8 Sitzungen.' 
+                text: 'Gesicht und Intimbereich reagieren schneller als Beine oder Rücken. Gesicht: ab 4 Sitzungen, Beine und Rücken: 4-6 Sitzungen.' 
               },
               { 
                 title: 'Haarfarbe', 

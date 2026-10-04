@@ -112,7 +112,7 @@ export default function GesichtPage() {
           <div className="text-center mb-12">
             <h2 className="section-heading">Wissenschaftliche Hintergrundinformationen</h2>
             <p className="text-white/60 max-w-2xl mx-auto">
-              Moderne Laser-Technologie basiert auf jahrzehntelanger Forschung und klinischen Studien.
+              Moderne Laser-Technologie basiert auf jahrzehntelanger Forschung und Erfahrung.
             </p>
           </div>
           

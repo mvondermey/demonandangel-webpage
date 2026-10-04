@@ -120,7 +120,7 @@ export default function FrauenPage() {
               </div>
               <p className="text-white/70 mb-4">Beine + Achseln + Bikinizone</p>
               <ul className="space-y-2 text-white/70 text-sm">
-                <li>• 4-8 Behandlungen</li>
+                <li>• 4-6 Behandlungen</li>
                 <li>• Abstand 4-8 Wochen – wer im Oktober beginnt, startet glatt in den Sommer</li>
                 <li>• Dauerhaft glatte Haut</li>
               </ul>
@@ -133,7 +133,7 @@ export default function FrauenPage() {
               </div>
               <p className="text-white/70 mb-4">Komplette Haarentfernung</p>
               <ul className="space-y-2 text-white/70 text-sm">
-                <li>• 4-8 Behandlungen</li>
+                <li>• 4-6 Behandlungen</li>
                 <li>• Alle Körperzonen</li>
                 <li>• Maximale Freiheit</li>
               </ul>
@@ -156,7 +156,7 @@ export default function FrauenPage() {
             {[
               { phase: 'Nach 1-2 Behandlungen', desc: 'Erste Haare fallen aus, Haut wird glatter' },
               { phase: 'Nach 3-4 Behandlungen', desc: 'Deutlich weniger Haare, Rasieren wird zur Ausnahme' },
-              { phase: 'Nach 4-8 Behandlungen', desc: 'Dauerhaft glatte Haut' },
+              { phase: 'Nach 4-6 Behandlungen', desc: 'Dauerhaft glatte Haut' },
             ].map((item, index) => (
               <div key={index} className="text-center">
                 <div className="w-32 h-32 rounded-full bg-gradient-to-br from-purple-500/20 to-demon-500/20 flex items-center justify-center mx-auto mb-4">

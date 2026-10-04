@@ -460,7 +460,7 @@ export default function Home() {
                 <span className="text-2xl font-bold text-white">3</span>
               </div>
               <div className="flex-1">
-                <h3 className="text-xl font-semibold text-white mb-3">Die Behandlungsserie (6-8 Sitzungen)</h3>
+                <h3 className="text-xl font-semibold text-white mb-3">Die Behandlungsserie (4-6 Sitzungen)</h3>
                 <p className="text-white/70 leading-relaxed mb-3">
                   Die Behandlung dauert je nach Körperregion 10-60 Minuten. Wir reinigen die Haut, kalibrieren 
                   den Laser für Ihre Hauttypen und führen die Behandlung schmerzfrei durch.
@@ -651,7 +651,7 @@ export default function Home() {
               Ihr Vertrauen ist unser höchstes Gut. Deshalb setzen wir auf höchste Qualitätsstandards.
             </p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-6 text-center">
             <div className="card">
               <div className="text-4xl font-bold text-purple-400 mb-2">500+</div>
               <h3 className="font-semibold text-white mb-2">Zufriedene Kunden</h3>
@@ -677,6 +677,12 @@ export default function Home() {
               <h3 className="font-semibold text-white mb-2">Erstberatung inklusive</h3>
               <p className="text-white/60 text-sm">Erstgespräch inkl. Hautanalyse bei der ersten Behandlung</p>
             </div>
+            {/* Bestpreis-Zusage sichtbar machen (Vorlage W-04.10., Wortlaut wie /preise, CEO 14.09.) */}
+            <Link href="/preise" className="card block hover:bg-white/10 transition-colors">
+              <CheckCircle className="h-12 w-12 text-green-400 mx-auto mb-4" />
+              <h3 className="font-semibold text-white mb-2">Bestpreis-Zusage</h3>
+              <p className="text-white/60 text-sm">Günstigeres schriftliches Angebot eines Frankfurter Studios mit medizinischem Laser? Wir unterbieten es.</p>
+            </Link>
           </div>
         </div>
       </section>
