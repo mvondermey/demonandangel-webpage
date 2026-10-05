@@ -85,7 +85,7 @@ export default function Home() {
           </h1>
           
           <p className="text-xl md:text-2xl text-white/70 max-w-3xl mx-auto mb-8 animate-slide-up">
-            Professionelle Haarentfernung für Frauen und Männer in Frankfurt. 
+            Nie wieder rasieren: dauerhaft glatte Haut für Frauen und Männer in Frankfurt. 
             Schmerzfrei, effektiv und für alle Hauttypen geeignet.
           </p>
 
