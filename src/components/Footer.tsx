@@ -18,6 +18,7 @@ const footerLinks = {
     { name: 'Frankfurt Preise', href: '/laser-haarentfernung-frankfurt-preise' },
     { name: 'Sitzungen', href: '/wie-viele-sitzungen-laser-haarentfernung' },
     { name: 'Gebräunte Haut', href: '/laser-haarentfernung-bei-gebraeunter-haut' },
+    { name: 'Verbrennungsrisiko?', href: '/kann-laser-haarentfernung-verbrennen' },
     { name: 'Technologie', href: '/technologie' },
     { name: 'Alexandrit oder Diode?', href: '/alexandrit-oder-diodenlaser' },
     { name: 'Galerie', href: '/galerie' },

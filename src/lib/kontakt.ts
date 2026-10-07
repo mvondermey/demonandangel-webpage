@@ -44,6 +44,7 @@ export const WA_TEXTE: Record<string, string> = {
   '/galerie': WA_STANDARD,
   '/kontakt': WA_STANDARD,
   '/laser-haarentfernung-bei-gebraeunter-haut': WA_KERN + '. Ist meine Haut aktuell dafür geeignet?',
+  '/kann-laser-haarentfernung-verbrennen': WA_KERN + '. Ich habe vorher eine Frage zur Sicherheit für meine Haut.',
   '/laser-haarentfernung-frankfurt-preise': WA_KERN + '. Was würde das bei mir ungefähr kosten?',
   '/laser-haarentfernung-frauen': WA_KERN + ' für Frauen.',
   // Englische Testseite: eigener Satz, damit Anja im Postfach sofort sieht,

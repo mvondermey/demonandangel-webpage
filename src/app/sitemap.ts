@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/why-demonandangel',
     '/wie-viele-sitzungen-laser-haarentfernung',
     '/laser-haarentfernung-bei-gebraeunter-haut',
+    '/kann-laser-haarentfernung-verbrennen',
     '/laser-haarentfernung-gesicht',
     '/laser-haarentfernung-intimbereich',
     '/laser-haarentfernung-maenner',
