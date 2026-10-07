@@ -9,7 +9,7 @@ import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 export const metadata: Metadata = createPageMetadata({
   pathname: '/kann-laser-haarentfernung-verbrennen',
   title: 'Kann Laser-Haarentfernung die Haut verbrennen? | Demon (And) Angel',
-  description: 'Verbrennungen entstehen durch frische Bräune, falsche Wellenlänge oder zu viel Energie. So schließen wir diese drei Ursachen aus: KI-Hauterkennung, 4 Wellenlängen, Kühlung bis −36 °C.',
+  description: 'Verbrennungen entstehen durch frische Bräune, falsche Wellenlänge oder zu viel Energie. So vermeiden wir diese drei Ursachen: KI-Hauterkennung, 4 Wellenlängen, Kühlung bis −36 °C.',
   keywords: ['verbrennung laser haarentfernung', 'laser haarentfernung verbrennung', 'laser verbrennung haut', 'laser haarentfernung risiken', 'laser haarentfernung nebenwirkungen'],
 })
 
@@ -21,7 +21,7 @@ const URSACHEN = [
     icon: Sun,
     titel: 'Frische Bräune',
     ursache: 'Gebräunte Haut enthält viel Melanin. Der Laser erwärmt dann nicht nur das Haar, sondern auch die Haut.',
-    bei_uns: 'Wir behandeln nicht auf frischer Bräune. Vor jeder Sitzung prüfen wir die Haut und sagen Ihnen ehrlich, wenn wir warten.',
+    bei_uns: 'Wir behandeln nicht auf frischer Bräune. Vor jeder Sitzung prüfen wir die Haut und sagen Ihnen ehrlich, wenn wir warten müssen.',
   },
   {
     icon: ScanLine,
@@ -66,7 +66,7 @@ export default function VerbrennungSeite() {
       <MarketingHero
         eyebrow="Die häufigste Sorge vor dem ersten Termin"
         title="Kann Laser-Haarentfernung die Haut verbrennen?"
-        description="Die ehrliche Antwort: Ja, wenn die Haut frisch gebräunt ist, die Wellenlänge nicht zum Hauttyp passt oder die Energie zu hoch ist. Hier sehen Sie, wie wir jede dieser drei Ursachen ausschließen – und woran Sie eine normale Hautreaktion erkennen."
+        description="Die ehrliche Antwort: Ja, wenn die Haut frisch gebräunt ist, die Wellenlänge nicht zum Hauttyp passt oder die Energie zu hoch ist. Hier sehen Sie, wie wir jede dieser drei Ursachen vermeiden – und woran Sie eine normale Hautreaktion erkennen."
         highlights={['Drei Ursachen – drei Schutzmaßnahmen', 'KI-Hauterkennung + 4 Wellenlängen', 'Kontaktkühlung bis −36 °C']}
         primaryAction={{ label: 'Haut kostenlos einschätzen lassen', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
@@ -80,7 +80,7 @@ export default function VerbrennungSeite() {
             <p className="text-white/80 text-lg">
               Eine Verbrennung entsteht, wenn die Haut zu viel Laserenergie aufnimmt. Das passiert nicht zufällig,
               sondern hat <strong className="text-white">drei klare Ursachen</strong>. Wer sie kennt und vor jeder
-              Sitzung prüft, behandelt sicher – bei uns schmerzfrei und ohne Betäubung.
+              Sitzung prüft, hält das Risiko gering – bei uns schmerzfrei und ohne Betäubung.
             </p>
           </div>
         </div>
