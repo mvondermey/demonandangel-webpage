@@ -1,9 +1,9 @@
 {
   "source": "business-profile",
-  "fetchedAt": "2026-10-11T06:10:00Z",
+  "fetchedAt": "2026-10-11T10:15:00Z",
   "placeId": "ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "rating": 5.0,
-  "userRatingCount": 30,
+  "userRatingCount": 31,
   "googleMapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "reviews": [
     {
