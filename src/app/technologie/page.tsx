@@ -99,7 +99,7 @@ export default function TechnologiePage() {
               Mit der Kombination aus Alexandrit, Dioden- und Yag-Laser können nun selbst hellere oder dünnere Haare, die bisher nur schwer oder gar nicht zu entfernen waren, erfolgreich behandelt werden.
             </p>
             <p className="text-xl text-white/70 mb-8">
-              Unser 4-Wellenlängen-Diodenlaser bietet Ihnen eine schnelle und schmerzfreie Behandlung, ohne Nebenwirkungen und mit besserem Hautschutz als herkömmliche Systeme. Die Wellenlängen von 755nm, 808nm, 940nm und 1064nm sind jeweils speziell auf verschiedene Haartypen und Hautfarben abgestimmt.
+              Unser 4-Wellenlängen-Diodenlaser bietet Ihnen eine schnelle und schmerzfreie Behandlung – hautschonend durch Kühlung bis −36 °C und mit besserem Hautschutz als herkömmliche Systeme. Die Wellenlängen von 755nm, 808nm, 940nm und 1064nm sind jeweils speziell auf verschiedene Haartypen und Hautfarben abgestimmt.
             </p>
             <p className="text-xl text-white/70 mb-8">
               Die Alexandrit-Wellenlänge eignet sich besonders für helles und dünnes Haar, die Diodenlaser-Wellenlänge 808nm ist eine klassische Lösung für mittlere Haarstärken, 940nm ergänzt sie als zusätzliche Stufe zwischen 808nm und 1064nm, und die Yag-Wellenlänge bietet eine fokussierte Lösung für dunklere Hauttypen.

@@ -131,7 +131,7 @@ const faqCategories = [
     faqs: [
       {
         question: 'Was muss ich nach der Behandlung beachten?',
-        answer: 'Vermeiden Sie direkte Sonneneinstrahlung und Solarien für 2 Wochen. Verwenden Sie Sonnenschutz (LSF 30+). Verzichten Sie 24 Stunden auf Sport, Sauna und heiße Bäder. Leichte Rötungen sind normal und klingen schnell ab.',
+        answer: 'Vermeiden Sie direkte Sonneneinstrahlung und Solarien für 2 Wochen. Verwenden Sie Sonnenschutz (LSF 50+). Verzichten Sie 24 Stunden auf Sport, Sauna und heiße Bäder. Leichte Rötungen sind normal und klingen schnell ab.',
       },
       {
         question: 'Wann sehe ich erste Ergebnisse?',

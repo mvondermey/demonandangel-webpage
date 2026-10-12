@@ -7,7 +7,7 @@ import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-bei-gebraeunter-haut',
-  title: 'Laser Haarentfernung bei gebräunter Haut | Demon (And) Angel',
+  title: 'Laser Haarentfernung bei gebräunter Haut',
   description: 'Frische Bräune erhöht das Verbrennungsrisiko: 4 Wochen vor, 2 Wochen nach der Behandlung keine Sonne. Für alle Hauttypen. So prüfen Sie Ihre Haut selbst.',
   keywords: ['laser haarentfernung gebräunte haut', 'haarentfernung nach urlaub', 'laser nach sonnenbad', 'gebräunt lasern'],
 })

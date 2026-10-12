@@ -8,7 +8,7 @@ import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/kann-laser-haarentfernung-verbrennen',
-  title: 'Kann Laser-Haarentfernung die Haut verbrennen? | Demon (And) Angel',
+  title: 'Kann Laser-Haarentfernung die Haut verbrennen?',
   description: 'Verbrennungen entstehen durch frische Bräune, falsche Wellenlänge oder zu viel Energie. So vermeiden wir diese drei Ursachen: KI-Hauterkennung, 4 Wellenlängen, Kühlung bis −36 °C.',
   keywords: ['verbrennung laser haarentfernung', 'laser haarentfernung verbrennung', 'laser verbrennung haut', 'laser haarentfernung risiken', 'laser haarentfernung nebenwirkungen'],
 })
