@@ -44,7 +44,7 @@ const technologieVorteile = [
 const schmerzfreiVorteile = [
   'Keine Nadelstiche oder Schmerzen',
   'Keine Betäubung notwendig',
-  'Sofort wieder gesellschaftsfähig',
+  'Kein Ausfall, kein Verstecken',
   'Angenehmes Wärmegefühl maximal',
   'Sofort weiter im Alltag möglich',
   'Für schmerzempfindliche Personen ideal',
