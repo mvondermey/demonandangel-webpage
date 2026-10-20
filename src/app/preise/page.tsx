@@ -14,8 +14,8 @@ const WA_TEXT = WA_TEXTE['/preise']
 const GUTSCHEIN_URL = 'https://giftcards.sumup.com/order/MCT6DLEC'
 const GUTSCHEIN_BEISPIELE = [
   { betrag: PREIS.achseln, zone: 'Achseln' },
-  { betrag: PREIS.ganzkoerper, zone: 'Ganzkörper' },
   { betrag: PREIS.gesichtKomplett, zone: 'Gesicht komplett' },
+  { betrag: PREIS.ganzkoerper, zone: 'Ganzkörper' },
 ]
 
 export const metadata: Metadata = createPageMetadata({
