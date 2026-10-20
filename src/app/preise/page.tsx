@@ -187,7 +187,7 @@ export default function PreisePage() {
               // Sitzungen. Wir haben auch keine Pakete im Angebot“ + „unsere Preise sind schon so günstig, dass wir uns
               // keine Rabatte leisten können, insbesondere Ganzkörper“). Ersetzt die Paketversprechen auf Startseite,
               // Dauerhaft-, Frauen- und Männer-Seite (Vorlage P-23.09.).
-              'Wir arbeiten ohne Pakete und ohne Vorkasse: Sie buchen Termin für Termin und zahlen nach jeder Behandlung — keine Serie im Voraus, keine Laufzeit. Serienrabatte gibt es bei uns nicht, weil die genannten Preise bereits Aktionspreise sind.',
+              'Wir arbeiten ohne Pakete und ohne Vorkasse für Behandlungen: Sie buchen Termin für Termin und zahlen nach jeder Behandlung — keine Serie im Voraus, keine Laufzeit. Serienrabatte gibt es bei uns nicht, weil die genannten Preise bereits Aktionspreise sind.',
               // Bestpreis-Zusage (CEO 14.09.2026, Variante (i) "bedingt"; 18.09. ohne "vorher zeigen"): Wortlaut steht auch in
               // Google Ads Description 3 und in Anjas Erstantwort (WHATSAPP_VORLAGEN.md Abschnitt 9).
               'Bestpreis-Zusage: Haben Sie für dieselbe Zone ein aktuelles, schriftliches Angebot eines Frankfurter Studios mit vergleichbarem medizinischem Laser (Alexandrit, Diode oder ND:YAG) günstiger vorliegen? Wir unterbieten es.',

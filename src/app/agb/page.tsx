@@ -55,10 +55,13 @@ export default function AGBPage() {
               Alle Preise verstehen sich in Euro und beinhalten die gesetzliche Mehrwertsteuer.
             </p>
             <p className="text-white/70 mt-4">
-              (2) Die Zahlung erfolgt unmittelbar nach der Behandlung in bar oder per EC-Karte.
+              (2) Die Zahlung erfolgt unmittelbar nach der Behandlung in bar, per EC-Karte, per Kreditkarte oder mit
+              einem Gutschein von Demon (And) Angel. Ein Gutscheinwert wird auf den Behandlungspreis angerechnet.
             </p>
             <p className="text-white/70 mt-4">
-              (3) Eine Vorauszahlung ist nicht erforderlich; Behandlungen werden einzeln gebucht und einzeln abgerechnet.
+              (3) Eine Vorauszahlung für Behandlungen ist nicht erforderlich; Behandlungen werden einzeln gebucht und
+              einzeln abgerechnet. Gutscheine zum Verschenken werden beim Kauf bezahlt; dafür gelten zusätzlich die beim
+              Gutscheinkauf angezeigten Bedingungen.
             </p>
           </div>
 
