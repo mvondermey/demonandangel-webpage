@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { CheckCircle } from 'lucide-react'
+import { CheckCircle, Gift, ArrowRight } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
@@ -8,6 +8,15 @@ import { PREIS, MIN_PREIS, kategorien } from '@/lib/prices'
 import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 
 const WA_TEXT = WA_TEXTE['/preise']
+
+// SumUp-Gutscheinseite (eingerichtet 20.10.2026, Beträge 59/99/199 € + frei ab 25 €; Vorlage G-20.10.).
+// Die drei Beispiele müssen zu den SumUp-Voreinstellungen passen.
+const GUTSCHEIN_URL = 'https://giftcards.sumup.com/order/MCT6DLEC'
+const GUTSCHEIN_BEISPIELE = [
+  { betrag: PREIS.achseln, zone: 'Achseln' },
+  { betrag: PREIS.ganzkoerper, zone: 'Ganzkörper' },
+  { betrag: PREIS.gesichtKomplett, zone: 'Gesicht komplett' },
+]
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/preise',
@@ -124,6 +133,38 @@ export default function PreisePage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Gutscheine (Vorlage G-20.10.) */}
+      <section id="gutscheine" className="py-16 scroll-mt-24">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <p className="mb-2 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-demon-400">
+            <Gift className="h-4 w-4" /> Geschenkidee
+          </p>
+          <h2 className="section-heading mb-4">Gutscheine: Schenken Sie dauerhaft glatte Haut</h2>
+          <p className="text-white/70 max-w-2xl mx-auto mb-8">
+            Online kaufen in einer Minute. Der Gutschein kommt sofort per E-Mail mit Einlösecode — zum Weiterleiten
+            per WhatsApp oder E-Mail. Einlösbar für alle Zonen.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-3 mb-6">
+            {GUTSCHEIN_BEISPIELE.map((b) => (
+              <div key={b.zone} className="rounded-xl border border-white/10 bg-white/[0.03] p-5">
+                <div className="text-3xl font-bold gradient-text">{b.betrag} €</div>
+                <div className="mt-1 text-white/60">z. B. {b.zone}</div>
+              </div>
+            ))}
+          </div>
+          <p className="text-white/60 mb-8">oder Wunschbetrag ab 25 €</p>
+          <a
+            href={GUTSCHEIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary inline-flex items-center justify-center gap-2"
+          >
+            Gutschein kaufen <ArrowRight className="h-5 w-5" />
+          </a>
+          <p className="mt-4 text-sm text-white/40">Sichere Zahlung über SumUp</p>
         </div>
       </section>
 
