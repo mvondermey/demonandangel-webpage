@@ -10,12 +10,13 @@ import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 const WA_TEXT = WA_TEXTE['/preise']
 
 // SumUp-Gutscheinseite (eingerichtet 20.10.2026, Beträge 59/99/199 € + frei ab 25 €; Vorlage G-20.10.).
-// Die drei Beispiele müssen zu den SumUp-Voreinstellungen passen.
+// Beträge bewusst fest (= SumUp-Voreinstellungen, dort von Hand gepflegt), nicht aus PREIS: Wertgutscheine
+// behalten ihren Betrag, auch wenn sich ein (Aktions-)Preis ändert. Zweit-Review 20.10.
 const GUTSCHEIN_URL = 'https://giftcards.sumup.com/order/MCT6DLEC'
 const GUTSCHEIN_BEISPIELE = [
-  { betrag: PREIS.achseln, zone: 'Achseln' },
-  { betrag: PREIS.gesichtKomplett, zone: 'Gesicht komplett' },
-  { betrag: PREIS.ganzkoerper, zone: 'Ganzkörper' },
+  { betrag: 59, zone: 'Achseln' },
+  { betrag: 99, zone: 'Gesicht komplett (Aktion)' },
+  { betrag: 199, zone: 'Ganzkörper (Aktion)' },
 ]
 
 export const metadata: Metadata = createPageMetadata({
@@ -139,13 +140,13 @@ export default function PreisePage() {
       {/* Gutscheine (Vorlage G-20.10.) */}
       <section id="gutscheine" className="py-16 scroll-mt-24">
         <div className="max-w-4xl mx-auto px-6 text-center">
-          <p className="mb-2 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-demon-400">
-            <Gift className="h-4 w-4" /> Geschenkidee
+          <p className="mb-2 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-demon-600">
+            <Gift className="h-4 w-4" aria-hidden="true" /> Geschenkidee
           </p>
           <h2 className="section-heading mb-4">Gutscheine: Schenken Sie dauerhaft glatte Haut</h2>
           <p className="text-white/70 max-w-2xl mx-auto mb-8">
-            Online kaufen in einer Minute. Der Gutschein kommt sofort per E-Mail mit Einlösecode — zum Weiterleiten
-            per WhatsApp oder E-Mail. Einlösbar für alle Zonen.
+            Online kaufen — der Gutschein kommt per E-Mail mit Einlösecode und lässt sich einfach weiterleiten.
+            Einlösbar für jede Behandlung bei uns.
           </p>
           <div className="grid gap-4 sm:grid-cols-3 mb-6">
             {GUTSCHEIN_BEISPIELE.map((b) => (
@@ -162,7 +163,8 @@ export default function PreisePage() {
             rel="noopener noreferrer"
             className="btn-primary inline-flex items-center justify-center gap-2"
           >
-            Gutschein kaufen <ArrowRight className="h-5 w-5" />
+            Gutschein kaufen <ArrowRight className="h-5 w-5" aria-hidden="true" />
+            <span className="sr-only"> (öffnet neues Fenster)</span>
           </a>
           <p className="mt-4 text-sm text-white/40">Sichere Zahlung über SumUp</p>
         </div>
@@ -179,7 +181,7 @@ export default function PreisePage() {
               'Der Abstand zwischen den Behandlungen beträgt 4-8 Wochen.',
               'Das Beratungsgespräch ist in der ersten Behandlung inklusive.',
               'Reiner Beratungstermin ohne Behandlung: 25 € — wird bei der ersten Behandlung vollständig angerechnet.',
-              'Wir akzeptieren Barzahlung, EC-Karte und alle gängigen Kreditkarten.',
+              'Wir akzeptieren Barzahlung, EC-Karte, alle gängigen Kreditkarten und unsere Gutscheine.',
               'Individuelle Angebote für größere Behandlungszonen auf Anfrage.',
               // Keine Pakete / keine Serienrabatte (CEO-Entscheid 23.09.2026: „Wir buchen aus Flexibilität keine mehreren
               // Sitzungen. Wir haben auch keine Pakete im Angebot“ + „unsere Preise sind schon so günstig, dass wir uns
