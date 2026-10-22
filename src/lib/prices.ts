@@ -29,6 +29,8 @@ export const PREIS = {
   intimzone: 54,
   poFalte: 37,
   gesaess: 56,
+  // Kombi (CEO-Ja 22.10.2026, Vorlage P-22.10.: Nachbar im Haus bietet Achseln + Intim für 99 €)
+  kombiAchselnIntim: 99,
   // Aktion (Zonenumfang wird bewusst nur in Beratung/WhatsApp kommuniziert,
   // interne Staffelung siehe Playbook — hier nur der beworbene Preis)
   ganzkoerper: 199,
@@ -38,8 +40,9 @@ export const PREIS = {
 /** Günstigste Einzelzone — Grundlage des "ab 29 €"-Claims. */
 export const MIN_PREIS = PREIS.oberlippe
 
-// Bewusst KEINE Kombi-Preise (CEO 26.08.: "weglassen") — kommuniziert werden
-// ausschließlich Einzelzonen; Kombis rechnet Anja individuell im Gespräch.
+// Kombi-Preise nur, wenn der CEO sie einzeln freigibt (26.08.: "weglassen";
+// Ausnahme 22.10.: Achseln + Intimzone 99 €). Alle anderen Kombis rechnet Anja
+// individuell im Gespräch.
 
 export const eur = (betrag: number): string => `${betrag} €`
 
@@ -112,6 +115,7 @@ export const kategorien: PreisKategorie[] = [
       { zone: 'Intimzone', preis: eur(PREIS.intimzone) },
       { zone: 'Po-Falte', preis: eur(PREIS.poFalte) },
       { zone: 'Gesäß', preis: eur(PREIS.gesaess) },
+      { zone: 'Kombi Achseln + Intimzone', preis: eur(PREIS.kombiAchselnIntim), altPreis: eur(PREIS.achseln + PREIS.intimzone) },
     ],
   },
 ]
