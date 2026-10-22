@@ -115,7 +115,16 @@ export const kategorien: PreisKategorie[] = [
       { zone: 'Intimzone', preis: eur(PREIS.intimzone) },
       { zone: 'Po-Falte', preis: eur(PREIS.poFalte) },
       { zone: 'Gesäß', preis: eur(PREIS.gesaess) },
-      { zone: 'Kombi Achseln + Intimzone', preis: eur(PREIS.kombiAchselnIntim), altPreis: eur(PREIS.achseln + PREIS.intimzone) },
+    ],
+  },
+  {
+    // Eigene Kategorie (Zweit-Review 22.10.): die Kombi zählt als 2 Zonen, nicht als
+    // Zeile der Zonenliste (Zählregel CEO 28.09.); bewusst kein Streichpreis, der
+    // Vergleich steht ausgeschrieben im Text.
+    name: 'Kombi-Angebot',
+    beschreibung: `Achseln und Intimzone in einem Termin – statt einzeln ${eur(PREIS.achseln)} + ${eur(PREIS.intimzone)} = ${eur(PREIS.achseln + PREIS.intimzone)}.`,
+    zonen: [
+      { zone: 'Achseln + Intimzone', preis: eur(PREIS.kombiAchselnIntim) },
     ],
   },
 ]
