@@ -179,8 +179,8 @@ export default function PreisePage() {
               'Alle Preise verstehen sich pro Behandlung inklusive Mehrwertsteuer.',
               'Für ein dauerhaftes Ergebnis sind 4-6 Behandlungen erforderlich.',
               'Der Abstand zwischen den Behandlungen beträgt 4-8 Wochen.',
-              'Das Beratungsgespräch ist in der ersten Behandlung inklusive.',
-              'Reiner Beratungstermin ohne Behandlung: 25 € — wird bei der ersten Behandlung vollständig angerechnet.',
+              'Das Beratungsgespräch ist in der ersten Behandlung inklusive – mit Probeschuss an Ihrer Wunschzone.',
+              'Reiner Beratungstermin ohne Behandlung (mit Probeschuss): 25 € — wird bei der ersten Behandlung vollständig angerechnet.',
               'Wir akzeptieren Barzahlung, EC-Karte, alle gängigen Kreditkarten und unsere Gutscheine.',
               'Individuelle Angebote für größere Behandlungszonen auf Anfrage.',
               // Keine Pakete / keine Serienrabatte (CEO-Entscheid 23.09.2026: „Wir buchen aus Flexibilität keine mehreren

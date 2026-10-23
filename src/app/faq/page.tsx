@@ -57,7 +57,7 @@ const faqSchema = {
       name: 'Kostet die Erstberatung etwas?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Die Beratung vor Ihrer ersten Behandlung ist im Behandlungspreis inklusive. Ein reiner Beratungstermin ohne anschließende Behandlung kostet 25 € — dieser Betrag wird bei der ersten Behandlung vollständig angerechnet. Wir analysieren Ihren Hauttyp, besprechen Ihre Ziele und erstellen einen maßgeschneiderten Behandlungsplan für optimale Ergebnisse.'
+        text: 'Die Beratung vor Ihrer ersten Behandlung ist im Behandlungspreis inklusive. Ein reiner Beratungstermin ohne anschließende Behandlung kostet 25 € — dieser Betrag wird bei der ersten Behandlung vollständig angerechnet. Bei der Beratung machen wir einen Probeschuss an Ihrer Wunschzone – so spüren Sie vorab selbst, wie schmerzfrei die Behandlung ist. Wir analysieren Ihren Hauttyp, besprechen Ihre Ziele und erstellen einen maßgeschneiderten Behandlungsplan für optimale Ergebnisse.'
       }
     }
   ]
@@ -105,7 +105,7 @@ const faqCategories = [
       },
       {
         question: 'Kostet die Erstberatung etwas?',
-        answer: 'Die Beratung vor Ihrer ersten Behandlung ist im Behandlungspreis inklusive. Ein reiner Beratungstermin ohne anschließende Behandlung kostet 25 € — dieser Betrag wird bei der ersten Behandlung vollständig angerechnet. Wir analysieren Ihren Hauttyp, besprechen Ihre Ziele und erstellen einen maßgeschneiderten Behandlungsplan für optimale Ergebnisse.',
+        answer: 'Die Beratung vor Ihrer ersten Behandlung ist im Behandlungspreis inklusive. Ein reiner Beratungstermin ohne anschließende Behandlung kostet 25 € — dieser Betrag wird bei der ersten Behandlung vollständig angerechnet. Bei der Beratung machen wir einen Probeschuss an Ihrer Wunschzone – so spüren Sie vorab selbst, wie schmerzfrei die Behandlung ist. Wir analysieren Ihren Hauttyp, besprechen Ihre Ziele und erstellen einen maßgeschneiderten Behandlungsplan für optimale Ergebnisse.',
       },
     ],
   },
