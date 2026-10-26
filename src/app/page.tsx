@@ -628,7 +628,7 @@ export default function Home() {
 
             <p className="text-white/80 text-lg leading-relaxed">
               Sie buchen Termin für Termin und zahlen jede Behandlung einzeln — keine Serie im Voraus,
-              keine Laufzeit. Pakete und Rabatte bieten wir bewusst nicht an: Unsere Preise sind bereits
+              keine Laufzeit. Serienpakete und Serienrabatte bieten wir bewusst nicht an: Unsere Preise sind bereits
               Aktionspreise, beim Ganzkörper {PREIS.ganzkoerper}€ statt {PREIS.ganzkoerperAlt}€.
             </p>
           </div>

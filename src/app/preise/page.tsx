@@ -192,8 +192,9 @@ export default function PreisePage() {
               // Google Ads Description 3 und in Anjas Erstantwort (WHATSAPP_VORLAGEN.md Abschnitt 9).
               'Bestpreis-Zusage: Haben Sie für dieselbe Zone ein aktuelles, schriftliches Angebot eines Frankfurter Studios mit vergleichbarem medizinischem Laser (Alexandrit, Diode oder ND:YAG) günstiger vorliegen? Wir unterbieten es.',
               // Empfehlungsbonus (CEO 26.10.2026, Variante 3 „Zone statt Geld“, ersetzt Vorlage E-18.10. mit 25 € für beide):
-              // nur die Werberin, kein Bargeld/Guthaben, kein Rabatt auf Ganzkörper; Mechanik WHATSAPP_VORLAGEN.md Abschnitt 4.
-              'Empfehlungsbonus: Empfehlen Sie uns weiter — sobald die empfohlene Person ihre erste Behandlung hatte, lasern wir bei Ihrem nächsten Termin eine kleine Zone gratis dazu (z. B. Oberlippe oder Kinn).',
+              // nur die Werberin, kein Bargeld/Guthaben, kein Rabatt für die Neukundin; Bedingungen ausgeschrieben (Zweit-Review 26.10.:
+              // Zugaben im Netz brauchen klare Bedingungen). Nur auf /preise, nicht auf Seiten mit medizinischen Begriffen (HWG-Restrisiko).
+              'Empfehlungsbonus: Empfehlen Sie uns weiter! Nennt eine neue Kundin bei ihrer Anfrage Ihren Namen, lasern wir nach ihrer ersten Behandlung bei Ihrem nächsten Termin eine kleine Zone gratis dazu (z. B. Oberlippe oder Kinn) — für jede neue Kundin, die Sie zu uns bringen. Keine Barauszahlung.',
             ].map((hinweis, index) => (
               <div key={index} className="flex items-start gap-3">
                 <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0 mt-0.5" />
