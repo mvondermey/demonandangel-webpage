@@ -196,7 +196,7 @@ export default function PreiseSeite() {
                   ['Kinn', PREIS.kinnOderKiefer],
                   ['Achseln', PREIS.achseln],
                   ['Bikini', PREIS.bikini],
-                  ['Beine (Ober-/Unterschenkel)', PREIS.unterschenkel],
+                  ['Beine komplett', PREIS.beineKomplett],
                 ] as const).map(([zone, preis]) => (
                   <div key={zone} className="flex justify-between">
                     <span>{zone}</span>

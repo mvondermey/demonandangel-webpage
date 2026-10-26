@@ -18,6 +18,8 @@ export const PREIS = {
   // Beine
   unterschenkel: 89,
   oberschenkel: 89,
+  // CEO-Ja 26.10.2026 (W-26.10.): Feld Beine komplett Madame Fleur 125, Senzera 129, removee 149–169, Laderma 229
+  beineKomplett: 149,
   // Oberkörper
   bauch: 69,
   brust: 69,
@@ -94,6 +96,7 @@ export const kategorien: PreisKategorie[] = [
     zonen: [
       { zone: 'Unterschenkel', preis: eur(PREIS.unterschenkel) },
       { zone: 'Oberschenkel', preis: eur(PREIS.oberschenkel) },
+      { zone: 'Beine komplett (Ober- + Unterschenkel)', preis: eur(PREIS.beineKomplett) },
     ],
   },
   {
