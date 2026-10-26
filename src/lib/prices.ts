@@ -43,7 +43,7 @@ export const PREIS = {
 export const MIN_PREIS = PREIS.oberlippe
 
 // Kombi-Preise nur, wenn der CEO sie einzeln freigibt (26.08.: "weglassen";
-// Ausnahme 22.10.: Achseln + Intimzone 99 €). Alle anderen Kombis rechnet Anja
+// Ausnahmen 22.10.: Achseln + Intimzone 99 €; 26.10.: Beine komplett 149 €). Alle anderen Kombis rechnet Anja
 // individuell im Gespräch.
 
 export const eur = (betrag: number): string => `${betrag} €`
@@ -96,7 +96,6 @@ export const kategorien: PreisKategorie[] = [
     zonen: [
       { zone: 'Unterschenkel', preis: eur(PREIS.unterschenkel) },
       { zone: 'Oberschenkel', preis: eur(PREIS.oberschenkel) },
-      { zone: 'Beine komplett (Ober- + Unterschenkel)', preis: eur(PREIS.beineKomplett) },
     ],
   },
   {
@@ -128,6 +127,15 @@ export const kategorien: PreisKategorie[] = [
     beschreibung: `Achseln und Intimzone in einem Termin – statt einzeln ${eur(PREIS.achseln)} + ${eur(PREIS.intimzone)} = ${eur(PREIS.achseln + PREIS.intimzone)}.`,
     zonen: [
       { zone: 'Achseln + Intimzone', preis: eur(PREIS.kombiAchselnIntim) },
+    ],
+  },
+  {
+    // Wie die Kombi eigene Kategorie (Zweit-Review 26.10.): zählt als 2 Zonen
+    // (Ober- + Unterschenkel), nicht als eine Zeile der Zonenliste (Zählregel CEO 28.09.).
+    name: 'Beine komplett',
+    beschreibung: `Ober- und Unterschenkel in einem Termin – statt einzeln ${eur(PREIS.unterschenkel)} + ${eur(PREIS.oberschenkel)} = ${eur(PREIS.unterschenkel + PREIS.oberschenkel)}.`,
+    zonen: [
+      { zone: 'Ober- + Unterschenkel', preis: eur(PREIS.beineKomplett) },
     ],
   },
 ]
