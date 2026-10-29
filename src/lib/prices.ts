@@ -33,6 +33,9 @@ export const PREIS = {
   gesaess: 56,
   // Kombi (CEO-Ja 22.10.2026, Vorlage P-22.10.: Nachbar im Haus bietet Achseln + Intim für 99 €)
   kombiAchselnIntim: 99,
+  // Männer-Kombi (CEO-Ja 29.10.2026 PO-Chat): Brust + Bauch + oberer + unterer Rücken = 4 Zonen;
+  // pro Zone 40 € — bewusst über Ganzkörper (199 € / 6 Zonen), damit Ganzkörper das beste Angebot bleibt
+  kombiMaenner: 160,
   // Aktion (Zonenumfang wird bewusst nur in Beratung/WhatsApp kommuniziert,
   // interne Staffelung siehe Playbook — hier nur der beworbene Preis)
   ganzkoerper: 199,
@@ -43,7 +46,7 @@ export const PREIS = {
 export const MIN_PREIS = PREIS.oberlippe
 
 // Kombi-Preise nur, wenn der CEO sie einzeln freigibt (26.08.: "weglassen";
-// Ausnahmen 22.10.: Achseln + Intimzone 99 €; 26.10.: Beine komplett 149 €). Alle anderen Kombis rechnet Anja
+// Ausnahmen 22.10.: Achseln + Intimzone 99 €; 26.10.: Beine komplett 149 €; 29.10.: Männer-Kombi 160 €). Alle anderen Kombis rechnet Anja
 // individuell im Gespräch.
 
 export const eur = (betrag: number): string => `${betrag} €`
@@ -136,6 +139,14 @@ export const kategorien: PreisKategorie[] = [
     beschreibung: `Ober- und Unterschenkel in einem Termin – statt einzeln ${eur(PREIS.unterschenkel)} + ${eur(PREIS.oberschenkel)} = ${eur(PREIS.unterschenkel + PREIS.oberschenkel)}.`,
     zonen: [
       { zone: 'Ober- + Unterschenkel', preis: eur(PREIS.beineKomplett) },
+    ],
+  },
+  {
+    // Eigene Kategorie wie Kombi/Beine komplett: zählt als 4 Zonen (Zählregel CEO 28.09.).
+    name: 'Männer-Kombi',
+    beschreibung: `Brust, Bauch, oberer und unterer Rücken in einem Termin – statt einzeln 4 × ${eur(PREIS.brust)} = ${eur(PREIS.brust + PREIS.bauch + PREIS.obererRuecken + PREIS.untererRuecken)}.`,
+    zonen: [
+      { zone: 'Rücken + Brust + Bauch', preis: eur(PREIS.kombiMaenner) },
     ],
   },
 ]

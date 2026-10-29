@@ -110,14 +110,18 @@ export default function MaennerPage() {
           <div className="text-center mb-12">
             <h2 className="section-heading">Beliebte Kombinationen</h2>
             <p className="text-white/60">
-              Zonen, die sich gut kombinieren lassen — jede Zone wird einzeln abgerechnet.
+              Die Sportler-Kombi hat einen Festpreis — alle anderen Zonen rechnen wir einzeln ab.
             </p>
           </div>
           
           <div className="grid md:grid-cols-2 gap-6">
             <div className="card bg-gradient-to-br from-demon-600/20 to-angel-600/20">
               <h3 className="text-2xl font-bold text-white mb-4">Für Sportler</h3>
-              <p className="text-white/70 mb-4">Rücken + Brust + Bauch</p>
+              <p className="text-white/70 mb-1">Rücken + Brust + Bauch in einem Termin</p>
+              <p className="text-3xl font-bold text-white mb-1">{PREIS.kombiMaenner} €</p>
+              <p className="text-white/50 text-sm mb-4">
+                statt einzeln {PREIS.brust + PREIS.bauch + PREIS.obererRuecken + PREIS.untererRuecken} € · pro Sitzung, keine Serie im Voraus
+              </p>
               <ul className="space-y-2 text-white/70 text-sm">
                 <li>• 4-6 Behandlungen</li>
                 <li>• Perfekt für Sportler</li>
@@ -132,6 +136,7 @@ export default function MaennerPage() {
                 <li>• 4-6 Behandlungen</li>
                 <li>• Komplett haarfrei</li>
                 <li>• Sie entscheiden Zone für Zone</li>
+                <li>• Oder Ganzkörper-Aktion {PREIS.ganzkoerper} €</li>
               </ul>
             </div>
           </div>

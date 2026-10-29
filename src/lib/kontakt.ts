@@ -52,7 +52,8 @@ export const WA_TEXTE: Record<string, string> = {
   '/laser-hair-removal-frankfurt': 'Hello! I am interested in a consultation and possibly a treatment. English is fine for me.',
   '/laser-haarentfernung-gesicht': WA_KERN + ' im Gesicht.',
   '/laser-haarentfernung-intimbereich': WA_KERN + ' im Intimbereich.',
-  '/laser-haarentfernung-maenner': WA_KERN + ' für Männer.',
+  // „Männer-Kombi“ = Zählmarke für den Anfragen-Check (Kampagne Search - Männer, CEO 29.10.)
+  '/laser-haarentfernung-maenner': WA_KERN + ' für Männer (Männer-Kombi).',
   '/preise': WA_KERN + '. Was würde das in meinem Fall ungefähr kosten?',
   '/preise-pdf': WA_KERN + '. Ich habe Ihre Preisliste gesehen.',
   '/schmerzfreie-laser-haarentfernung': WA_KERN + '. Wie schmerzarm ist die Behandlung bei Ihnen?',
