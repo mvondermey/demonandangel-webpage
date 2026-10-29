@@ -144,9 +144,9 @@ export const kategorien: PreisKategorie[] = [
   {
     // Eigene Kategorie wie Kombi/Beine komplett: zählt als 4 Zonen (Zählregel CEO 28.09.).
     name: 'Männer-Kombi',
-    beschreibung: `Brust, Bauch, oberer und unterer Rücken in einem Termin – statt einzeln 4 × ${eur(PREIS.brust)} = ${eur(PREIS.brust + PREIS.bauch + PREIS.obererRuecken + PREIS.untererRuecken)}.`,
+    beschreibung: `Brust, Bauch, oberer und unterer Rücken in einem Termin – statt einzeln ${eur(PREIS.brust)} + ${eur(PREIS.bauch)} + ${eur(PREIS.obererRuecken)} + ${eur(PREIS.untererRuecken)} = ${eur(PREIS.brust + PREIS.bauch + PREIS.obererRuecken + PREIS.untererRuecken)}.`,
     zonen: [
-      { zone: 'Rücken + Brust + Bauch', preis: eur(PREIS.kombiMaenner) },
+      { zone: 'Rücken (oben + unten) + Brust + Bauch', preis: eur(PREIS.kombiMaenner) },
     ],
   },
 ]

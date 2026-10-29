@@ -12,7 +12,7 @@ const WA_TEXT = WA_TEXTE['/laser-haarentfernung-maenner']
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-maenner',
   title: `Laser Haarentfernung Männer Frankfurt ab ${PREIS.brust}€ | Rücken, Brust ✓`,
-  description: `Laser Haarentfernung Männer Frankfurt ⭐ Rücken ab ${PREIS.untererRuecken}€ ⭐ Brust ${PREIS.brust}€ ⭐ Ganzkörper ${PREIS.ganzkoerper}€. Schmerzfrei, diskret. ☎ 015238228127`,
+  description: `Laser Haarentfernung Männer Frankfurt ⭐ Männer-Kombi Rücken+Brust+Bauch ${PREIS.kombiMaenner}€ ⭐ Rücken ab ${PREIS.untererRuecken}€ ⭐ Brust ${PREIS.brust}€ ⭐ Ganzkörper ${PREIS.ganzkoerper}€. Schmerzfrei, diskret. ☎ 015238228127`,
   keywords: ['laser haarentfernung männer frankfurt', 'rücken lasern männer frankfurt', 'brust haarentfernung laser männer', 'bart laser frankfurt', 'intimbereich männer laser'],
   openGraph: {
     title: 'Laser Haarentfernung für Männer Frankfurt | Demon (And) Angel',
@@ -37,7 +37,7 @@ export default function MaennerPage() {
         eyebrow="Speziell für Männer"
         title="Laser Haarentfernung für Männer"
         description="Rücken, Brust, Bauch, Bart und weitere Zonen behandeln wir diskret, effizient und auf dickes Männerhaar abgestimmt."
-        highlights={['Auf Wunsch von Mann zu Mann – vom Inhaber behandelt', 'Spezialisiert auf Männerhaut', 'Rücken, Brust, Bauch']}
+        highlights={['Auf Wunsch von Mann zu Mann – vom Inhaber behandelt', 'Spezialisiert auf Männerhaut', `Männer-Kombi: Rücken, Brust & Bauch ${PREIS.kombiMaenner} € statt ${PREIS.brust + PREIS.bauch + PREIS.obererRuecken + PREIS.untererRuecken} €`]}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[
@@ -110,14 +110,14 @@ export default function MaennerPage() {
           <div className="text-center mb-12">
             <h2 className="section-heading">Beliebte Kombinationen</h2>
             <p className="text-white/60">
-              Die Sportler-Kombi hat einen Festpreis — alle anderen Zonen rechnen wir einzeln ab.
+              Die Männer-Kombi hat einen Festpreis — alle anderen Zonen rechnen wir einzeln ab.
             </p>
           </div>
           
           <div className="grid md:grid-cols-2 gap-6">
             <div className="card bg-gradient-to-br from-demon-600/20 to-angel-600/20">
-              <h3 className="text-2xl font-bold text-white mb-4">Für Sportler</h3>
-              <p className="text-white/70 mb-1">Rücken + Brust + Bauch in einem Termin</p>
+              <h3 className="text-2xl font-bold text-white mb-4">Männer-Kombi</h3>
+              <p className="text-white/70 mb-1">Rücken (oben + unten) + Brust + Bauch in einem Termin</p>
               <p className="text-3xl font-bold text-white mb-1">{PREIS.kombiMaenner} €</p>
               <p className="text-white/50 text-sm mb-4">
                 statt einzeln {PREIS.brust + PREIS.bauch + PREIS.obererRuecken + PREIS.untererRuecken} € · pro Sitzung, keine Serie im Voraus
@@ -136,7 +136,7 @@ export default function MaennerPage() {
                 <li>• 4-6 Behandlungen</li>
                 <li>• Komplett haarfrei</li>
                 <li>• Sie entscheiden Zone für Zone</li>
-                <li>• Oder Ganzkörper-Aktion {PREIS.ganzkoerper} €</li>
+                <li>• Fragen Sie nach der Ganzkörper-Aktion ({PREIS.ganzkoerper} €)</li>
               </ul>
             </div>
           </div>

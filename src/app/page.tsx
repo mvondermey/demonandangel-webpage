@@ -188,7 +188,7 @@ export default function Home() {
 
           <div className="text-center">
             <p className="text-white/60 mb-4">
-              Alle Preise pro Behandlung — Sie zahlen nach jedem Termin. Keine Pakete, keine Vorkasse, keine Bindung.
+              Alle Preise pro Behandlung — Sie zahlen nach jedem Termin. Keine Serienpakete, keine Vorkasse, keine Bindung.
             </p>
             <Link href="/preise" className="btn-primary inline-flex items-center gap-2">
               <ArrowRight className="h-5 w-5" />
