@@ -73,8 +73,9 @@ const vorteile = [
   },
   {
     icon: Shield,
-    titel: 'NiSV-zertifiziert',
-    text: 'Behandlung ausschließlich durch zertifiziertes Fachpersonal, mit der gesetzlich vorgeschriebenen Aufklärung vor der ersten Sitzung.',
+    // CEO 02.11.: „ja immer dieselbe Fachkraft“ – Gegenstück zu „23 Mitarbeiter“ der Laserzentren
+    titel: 'Immer dieselbe Fachkraft',
+    text: 'Sie werden bei jedem Termin von derselben NiSV-zertifizierten Fachkraft behandelt – kein wechselndes Personal, kein Erklären von vorn. Aufklärung vor der ersten Sitzung inklusive.',
   },
   {
     icon: Star,
