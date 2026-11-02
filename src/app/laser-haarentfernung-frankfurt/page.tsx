@@ -8,6 +8,7 @@ import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS, eur } from '@/lib/prices'
 import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
+import { GOOGLE_RATING } from '@/lib/reviews'
 
 // Landingpage für das Suchwort „laser haarentfernung frankfurt" (Vorlage Ä-02.11., CEO-Ja 02.11.):
 // Ziel-URL der Kampagne `Search - Laser Haarentfernung` und organische Seite für denselben Begriff.
@@ -16,26 +17,31 @@ import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 // Kein Wettbewerber wird namentlich genannt. Preise kommen ausschließlich aus prices.ts.
 
 const WA_TEXT = WA_TEXTE['/laser-haarentfernung-frankfurt']
+// Bewertungszahl nie hart codieren (reviews.ts) – eine Quelle für alle Seiten
+const STERNE = `${GOOGLE_RATING.toFixed(1).replace('.', ',')} Sterne bei Google`
 const whatsappHref = waHref(WA_TEXT)
 
-// Vergleichswerte anderer Frankfurter Anbieter (Websites, gelesen 29.10.2026). Wer hier ändert,
-// muss das Datum im Fußtext der Vergleichstabelle mitziehen.
+// Vergleichswerte anderer Frankfurter Anbieter (Websites, gelesen 06.–29.10.2026, Quelle
+// playbook/demonandangel/WETTBEWERB.md: Ganzkörper-Untergrenze 259 € = removee, Obergrenze 599 € = Laderma;
+// Männer = Summe der Einzelzonen laut Preisliste, 198 € = Luminé, 547 € = Lunéa, ohne zeitlich befristete Rabatte).
+// Zweit-Review 02.11.: Spannen nur mit Fußtext (Anbieterzahl, Ganzkörper-Definition, Rabatte ausgeklammert).
+// Wer hier ändert, muss das Datum im Fußtext mitziehen.
 const VERGLEICH_STAND = '29.10.2026'
 const vergleich = [
   {
     punkt: 'Ganzkörper pro Behandlung',
     wir: `${eur(PREIS.ganzkoerper)} (Aktion, statt ${eur(PREIS.ganzkoerperAlt)})`,
-    andere: '276 € bis 599 €',
+    andere: '259 € bis 599 €',
   },
   {
     punkt: 'Männer: Rücken, Brust & Bauch',
-    wir: `${eur(PREIS.kombiMaenner)} Festpreis`,
-    andere: '198 € bis 547 €',
+    wir: `${eur(PREIS.kombiMaenner)} Festpreis für alle vier Zonen in einem Termin`,
+    andere: 'Einzelpreise je Zone – in Summe 198 € bis 547 €',
   },
   {
     punkt: 'Öffnungszeiten',
     wir: 'Täglich 9–22 Uhr, auch sonntags',
-    andere: 'Bei den großen Anbietern sonntags geschlossen',
+    andere: 'Die meisten geprüften Anbieter: sonntags geschlossen',
   },
   {
     punkt: 'Bezahlung',
@@ -72,7 +78,7 @@ const vorteile = [
   },
   {
     icon: Star,
-    titel: '5,0 Sterne bei Google',
+    titel: STERNE,
     text: 'Jede Bewertung ist echt und öffentlich nachlesbar. Wir nehmen uns Zeit – auch für Ihre Fragen vor dem ersten Termin.',
   },
 ]
@@ -97,7 +103,7 @@ const ablauf = [
   {
     schritt: '2',
     titel: 'Beratung mit Probeschuss',
-    text: 'Hautanalyse, Aufklärung und ein Probeschuss an Ihrer Wunschzone. So wissen Sie vor der ersten Behandlung, wie es sich anfühlt.',
+    text: 'Hautanalyse, Aufklärung und ein Probeschuss an Ihrer Wunschzone. Bei Behandlung inklusive; ein reiner Beratungstermin kostet 25 € und wird auf die erste Behandlung voll angerechnet.',
   },
   {
     schritt: '3',
@@ -117,7 +123,7 @@ const faqs = [
   },
   {
     q: 'Wie viele Sitzungen brauche ich?',
-    a: 'In der Regel 4 bis 6 Sitzungen im Abstand von 4 bis 8 Wochen. Haare wachsen in Zyklen, der Laser erreicht nur die Haare in der aktiven Wachstumsphase. Die genaue Zahl hängt von Haar- und Hauttyp ab und wird in der Beratung besprochen.',
+    a: '4 bis 6 Sitzungen im Abstand von 4 bis 8 Wochen. Haare wachsen in Zyklen, der Laser erreicht nur die Haare in der aktiven Wachstumsphase. Die genaue Zahl hängt von Haar- und Hauttyp ab und wird in der Beratung besprochen.',
   },
   {
     q: 'Funktioniert der Laser auch bei dunkler oder gebräunter Haut?',
@@ -129,7 +135,7 @@ const faqs = [
   },
   {
     q: 'Wo finde ich Sie in Frankfurt?',
-    a: 'Europa-Allee 41–43 im Europaviertel, wenige Minuten vom Hauptbahnhof und von der Messe. Parkplätze und Straßenbahn direkt vor der Tür.',
+    a: 'Europa-Allee 41–43 im Europaviertel. S-Bahn Frankfurt Messe 5 Minuten zu Fuß, U-Bahn Festhalle/Messe 3 Minuten, vom Hauptbahnhof 10 Minuten mit der S-Bahn. Parken im Parkhaus Skyline Plaza.',
   },
 ]
 
@@ -157,9 +163,7 @@ export const metadata: Metadata = createPageMetadata({
     'laserhaarentfernung frankfurt',
     'haare lasern frankfurt',
     'haarentfernung frankfurt',
-    'laser haarentfernung frankfurt preise',
     'laser haarentfernung europaviertel',
-    'dauerhafte haarentfernung frankfurt',
   ],
   openGraph: {
     title: 'Laser Haarentfernung Frankfurt | Demon (And) Angel',
@@ -181,7 +185,7 @@ export default function LaserHaarentfernungFrankfurtPage() {
           `Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €`,
           'Täglich 9–22 Uhr',
           'NiSV-zertifiziert · 4 Wellenlängen',
-          '5,0 Sterne bei Google',
+          STERNE,
         ]}
         primaryAction={{ label: 'Termin per WhatsApp', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
@@ -199,7 +203,7 @@ export default function LaserHaarentfernungFrankfurtPage() {
           <div className="text-center mb-12">
             <h2 className="section-heading">Warum Frankfurt bei uns lasert</h2>
             <p className="text-white/60 max-w-2xl mx-auto">
-              Sechs Gründe, die Sie bei anderen Frankfurter Anbietern nicht zusammen bekommen.
+              Sechs Gründe für Ihren Termin bei uns.
             </p>
           </div>
 
@@ -225,7 +229,27 @@ export default function LaserHaarentfernungFrankfurtPage() {
             </p>
           </div>
 
-          <div className="bg-white/5 backdrop-blur-lg rounded-2xl border border-white/10 overflow-hidden">
+          {/* Handy (< md): Karten statt Tabelle – die dreispaltige Tabelle ist bei 375 px breiter als der Bildschirm (Vorschau 02.11.) */}
+          <div className="md:hidden space-y-4">
+            {vergleich.map((zeile) => (
+              <div key={zeile.punkt} className="card">
+                <h3 className="text-base font-bold text-white mb-3">{zeile.punkt}</h3>
+                <p className="flex items-start gap-2 text-white mb-2">
+                  <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0 mt-0.5" />
+                  <span>
+                    <span className="text-white/50 text-sm block">Demon (and) Angel</span>
+                    {zeile.wir}
+                  </span>
+                </p>
+                <p className="text-white/60 pl-7">
+                  <span className="text-white/40 text-sm block">Andere Anbieter in Frankfurt</span>
+                  {zeile.andere}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="hidden md:block bg-white/5 backdrop-blur-lg rounded-2xl border border-white/10 overflow-x-auto">
             <table className="w-full text-left">
               <thead>
                 <tr className="bg-white/5 text-white/80">
@@ -251,9 +275,11 @@ export default function LaserHaarentfernungFrankfurtPage() {
             </table>
           </div>
           <p className="mt-4 text-sm text-white/50">
-            Vergleichswerte: öffentliche Preislisten und Öffnungszeiten von Frankfurter Laser-Studios und
-            Laserzentren, Stand {VERGLEICH_STAND}. Spannen nennen den günstigsten und den teuersten gefundenen
-            Anbieter. Unsere Preise gelten pro Behandlung, inklusive Mehrwertsteuer.
+            Vergleichswerte: öffentliche Preislisten und Öffnungszeiten von Laser-Studios und
+            Laserzentren in Frankfurt und Umgebung, Stand {VERGLEICH_STAND}. Spannen nennen den günstigsten und den
+            teuersten dort genannten Listenpreis; zeitlich befristete Rabatte und Vorkasse-Rabatte sind nicht
+            eingerechnet. Was „Ganzkörper" umfasst, definiert jeder Anbieter anders; bei Männerzonen ist die Summe der
+            Einzelzonen laut Preisliste angegeben. Unsere Preise gelten pro Behandlung, inklusive Mehrwertsteuer.
           </p>
         </div>
       </section>

@@ -13,6 +13,7 @@ const footerLinks = {
   ],
   information: [
     { name: 'Dauerhafte Haarentfernung', href: '/dauerhafte-haarentfernung-frankfurt' },
+    { name: 'Laser Haarentfernung Frankfurt', href: '/laser-haarentfernung-frankfurt' },
     { name: 'Warum Demon (And) Angel?', href: '/why-demonandangel' },
     { name: 'Preise', href: '/preise' },
     { name: 'Frankfurt Preise', href: '/laser-haarentfernung-frankfurt-preise' },

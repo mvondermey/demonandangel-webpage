@@ -1024,6 +1024,12 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <h3 className="text-xl font-bold text-white mb-4">Hilfreiche Artikel</h3>
               <ul className="space-y-3">
                 <li>
+                  <Link href="/laser-haarentfernung-frankfurt" className="text-purple-400 hover:text-purple-300 flex items-center gap-2">
+                    <ArrowRight className="h-4 w-4" />
+                    Laser Haarentfernung Frankfurt – Preise, Zeiten, Vergleich
+                  </Link>
+                </li>
+                <li>
                   <Link href="/wie-viele-sitzungen-laser-haarentfernung" className="text-purple-400 hover:text-purple-300 flex items-center gap-2">
                     <ArrowRight className="h-4 w-4" />
                     Wie viele Sitzungen sind nötig?
