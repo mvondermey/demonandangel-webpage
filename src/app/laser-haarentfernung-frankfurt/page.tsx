@@ -278,7 +278,7 @@ export default function LaserHaarentfernungFrankfurtPage() {
             Vergleichswerte: öffentliche Preislisten und Öffnungszeiten von Laser-Studios und
             Laserzentren in Frankfurt und Umgebung, Stand {VERGLEICH_STAND}. Spannen nennen den günstigsten und den
             teuersten dort genannten Listenpreis; zeitlich befristete Rabatte und Vorkasse-Rabatte sind nicht
-            eingerechnet. Was „Ganzkörper" umfasst, definiert jeder Anbieter anders; bei Männerzonen ist die Summe der
+            eingerechnet. Was „Ganzkörper“ umfasst, definiert jeder Anbieter anders; bei Männerzonen ist die Summe der
             Einzelzonen laut Preisliste angegeben. Unsere Preise gelten pro Behandlung, inklusive Mehrwertsteuer.
           </p>
         </div>
