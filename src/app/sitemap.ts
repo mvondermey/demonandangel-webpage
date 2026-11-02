@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     '',
     '/dauerhafte-haarentfernung-frankfurt',
+    '/laser-haarentfernung-frankfurt',
     '/preise',
     '/laser-haarentfernung-frankfurt-preise',
     '/kontakt',
