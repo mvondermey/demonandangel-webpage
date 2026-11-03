@@ -343,7 +343,12 @@ export default function LaserHaarentfernungFrankfurtPage() {
 
       {/* Echte Google-Rezensionen, siehe src/lib/reviews.ts */}
       <section className="py-16">
-        <GoogleReviews limit={3} heading="Das sagen unsere Kundinnen und Kunden" withSection={false} />
+        <GoogleReviews
+          limit={3}
+          authors={['thomas hoarau', 'Ella Ella', 'Johanna Gutjahr']}
+          heading="Das sagen unsere Kundinnen und Kunden"
+          withSection={false}
+        />
       </section>
 
       {/* FAQ */}

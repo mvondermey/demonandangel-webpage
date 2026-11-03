@@ -1116,7 +1116,12 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
       </section>
 
       {/* Kundenbewertungen - Daten aus dem Google-Profil, siehe src/lib/reviews.ts */}
-      <GoogleReviews limit={3} heading="Das sagen unsere Kunden" withSection={false}>
+      <GoogleReviews
+        limit={3}
+        authors={['thomas hoarau', 'Ella Ella', 'Johanna Gutjahr']}
+        heading="Das sagen unsere Kunden"
+        withSection={false}
+      >
         <Link
           href="/bewertungen"
           className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300"

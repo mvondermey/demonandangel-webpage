@@ -862,7 +862,7 @@ export default function Home() {
         </div>
       </section>
       {/* Google Reviews - Teaser (Daten aus src/lib/reviews.ts) */}
-      <GoogleReviews limit={3}>
+      <GoogleReviews limit={3} authors={['thomas hoarau', 'Ella Ella', 'Johanna Gutjahr']}>
         <Link href="/bewertungen" className="btn-secondary inline-flex items-center gap-2">
           Alle Bewertungen lesen
           <ArrowRight className="h-5 w-5" />
