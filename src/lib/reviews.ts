@@ -1,15 +1,14 @@
 /**
  * Zentrale Wahrheit für alle Google-Bewertungs-Angaben auf der Website.
  *
- * Die Daten kommen aus src/data/google-reviews.json. Diese Datei wird von
- * tools/google-reviews/fetch_google_reviews.py aus der Google Places API
- * befuellt (täglicher Cron auf der Build-Maschine, danach Rebuild + Deploy).
- * Dadurch erscheinen neue Rezensionen automatisch und die Bewertungszahl kann
- * nicht mehr veralten.
+ * Die Daten kommen aus src/data/google-reviews.json. Quelle ist die
+ * Google-Business-Profile-API (gbp.py auf der trading-box, `status` und
+ * `reviews`); der PO-Lauf trägt Zähler und neue Karten von Hand nach,
+ * fetchedAt = Zeitpunkt des API-Abrufs. Karten nur für Rezensionen mit Text,
+ * neueste zuerst. Den früheren Places-API-Fetcher (max. 5 Karten) gibt es
+ * seit 03.11.2026 nicht mehr.
  *
- * Solange source === 'manual' steht, stammen Bewertung und Anzahl aus einer
- * Handprüfung auf Google Maps (Datum: fetchedAt) und die Rezensionsliste ist
- * leer. Nie wieder Zahlen an anderer Stelle hart codieren - eine zu hohe
+ * Nie wieder Zahlen an anderer Stelle hart codieren - eine zu hohe
  * Bewertungszahl ist eine irreführende geschäftliche Handlung (UWG).
  *
  * Google-Profil: Place-ID ChIJjeSPbBBkFkcRpF1LLwOHGCE
@@ -34,18 +33,10 @@ export const GOOGLE_RATING = data.rating
 /** Anzahl der Google-Rezensionen. */
 export const GOOGLE_REVIEW_COUNT = data.userRatingCount
 
-/**
- * Rezensionen mit Text, neueste zuerst.
- * Google liefert über die Places API maximal fünf Stück - das ist eine
- * Grenze der API, keine Einstellung. Mehr gäbe es nur über die
- * Business-Profile-API (separates Freischaltungsverfahren).
- */
+/** Rezensionen mit Text, neueste zuerst (Karten auf /bewertungen/ und per `authors` auf den Landingpages). */
 export const GOOGLE_REVIEWS = (data.reviews ?? []) as unknown as GoogleReview[]
 
-/** true, sobald die Daten aus der Places API stammen (statt aus Handprüfung). */
-export const GOOGLE_REVIEWS_ARE_LIVE = data.source === 'places-api'
-
-/** Zeitpunkt der letzten Aktualisierung (ISO, UTC). */
+/** Zeitpunkt des letzten API-Abrufs (ISO, UTC). */
 export const GOOGLE_REVIEWS_FETCHED_AT = data.fetchedAt
 
 /** Öffentliches Maps-Profil (alle Rezensionen lesen). */
