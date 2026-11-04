@@ -1,17 +1,28 @@
 {
   "source": "business-profile",
-  "fetchedAt": "2026-11-03T10:16:36Z",
+  "fetchedAt": "2026-11-04T07:02:11Z",
   "placeId": "ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "rating": 5.0,
-  "userRatingCount": 34,
+  "userRatingCount": 35,
   "googleMapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "reviews": [
+    {
+      "id": "bp-be-linda",
+      "rating": 5,
+      "text": "meine behandlung läuft bei anja, ich hatte schon mehrere sitzungen und bin sehr zufrieden! das haarwachstum ist deutlich weniger und die atmosphäre ist super, kann das studio nur weiterempfehlen. ❤️",
+      "publishTime": "2026-11-03T19:53:00Z",
+      "relativeTime": "vor einem Tag",
+      "authorName": "Be Linda",
+      "authorPhotoUri": "",
+      "authorUri": "",
+      "reviewUri": ""
+    },
     {
       "id": "bp-thomas-hoarau",
       "rating": 5,
       "text": "Ich gehe alle zwei Monate zur Laserbehandlung und fühle mich hier rundum wohl. Das Team ist sehr professionell, freundlich und nimmt sich Zeit für meine Fragen und individuellen Bedürfnisse. Bei mir wurden beispielsweise verschiedene Einstellungen ausprobiert und angepasst – und die Behandlung funktioniert wirklich tipptopp! Besonders schätze ich die herzliche Beratung und die aufmerksame Betreuung. Ich habe vorher schon andere Laserstudios besucht und kann deshalb aus eigener Erfahrung sagen: Hier komme ich wirklich gerne hin und freue mich auf jeden Termin. Eine klare Empfehlung – zu 100 %! 😊",
       "publishTime": "2026-11-02T18:46:28Z",
-      "relativeTime": "vor einem Tag",
+      "relativeTime": "vor 2 Tagen",
       "authorName": "thomas hoarau",
       "authorPhotoUri": "",
       "authorUri": "",
