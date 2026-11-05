@@ -46,6 +46,16 @@ function Stars({ count, size = 'h-5 w-5' }: { count: number; size?: string }) {
   )
 }
 
+const MONTHS = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
+
+// Monat + Jahr aus publishTime statt des statischen relativeTime-Labels,
+// das nach dem Build einfriert ("vor einem Tag" stünde sonst wochenlang da).
+function reviewMonth(review: GoogleReview) {
+  const m = /^(\d{4})-(\d{2})/.exec(review.publishTime)
+  if (!m) return review.relativeTime
+  return `${MONTHS[Number(m[2]) - 1]} ${m[1]}`
+}
+
 function Avatar({ review }: { review: GoogleReview }) {
   const [failed, setFailed] = useState(false)
   const initials = review.authorName
@@ -96,7 +106,7 @@ function ReviewCard({ review }: { review: GoogleReview }) {
           ) : (
             <h4 className="text-lg font-semibold text-white">{review.authorName}</h4>
           )}
-          <p className="text-sm text-white/50">{review.relativeTime}</p>
+          <p className="text-sm text-white/50">{reviewMonth(review)}</p>
         </div>
         <GoogleLogo className="h-6 w-6 opacity-50" />
       </div>
