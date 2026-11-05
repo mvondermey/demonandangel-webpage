@@ -2,7 +2,7 @@
 
 /**
  * Zeigt die Google-Bewertungen an - ausschliesslich mit Daten aus
- * src/lib/reviews.ts (Quelle: Google Places API, siehe tools/google-reviews).
+ * src/lib/reviews.ts (Quelle: Google-Business-Profile-API via gbp.py, Nachzug von Hand im PO-Lauf).
  *
  * Wichtig: Hier dürfen NIE ausgedachte Kundenstimmen stehen. Bis Ende August
  * 2026 standen an dieser Stelle Platzhalter-Testimonials aus dem Template,
