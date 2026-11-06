@@ -52,7 +52,7 @@ const MONTHS = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'A
 // das nach dem Build einfriert ("vor einem Tag" stünde sonst wochenlang da).
 function reviewMonth(review: GoogleReview) {
   const m = /^(\d{4})-(\d{2})/.exec(review.publishTime)
-  if (!m) return review.relativeTime
+  if (!m || !MONTHS[Number(m[2]) - 1]) return review.relativeTime
   return `${MONTHS[Number(m[2]) - 1]} ${m[1]}`
 }
 

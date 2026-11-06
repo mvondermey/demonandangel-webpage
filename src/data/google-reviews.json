@@ -98,7 +98,7 @@
       "id": "bp-melli",
       "rating": 5,
       "text": "Ich bin nun seit etwas mehr als einem Jahr bei Anja und absolut zufrieden – ich bin so glücklich, dass ich sie gefunden habe! 🙏 Ich hatte früher oft Probleme mit eingewachsenen Haaren, doch seit der Laser-Haarentfernung sind diese komplett verschwunden. Vor allem im Sommer ist das für mich ein absoluter Game Changer. Anja selbst ist ein Goldschatz: herzlich, sympathisch und einfach ein toller Mensch. Man fühlt sich bei ihr sofort wohl, die Behandlungen sind super angenehm und gleichzeitig genieße ich jedes Mal die Gespräche mit ihr. Auch das Preis-Leistungs-Verhältnis ist absolut unschlagbar. Eine absolute Herzensempfehlung! 🤍",
-      "publishTime": "2025-09-20T00:00:00Z",
+      "publishTime": "2025-09-14T11:42:00Z",
       "relativeTime": "vor einem Jahr",
       "authorName": "Melli",
       "authorPhotoUri": "",
@@ -172,17 +172,6 @@
       "reviewUri": ""
     },
     {
-      "id": "bp-veronika-sass",
-      "rating": 5,
-      "text": "Von Beginn an war ich von der Atmosphäre und dem Team begeistert. Jeder ist ausgesprochen freundlich, und die Behandlungen werden in sauberen, angenehmen Räumen durchgeführt. Das Personal nimmt sich ausreichend Zeit, um auf die individuelle Wünsche und Fragen einzugehen. Ich bin rundum zufrieden und empfehle dieses Erlebnis definitiv weiter!",
-      "publishTime": "2024-06-13T00:00:00Z",
-      "relativeTime": "vor 2 Jahren",
-      "authorName": "Veronika Sass",
-      "authorPhotoUri": "",
-      "authorUri": "https://www.google.com/maps/contrib/105581312126176976482/reviews",
-      "reviewUri": ""
-    },
-    {
       "id": "bp-linda-marten",
       "rating": 5,
       "text": "Ich hatte eine ausgezeichnete Erfahrung bei Demon and angel gemacht! Ich bin sehr zufrieden und würde das Studio in Frankfurt definitiv weiterempfehlen. Alle Mitarbeiter waren äußerst freundlich und haben ihren Job großartig gemacht! Absolut top!",
@@ -202,17 +191,6 @@
       "authorName": "Natascha klein",
       "authorPhotoUri": "",
       "authorUri": "https://www.google.com/maps/contrib/113340129843776637963/reviews",
-      "reviewUri": ""
-    },
-    {
-      "id": "bp-basti",
-      "rating": 5,
-      "text": "Seit ungefähr drei Monaten besuche ich dieses Studio für Laser-Haarentfernungen und ich kann diesen Service nur wärmstens empfehlen! Die erste Beratung war ausgezeichnet, und ich bin weiterhin in Behandlung. Sie kümmern sich so gut um mein Wohlbefinden und stellen sicher, dass es mir während und nach der Behandlung gut geht.",
-      "publishTime": "2024-06-08T00:00:00Z",
-      "relativeTime": "vor 2 Jahren",
-      "authorName": "Basti",
-      "authorPhotoUri": "",
-      "authorUri": "https://www.google.com/maps/contrib/101446214624091919995/reviews",
       "reviewUri": ""
     },
     {
@@ -334,6 +312,28 @@
       "authorName": "LindaS",
       "authorPhotoUri": "",
       "authorUri": "https://www.google.com/maps/contrib/117122764484796811851/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-basti",
+      "rating": 5,
+      "text": "Seit ungefähr drei Monaten besuche ich dieses Studio für Laser-Haarentfernungen und ich kann diesen Service nur wärmstens empfehlen! Die erste Beratung war ausgezeichnet, und ich bin weiterhin in Behandlung. Sie kümmern sich so gut um mein Wohlbefinden und stellen sicher, dass es mir während und nach der Behandlung gut geht.",
+      "publishTime": "2024-05-22T05:43:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Basti",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/101446214624091919995/reviews",
+      "reviewUri": ""
+    },
+    {
+      "id": "bp-veronika-sass",
+      "rating": 5,
+      "text": "Von Beginn an war ich von der Atmosphäre und dem Team begeistert. Jeder ist ausgesprochen freundlich, und die Behandlungen werden in sauberen, angenehmen Räumen durchgeführt. Das Personal nimmt sich ausreichend Zeit, um auf die individuelle Wünsche und Fragen einzugehen. Ich bin rundum zufrieden und empfehle dieses Erlebnis definitiv weiter!",
+      "publishTime": "2024-05-21T07:53:00Z",
+      "relativeTime": "vor 2 Jahren",
+      "authorName": "Veronika Sass",
+      "authorPhotoUri": "",
+      "authorUri": "https://www.google.com/maps/contrib/105581312126176976482/reviews",
       "reviewUri": ""
     }
   ]
