@@ -155,6 +155,7 @@ export default function Home() {
                 <li>• Oberlippe – {PREIS.oberlippe}€</li>
                 <li>• Kinn – {PREIS.kinnOderKiefer}€</li>
                 <li>• Wangen – {PREIS.wangen}€</li>
+                <li>• Ohren – {PREIS.ohren}€</li>
                 <li>• Hals – {PREIS.hals}€</li>
                 <li>• Gesicht komplett – {PREIS.gesichtKomplett}€</li>
                 <li>• Seitenbart (Männer)</li>

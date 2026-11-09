@@ -8,6 +8,8 @@ export const PREIS = {
   // Gesicht
   oberlippe: 29,
   wangen: 34,
+  // CEO-Ja 09.11.2026 (PO-Chat): Ohren (beide zusammen) zum Preis der Oberlippe; Ärzte- und Laserzentrum 49 € (gelesen 09.11.)
+  ohren: 29,
   kinnOderKiefer: 30,
   hals: 37,
   gesichtKomplett: 99, // Aktion
@@ -80,6 +82,7 @@ export const kategorien: PreisKategorie[] = [
       { zone: 'Gesicht komplett AKTION', preis: eur(PREIS.gesichtKomplett) },
       { zone: 'Oberlippe', preis: eur(PREIS.oberlippe) },
       { zone: 'Wangen', preis: eur(PREIS.wangen) },
+      { zone: 'Ohren', preis: eur(PREIS.ohren) },
       { zone: 'Kinn oder Kiefer', preis: eur(PREIS.kinnOderKiefer) },
       { zone: 'Hals', preis: eur(PREIS.hals) },
     ],

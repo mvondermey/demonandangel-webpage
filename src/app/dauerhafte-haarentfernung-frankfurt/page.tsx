@@ -718,6 +718,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
                 <li>• Oberlippe</li>
                 <li>• Kinn & Kiefer</li>
                 <li>• Wangen</li>
+                <li>• Ohren</li>
                 <li>• Augenbrauen (Formen)</li>
                 <li>• Hals</li>
                 <li>• Seitenbartbereich</li>
