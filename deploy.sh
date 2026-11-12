@@ -8,6 +8,14 @@ HOST="hosting234933@hosting234933.a2ebe.netcup.net"
 KEY="$HOME/.ssh/netcup_deploy"
 RSSH="ssh -o BatchMode=yes -i $KEY $HOST"
 
+# Nur "kein Argument" (voller Deploy) oder "--check" sind erlaubt; alles andere bricht ab,
+# damit z. B. "--help" nicht versehentlich live deployt (Vorfall 05.11.2026).
+if [ "$#" -gt 1 ] || { [ "$#" -eq 1 ] && [ "$1" != "--check" ]; }; then
+  echo "Unbekannter Aufruf: $*" >&2
+  echo "Erlaubt: deploy.sh (voller Deploy, nur nach CEO-Review) | deploy.sh --check" >&2
+  exit 2
+fi
+
 if [ "${1:-}" = "--check" ]; then
   echo "== CHECK: SSH =="
   $RSSH "echo SSH-OK && test -d demonandangel.eu/httpdocs && echo DOCROOT-OK"
