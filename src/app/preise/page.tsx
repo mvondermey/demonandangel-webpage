@@ -5,7 +5,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema, createOfferCatalogSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS, kategorien } from '@/lib/prices'
-import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
+import { waHref, TEL_HREF, WA_TEXTE, WA_KERN } from '@/lib/kontakt'
 
 const WA_TEXT = WA_TEXTE['/preise']
 
@@ -117,7 +117,18 @@ export default function PreisePage() {
                     <tbody>
                       {kategorie.zonen.map((item, index) => (
                         <tr key={item.zone} className={index % 2 === 0 ? 'bg-white/[0.02]' : ''}>
-                          <td className="py-4 px-6 text-white">{item.zone}</td>
+                          <td className="py-4 px-6 text-white">
+                            {item.zone}
+                            {/* Ä-21.11.: Anfrage je Zone (Antwort auf „Buchen“ je Zone beim Ärzte-Zentrum); Zone + Preis im Text, damit Anja sofort weiß, worum es geht */}
+                            <a
+                              href={waHref(`${WA_KERN}: ${item.zone} (${item.preis}). Wann hätten Sie einen Termin frei?`)}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="block text-sm text-white/50 hover:text-white underline underline-offset-2 mt-1"
+                            >
+                              Termin anfragen
+                            </a>
+                          </td>
                           <td className="py-4 px-6 text-right">
                             <div className="flex items-center justify-end gap-2">
                               {'altPreis' in item && item.altPreis && (
