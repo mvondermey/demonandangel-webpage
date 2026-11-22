@@ -120,11 +120,13 @@ export default function PreisePage() {
                           <td className="py-4 px-6 text-white">
                             {item.zone}
                             {/* Ä-21.11.: Anfrage je Zone (Antwort auf „Buchen“ je Zone beim Ärzte-Zentrum); Zone + Preis im Text, damit Anja sofort weiß, worum es geht */}
+                            {/* Zweit-Review 22.11.: Einzeiler-Kategorien (Kombis) tragen ihren Namen mit, z. B. „Männer-Kombi“ = Zählmarke Anfragen-Check */}
                             <a
-                              href={waHref(`${WA_KERN}: ${item.zone} (${item.preis}). Wann hätten Sie einen Termin frei?`)}
+                              href={waHref(`${WA_KERN}: ${kategorie.zonen.length === 1 && !item.zone.startsWith(kategorie.name) ? `${kategorie.name}: ${item.zone}` : item.zone} (${item.preis}). Wann hätten Sie einen Termin frei?`)}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="block text-sm text-white/50 hover:text-white underline underline-offset-2 mt-1"
+                              aria-label={`Termin anfragen: ${item.zone} per WhatsApp (neues Fenster)`}
+                              className="inline-block min-h-6 py-1 text-sm text-white/50 hover:text-white underline underline-offset-2 mt-1"
                             >
                               Termin anfragen
                             </a>
