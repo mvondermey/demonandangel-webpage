@@ -67,7 +67,7 @@ export default function MarketingHero({
             </div>
           ) : null}
 
-          <h1 className="mb-4 text-[clamp(1.9rem,9.6vw,2.25rem)] font-bold leading-tight [overflow-wrap:anywhere] sm:mb-6 sm:text-5xl sm:leading-none md:text-6xl md:leading-none">
+          <h1 className="mb-4 text-[clamp(1.7rem,8.8vw,2.25rem)] font-bold leading-tight hyphens-auto [overflow-wrap:anywhere] sm:mb-6 sm:text-5xl md:text-6xl">
             <span className="gradient-text">{title}</span>
           </h1>
 

@@ -47,7 +47,7 @@ export default function BewertungenPage() {
       />
       <MarketingHero
         eyebrow="Vertrauen durch echte Stimmen"
-        title="Kundenbewertungen aus Frankfurt"
+        title={'Kunden\u00ADbewertungen aus Frankfurt'}
         description="Lesen Sie, wie Kundinnen und Kunden unsere Beratung, Diskretion, Ergebnisse und Studioatmosphäre erlebt haben."
         highlights={[`${averageRating.toFixed(1)} Sterne`, `${totalReviews} Google Bewertungen`, 'Echte Erfahrungsberichte']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
