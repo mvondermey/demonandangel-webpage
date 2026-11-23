@@ -60,21 +60,21 @@ export default function MarketingHero({
       <div className="page-hero-glow page-hero-glow-primary" />
       <div className="page-hero-glow page-hero-glow-secondary" />
       <div className={`relative z-10 mx-auto max-w-6xl px-6 ${isCentered ? 'text-center' : ''}`}>
-        <div className={isCentered ? 'mx-auto max-w-4xl' : 'max-w-3xl'}>
+        <div className={`flex flex-col ${isCentered ? 'mx-auto max-w-4xl' : 'max-w-3xl'}`}>
           {eyebrow ? (
             <div className={`mb-6 flex ${isCentered ? 'justify-center' : ''}`}>
               <span className="page-eyebrow">{eyebrow}</span>
             </div>
           ) : null}
 
-          <h1 className="mb-6 text-5xl font-bold md:text-6xl">
+          <h1 className="mb-4 text-[clamp(1.7rem,8.8vw,2.25rem)] font-bold leading-tight hyphens-auto [overflow-wrap:anywhere] sm:mb-6 sm:text-5xl md:text-6xl">
             <span className="gradient-text">{title}</span>
           </h1>
 
-          <p className="page-hero-copy mb-8 text-xl md:text-2xl">{description}</p>
+          <p className="page-hero-copy mb-6 text-lg sm:mb-8 sm:text-xl md:text-2xl">{description}</p>
 
           {highlights.length > 0 ? (
-            <div className={`mb-8 flex flex-wrap gap-3 ${isCentered ? 'justify-center' : ''}`}>
+            <div className={`order-1 mt-6 flex flex-wrap gap-3 sm:order-none sm:mb-8 sm:mt-0 ${isCentered ? 'justify-center' : ''}`}>
               {highlights.map((highlight) => (
                 <span key={highlight} className="page-highlight-pill">
                   {highlight}
@@ -124,7 +124,7 @@ export default function MarketingHero({
           ) : null}
 
           {supportingLinks.length > 0 ? (
-            <div className={`mt-6 flex flex-wrap gap-3 text-sm ${isCentered ? 'justify-center' : ''}`}>
+            <div className={`order-2 mt-6 flex flex-wrap gap-3 text-sm sm:order-none ${isCentered ? 'justify-center' : ''}`}>
               {supportingLinks.map((link) => (
                 <Link key={link.href} href={link.href} className="page-support-link">
                   {link.label}

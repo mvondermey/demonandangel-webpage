@@ -221,6 +221,14 @@ body {
   padding-bottom: 4.5rem;
 }
 
+/* Handy: Knopf ohne Scrollen sichtbar (Vorlage Ä-23.11.) */
+@media (max-width: 639px) {
+  .page-hero {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+  }
+}
+
 .page-hero::before {
   content: '';
   position: absolute;
