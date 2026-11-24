@@ -8,7 +8,7 @@ import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS, eur } from '@/lib/prices'
 import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
-import { GOOGLE_RATING } from '@/lib/reviews'
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews'
 
 // Landingpage für das Suchwort „laser haarentfernung frankfurt" (Vorlage Ä-02.11., CEO-Ja 02.11.):
 // Ziel-URL der Kampagne `Search - Laser Haarentfernung` und organische Seite für denselben Begriff.
@@ -197,6 +197,24 @@ export default function LaserHaarentfernungFrankfurtPage() {
         ]}
         align="center"
       />
+
+      {/* Auf einen Blick: alle Eckdaten in einem Absatz, zitierfähig für Suchmaschinen und KI-Übersichten (Vorlage Ä-24.11.). Nur Fakten, die auf der Seite belegt sind; Preise aus prices.ts. */}
+      <section className="pt-12">
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="card">
+            <h2 className="text-xl font-bold text-white mb-3">Auf einen Blick</h2>
+            <p className="text-white/80 leading-relaxed">
+              Demon (and) Angel im Frankfurter Europaviertel (Europa-Allee 41–43, nahe Messe und Skyline Plaza) bietet
+              dauerhafte Laser-Haarentfernung für Frauen und Männer. Behandelt wird mit einem
+              4-Wellenlängen-Laser (755, 808, 940 und 1064 nm) bei allen Hauttypen I bis VI, schmerzfrei dank
+              Kontaktkühlung bis −36 °C. Festpreise ab {MIN_PREIS} € pro Zone: Achseln {PREIS.achseln} €, Beine komplett{' '}
+              {PREIS.beineKomplett} €, Rücken, Brust und Bauch für Männer {PREIS.kombiMaenner} €, Ganzkörper{' '}
+              {PREIS.ganzkoerper} €. 4 bis 6 Sitzungen im Abstand von 4 bis 8 Wochen, bezahlt wird pro Sitzung, ohne Abo
+              und ohne Paketzwang. Täglich 9–22 Uhr, {STERNE} ({GOOGLE_REVIEW_COUNT} Bewertungen).
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* Warum zu uns – die sechs Punkte, mit denen wir uns von Frankfurter Wettbewerbern unterscheiden */}
       <section className="py-16">
