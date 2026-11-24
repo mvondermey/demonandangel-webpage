@@ -22,21 +22,21 @@ const STERNE = `${GOOGLE_RATING.toFixed(1).replace('.', ',')} Sterne bei Google`
 const whatsappHref = waHref(WA_TEXT)
 
 // Vergleichswerte anderer Frankfurter Anbieter (Websites, gelesen 06.–29.10.2026, Quelle
-// playbook/demonandangel/WETTBEWERB.md: Ganzkörper-Untergrenze 259 € = removee, Obergrenze 599 € = Laderma;
-// Männer = Summe der Einzelzonen laut Preisliste, 198 € = Luminé, 547 € = Lunéa, ohne zeitlich befristete Rabatte).
+// playbook/demonandangel/WETTBEWERB.md: Ganzkörper-Untergrenze 149 € = SG Laserzentrum Frankfurt, Paket 1 ohne Rumpf, 24.11. (Paket 2 von Kopf bis Fuß dort 199 €), Obergrenze 599 € = Laderma;
+// Männer = Summe der Einzelzonen laut Preisliste, 178 € = SG Laserzentrum Frankfurt, Rücken 89 + Brust&Bauch 89, 24.11.; 547 € = Lunéa, ohne zeitlich befristete Rabatte).
 // Zweit-Review 02.11.: Spannen nur mit Fußtext (Anbieterzahl, Ganzkörper-Definition, Rabatte ausgeklammert).
 // Wer hier ändert, muss das Datum im Fußtext mitziehen.
-const VERGLEICH_STAND = '29.10.2026'
+const VERGLEICH_STAND = '29.10.2026, ergänzt 24.11.2026'
 const vergleich = [
   {
     punkt: 'Ganzkörper pro Behandlung',
     wir: `${eur(PREIS.ganzkoerper)} (Aktion, statt ${eur(PREIS.ganzkoerperAlt)})`,
-    andere: '259 € bis 599 €',
+    andere: '149 € bis 599 €, je nach Umfang',
   },
   {
     punkt: 'Männer: Rücken, Brust & Bauch',
     wir: `${eur(PREIS.kombiMaenner)} Festpreis für alle vier Zonen in einem Termin`,
-    andere: 'Einzelpreise je Zone – in Summe 198 € bis 547 €',
+    andere: 'Einzelpreise je Zone – in Summe 178 € bis 547 €',
   },
   {
     punkt: 'Öffnungszeiten',
