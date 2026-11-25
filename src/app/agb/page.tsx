@@ -166,7 +166,7 @@ export default function AGBPage() {
 
           <div className="card">
             <p className="text-white/60 text-sm">
-              Stand: Februar 2026
+              Stand: November 2026
             </p>
           </div>
         </div>
