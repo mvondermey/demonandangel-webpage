@@ -21,22 +21,25 @@ const WA_TEXT = WA_TEXTE['/laser-haarentfernung-frankfurt']
 const STERNE = `${GOOGLE_RATING.toFixed(1).replace('.', ',')} Sterne bei Google`
 const whatsappHref = waHref(WA_TEXT)
 
-// Vergleichswerte anderer Frankfurter Anbieter (Websites, gelesen 06.–29.10.2026, Quelle
-// playbook/demonandangel/WETTBEWERB.md: Ganzkörper-Untergrenze 259 € = removee, Obergrenze 599 € = Laderma;
-// Männer = Summe der Einzelzonen laut Preisliste, 198 € = Luminé, 547 € = Lunéa, ohne zeitlich befristete Rabatte).
-// Zweit-Review 02.11.: Spannen nur mit Fußtext (Anbieterzahl, Ganzkörper-Definition, Rabatte ausgeklammert).
+// Vergleichswerte anderer Frankfurter Anbieter (Websites, gelesen 06.–29.10. und 24./25.11.2026; Quellen:
+// playbook/demonandangel/WETTBEWERB.md + WETTBEWERB_ANALYSE_29_10.md, Zweit-Review 25.11.).
+// Ganzkörper: 149 € = SG Laserzentrum Paket 1 (ohne Rumpf; Paket 2 Kopf bis Fuß 199 €), 884 € = Era Esthetic Herren.
+// Männer: 178 € = SG Laserzentrum Rücken 89 + Brust&Bauch 89; 547 € = Lunéa Einzelzonen 189 + 219 + 139.
+// Pakete anderer Anbieter mit diesen Zonen liegen dazwischen (SG 179, Luminé 200, Haarfreiheit 279, Lunéa 309, Era 399).
+// Ohne zeitlich befristete Rabatte.
+// Zweit-Review 02.11.: Spannen nur mit Fußtext (Ganzkörper-Definition, Rabatte ausgeklammert).
 // Wer hier ändert, muss das Datum im Fußtext mitziehen.
-const VERGLEICH_STAND = '29.10.2026'
+const VERGLEICH_STAND = '29.10.2026, Preise ergänzt 25.11.2026'
 const vergleich = [
   {
     punkt: 'Ganzkörper pro Behandlung',
     wir: `${eur(PREIS.ganzkoerper)} (Aktion, statt ${eur(PREIS.ganzkoerperAlt)})`,
-    andere: '259 € bis 599 €',
+    andere: '149 € bis 884 €, je nach Umfang',
   },
   {
     punkt: 'Männer: Rücken, Brust & Bauch',
     wir: `${eur(PREIS.kombiMaenner)} Festpreis für alle vier Zonen in einem Termin`,
-    andere: 'Einzelpreise je Zone – in Summe 198 € bis 547 €',
+    andere: 'Zonen einzeln oder als Paket: 178 € bis 547 €',
   },
   {
     punkt: 'Öffnungszeiten',
@@ -279,8 +282,8 @@ export default function LaserHaarentfernungFrankfurtPage() {
             Vergleichswerte: öffentliche Preislisten und Öffnungszeiten von Laser-Studios und
             Laserzentren in Frankfurt und Umgebung, Stand {VERGLEICH_STAND}. Spannen nennen den günstigsten und den
             teuersten dort genannten Listenpreis; zeitlich befristete Rabatte und Vorkasse-Rabatte sind nicht
-            eingerechnet. Was „Ganzkörper“ umfasst, definiert jeder Anbieter anders; bei Männerzonen ist die Summe der
-            Einzelzonen laut Preisliste angegeben. Unsere Preise gelten pro Behandlung, inklusive Mehrwertsteuer.
+            eingerechnet. Was „Ganzkörper“ umfasst, definiert jeder Anbieter anders; bei Männern sind
+            Einzelzonen zusammengerechnet oder Pakete berücksichtigt, die Rücken, Brust und Bauch enthalten. Unsere Preise gelten pro Behandlung, inklusive Mehrwertsteuer.
           </p>
         </div>
       </section>
