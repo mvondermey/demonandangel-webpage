@@ -105,7 +105,7 @@ export default function TechnologiePage() {
               Die Alexandrit-Wellenlänge eignet sich besonders für helles und dünnes Haar, die Diodenlaser-Wellenlänge 808nm ist eine klassische Lösung für mittlere Haarstärken, 940nm ergänzt sie als zusätzliche Stufe zwischen 808nm und 1064nm, und die Yag-Wellenlänge bietet eine fokussierte Lösung für dunklere Hauttypen.
             </p>
             <p className="text-xl text-white/70">
-              Verabschieden Sie sich von lästigen Haaren an Armen, Beinen oder im Intimbereich und genießen Sie seidig glatte Haut nach nur 4 Anwendungen. Mit dem 4-Wellenlängen-Diodenlaser erreichen Sie ein ganzheitliches und dauerhaftes Ergebnis der Haarentfernung. Entdecken Sie die Vorteile unserer innovativen Technologie und lassen Sie sich von uns begeistern.
+              Verabschieden Sie sich von lästigen Haaren an Armen, Beinen oder im Intimbereich und genießen Sie seidig glatte Haut nach nur 4 bis 6 Anwendungen. Mit dem 4-Wellenlängen-Diodenlaser erreichen Sie ein ganzheitliches und dauerhaftes Ergebnis der Haarentfernung. Entdecken Sie die Vorteile unserer innovativen Technologie und lassen Sie sich von uns begeistern.
             </p>
           </div>
         </div>
@@ -177,7 +177,7 @@ export default function TechnologiePage() {
       <section className="py-24 bg-white/5">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="section-heading">Warum sind 4 Behandlungen nötig?</h2>
+            <h2 className="section-heading">Warum sind 4 bis 6 Behandlungen nötig?</h2>
             <p className="text-white/60 max-w-3xl mx-auto">
               Der Haarwuchs durchläuft drei Phasen. Der Laser kann nur Haare in der aktiven Wachstumsphase behandeln.
             </p>
