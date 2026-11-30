@@ -71,7 +71,7 @@ export default function MarketingHero({
             <span className="gradient-text">{title}</span>
           </h1>
 
-          <p className="page-hero-copy mb-6 text-lg sm:mb-8 sm:text-xl md:text-2xl">{description}</p>
+          <p className={`page-hero-copy mb-6 text-lg sm:mb-8 sm:text-xl md:text-2xl ${isCentered ? 'mx-auto' : ''}`}>{description}</p>
 
           {highlights.length > 0 ? (
             <div className={`order-1 mt-6 flex flex-wrap gap-3 sm:order-none sm:mb-8 sm:mt-0 ${isCentered ? 'justify-center' : ''}`}>

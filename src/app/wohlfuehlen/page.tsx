@@ -177,7 +177,7 @@ export default function WohlfuehlenPage() {
           </div>
           
           <div className="text-center mt-8">
-            <div className="inline-flex items-center gap-4 bg-white/5 backdrop-blur-lg rounded-full px-6 py-3 border border-white/10">
+            <div className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 sm:gap-4 bg-white/5 backdrop-blur-lg rounded-full px-4 sm:px-6 py-3 border border-white/10">
               <div className="flex items-center gap-2">
                 <div className="w-2 h-2 rounded-full bg-demon-400" />
                 <span className="text-white/60 text-sm">Stärke</span>
