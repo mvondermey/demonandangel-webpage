@@ -1,11 +1,22 @@
 {
   "source": "business-profile",
-  "fetchedAt": "2026-11-05T07:12:09Z",
+  "fetchedAt": "2026-12-05T07:02:06Z",
   "placeId": "ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "rating": 5.0,
-  "userRatingCount": 36,
+  "userRatingCount": 37,
   "googleMapsUri": "https://www.google.com/maps/place/?q=place_id:ChIJjeSPbBBkFkcRpF1LLwOHGCE",
   "reviews": [
+    {
+      "id": "bp-sena-dogancay",
+      "rating": 5,
+      "text": "Die liebe Anja ist sehr freundlich und kompetent. Es ist eine wunderschöne Ästhetik, ihre Lasermaschine ist hervorragend und sie ist sehr empathisch während der Behandlung. Ihre Preise sind fair. Kann ich nur bedenklos weiterempfehlen😊",
+      "publishTime": "2026-12-04T12:23:00Z",
+      "relativeTime": "vor einem Tag",
+      "authorName": "Sena Dogancay",
+      "authorPhotoUri": "",
+      "authorUri": "",
+      "reviewUri": ""
+    },
     {
       "id": "bp-s-m",
       "rating": 5,
