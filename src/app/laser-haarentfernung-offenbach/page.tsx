@@ -13,14 +13,14 @@ import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 // unter Schnitt), weil keine Seite Offenbach nennt. Wir haben KEIN Studio in Offenbach –
 // die Seite sagt das offen und beschreibt den Weg ins Frankfurter Europaviertel.
 // Preise ausschließlich aus prices.ts. Kein Wettbewerber wird genannt.
-// Anfahrt: S1/S2 Offenbach–Frankfurt Hbf laut offenbach.de (Linienfahrpläne, gelesen 06.12.2026);
+// Anfahrt: S-Bahn Offenbach–Frankfurt Hbf (offenbach.de Linienfahrpläne, 06.12.2026), bewusst ohne Liniennummern;
 // Angaben ab Hauptbahnhof/Messe wie auf der Frankfurt-Seite. Bewusst keine Fahrzeit ab Offenbach.
 
 const WA_TEXT = WA_TEXTE['/laser-haarentfernung-offenbach']
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-offenbach',
-  title: `Laser Haarentfernung Offenbach – ab ${MIN_PREIS} € im Studio Frankfurt`,
+  title: `Laser Haarentfernung für Offenbach – Studio Frankfurt, ab ${MIN_PREIS} €`,
   description: `Dauerhafte Haarentfernung für Offenbach: Studio im Frankfurter Europaviertel, mit der S-Bahn erreichbar. Achseln ${PREIS.achseln} €, Intimzone ${PREIS.intimzone} €, Ganzkörper ${PREIS.ganzkoerper} €. Schmerzfrei, ohne Abo.`,
   keywords: ['laser haarentfernung offenbach', 'haarentfernung offenbach', 'dauerhafte haarentfernung offenbach', 'haare lasern offenbach'],
   openGraph: {
@@ -43,7 +43,7 @@ const gruende = [
   'Festpreis pro Sitzung – ohne Abo, ohne Paketzwang',
   'Schmerzfrei dank Kühlung bis −36 °C',
   'Vier Wellenlängen für alle Hauttypen, auch dunkle und gebräunte Haut',
-  'Beratung mit Probeschuss in der ersten Behandlung inklusive',
+  'Beratung mit Probeschuss bei der ersten Behandlung inklusive',
   'Täglich von 9 bis 22 Uhr geöffnet – Termine auch nach Feierabend',
   'Für Frauen und Männer',
 ]
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: 'Wie komme ich von Offenbach zu Ihnen?',
-    a: 'Mit der S-Bahn (S1 oder S2) von Offenbach zum Frankfurter Hauptbahnhof. Von dort sind es 10 Minuten mit der S-Bahn; die Station Frankfurt Messe liegt 5 Minuten zu Fuß vom Studio. Mit dem Auto parken Sie im Parkhaus Skyline Plaza direkt nebenan.',
+    a: 'Mit der S-Bahn von Offenbach zum Frankfurter Hauptbahnhof. Von dort sind es 10 Minuten mit der S-Bahn; die Station Frankfurt Messe liegt 5 Minuten zu Fuß vom Studio. Mit dem Auto parken Sie im Parkhaus Skyline Plaza direkt nebenan.',
   },
   {
     q: 'Was kostet die Laser Haarentfernung?',
@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: 'Lohnt sich der Weg für eine kleine Zone?',
-    a: 'Eine Oberlippe oder die Achseln sind in 10 bis 15 Minuten behandelt. Der Termin passt auf den Weg zur Arbeit, zum Einkaufen im Skyline Plaza oder auf den Abend – wir haben bis 22 Uhr geöffnet.',
+    a: 'Eine Oberlippe oder die Achseln sind in 10 bis 15 Minuten behandelt. Wir haben täglich bis 22 Uhr geöffnet – der Termin passt auch auf den Abend.',
   },
 ]
 
@@ -83,7 +83,7 @@ const faqSchema = {
 
 const breadcrumbSchema = createBreadcrumbSchema([
   { name: 'Startseite', path: '/' },
-  { name: 'Laser Haarentfernung Offenbach', path: '/laser-haarentfernung-offenbach' },
+  { name: 'Laser Haarentfernung für Offenbach', path: '/laser-haarentfernung-offenbach' },
 ])
 
 export default function OffenbachPage() {
@@ -172,7 +172,7 @@ export default function OffenbachPage() {
             </div>
             <ul className="space-y-3 text-white/80">
               <li>
-                <strong className="text-white">S-Bahn:</strong> Mit der S1 oder S2 von Offenbach zum Frankfurter Hauptbahnhof.
+                <strong className="text-white">S-Bahn:</strong> Von Offenbach zum Frankfurter Hauptbahnhof.
                 Von dort 10 Minuten mit der S-Bahn; die Station Frankfurt Messe liegt 5 Minuten zu Fuß vom Studio.
               </li>
               <li>
