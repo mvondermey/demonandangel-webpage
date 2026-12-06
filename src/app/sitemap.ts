@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '',
     '/dauerhafte-haarentfernung-frankfurt',
     '/laser-haarentfernung-frankfurt',
+    '/laser-haarentfernung-offenbach',
     '/preise',
     '/laser-haarentfernung-frankfurt-preise',
     '/kontakt',

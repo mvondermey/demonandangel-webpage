@@ -47,6 +47,8 @@ export const WA_TEXTE: Record<string, string> = {
   '/kann-laser-haarentfernung-verbrennen': WA_KERN + '. Ich habe vorher eine Frage zur Sicherheit für meine Haut.',
   // Landingpage Ä-02.11. (Ziel der Kampagne `Search - Laser Haarentfernung`); „Frankfurt-Seite“ = Zählmarke für den Anfragen-Check
   '/laser-haarentfernung-frankfurt': WA_KERN + ' (Frankfurt-Seite).',
+  // „Offenbach-Seite“ = Zählmarke für den Anfragen-Check (Landingpage W-06.12.)
+  '/laser-haarentfernung-offenbach': WA_KERN + ' (Offenbach-Seite).',
   '/laser-haarentfernung-frankfurt-preise': WA_KERN + '. Was würde das bei mir ungefähr kosten?',
   '/laser-haarentfernung-frauen': WA_KERN + ' für Frauen.',
   // Englische Testseite: eigener Satz, damit Anja im Postfach sofort sieht,
