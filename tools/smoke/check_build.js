@@ -265,6 +265,73 @@ if (vorhanden.includes('/preise')) {
 }
 
 // ---------------------------------------------------------------------------
+// 7b. llms.txt - wird aus prices.ts/reviews.ts erzeugt (src/app/llms.txt/route.ts).
+//     Fehlt sie oder weicht eine Zahl ab, ist der Generator kaputt.
+// ---------------------------------------------------------------------------
+{
+  const llmsPfad = path.join(OUT, 'llms.txt')
+  geprueft++
+  if (!fs.existsSync(llmsPfad) || !fs.statSync(llmsPfad).isFile()) {
+    fehler('llms.txt fehlt im Build (src/app/llms.txt/route.ts).')
+  } else {
+    const llms = fs.readFileSync(llmsPfad, 'utf8')
+    geprueft++
+    if (!llms.startsWith('# Demon (and) Angel')) {
+      fehler('llms.txt: beginnt nicht mit der Ueberschrift.')
+    }
+    geprueft++
+    const m = llms.match(/\((\d+) Bewertungen\)/)
+    if (!m || Number(m[1]) !== reviews.userRatingCount) {
+      fehler(
+        `llms.txt: Bewertungszahl ${m ? m[1] : 'fehlt'}, google-reviews.json sagt ` +
+        `${reviews.userRatingCount}. Vor dem Deployment neu bauen.`
+      )
+    }
+    // Jeder Preis, der auf /preise steht, muss auch in llms.txt stehen. Ein
+    // PREIS-Schluessel, den /preise (noch) nicht zeigt, blockiert nicht.
+    const preisText = vorhanden.includes('/preise')
+      ? sichtbarerText(fs.readFileSync(htmlPfad('/preise'), 'utf8'))
+      : ''
+    for (const [schluessel, wert] of Object.entries(preise)) {
+      const re = new RegExp(`(?<!\\d)${wert}\\s*€`)
+      if (!re.test(preisText)) continue
+      geprueft++
+      if (!re.test(llms)) {
+        fehler(`llms.txt: Preis ${wert} EUR (${schluessel}) steht auf /preise, fehlt aber in llms.txt.`)
+      }
+    }
+    // Jede Zone der Preisliste (kategorien in prices.ts) muss namentlich vorkommen.
+    for (const zm of preisTs.matchAll(/zone:\s*'([^']+)'/g)) {
+      geprueft++
+      if (!llms.includes(zm[1])) {
+        fehler(`llms.txt: Zone "${zm[1]}" aus prices.ts fehlt.`)
+      }
+    }
+    // Feste Angaben gegen ihre Quellen: Schema in layout.tsx, Text auf /preise.
+    const layoutTs = fs.readFileSync(path.join(SRC, 'app', 'layout.tsx'), 'utf8')
+    const feste = [
+      [/streetAddress:\s*'Europa-Allee 41-43'/, 'Europa-Allee 41-43', 'Adresse'],
+      [/opens:\s*'09:00'/, '09:00', 'Oeffnung'],
+      [/closes:\s*'22:00'/, '22:00', 'Schliessung'],
+    ]
+    for (const [quelle, imText, name] of feste) {
+      geprueft++
+      if (!quelle.test(layoutTs) || !llms.includes(imText)) {
+        fehler(`llms.txt: ${name} "${imText}" passt nicht mehr zu layout.tsx - route.ts anpassen.`)
+      }
+    }
+    geprueft++
+    if (preisText && !/25\s*€/.test(preisText)) {
+      fehler('llms.txt nennt 25 EUR Beratung, /preise nicht mehr - route.ts anpassen.')
+    }
+    geprueft++
+    if (/undefined|NaN|\[object/.test(llms)) {
+      fehler('llms.txt: enthaelt undefined/NaN - Generator pruefen.')
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
 // 8. Wellenlaengen — eine Zahl, ueberall dieselbe
 //
 // CEO-Entscheid 09.09.2026: "Wir lassen es bei 810 nm wenn es so ueberall
