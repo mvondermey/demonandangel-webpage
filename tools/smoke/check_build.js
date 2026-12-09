@@ -265,6 +265,42 @@ if (vorhanden.includes('/preise')) {
 }
 
 // ---------------------------------------------------------------------------
+// 7b. llms.txt - wird aus prices.ts/reviews.ts erzeugt (src/app/llms.txt/route.ts).
+//     Fehlt sie oder weicht eine Zahl ab, ist der Generator kaputt.
+// ---------------------------------------------------------------------------
+{
+  const llmsPfad = path.join(OUT, 'llms.txt')
+  geprueft++
+  if (!fs.existsSync(llmsPfad) || !fs.statSync(llmsPfad).isFile()) {
+    fehler('llms.txt fehlt im Build (src/app/llms.txt/route.ts).')
+  } else {
+    const llms = fs.readFileSync(llmsPfad, 'utf8')
+    geprueft++
+    if (!llms.startsWith('# Demon (and) Angel')) {
+      fehler('llms.txt: beginnt nicht mit der Ueberschrift.')
+    }
+    geprueft++
+    const m = llms.match(/\((\d+) Bewertungen\)/)
+    if (!m || Number(m[1]) !== reviews.userRatingCount) {
+      fehler(
+        `llms.txt: Bewertungszahl ${m ? m[1] : 'fehlt'}, google-reviews.json sagt ` +
+        `${reviews.userRatingCount}. Vor dem Deployment neu bauen.`
+      )
+    }
+    for (const [schluessel, wert] of Object.entries(preise)) {
+      geprueft++
+      if (!new RegExp(`(?<!\d)${wert} €`).test(llms)) {
+        fehler(`llms.txt: Preis ${wert} EUR (${schluessel}) fehlt.`)
+      }
+    }
+    geprueft++
+    if (/undefined|NaN|\[object/.test(llms)) {
+      fehler('llms.txt: enthaelt undefined/NaN - Generator pruefen.')
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
 // 8. Wellenlaengen — eine Zahl, ueberall dieselbe
 //
 // CEO-Entscheid 09.09.2026: "Wir lassen es bei 810 nm wenn es so ueberall

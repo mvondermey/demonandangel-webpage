@@ -37,3 +37,9 @@
     application/javascript application/json application/xml \
     image/svg+xml application/rss+xml
 </IfModule>
+
+<IfModule mod_mime.c>
+  # Textdateien (llms.txt, robots.txt) ausdruecklich als UTF-8 ausliefern -
+  # ohne charset-Angabe koennen Umlaute und das Euro-Zeichen falsch ankommen.
+  AddCharset UTF-8 .txt
+</IfModule>
