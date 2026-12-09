@@ -289,7 +289,7 @@ if (vorhanden.includes('/preise')) {
     }
     for (const [schluessel, wert] of Object.entries(preise)) {
       geprueft++
-      if (!new RegExp(`(?<!\d)${wert} €`).test(llms)) {
+      if (!new RegExp(`(?<!\\d)${wert} €`).test(llms)) {
         fehler(`llms.txt: Preis ${wert} EUR (${schluessel}) fehlt.`)
       }
     }
