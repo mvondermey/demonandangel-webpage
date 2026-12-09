@@ -5,9 +5,12 @@
  * Preise kommen aus prices.ts, Bewertungszahl und Note aus reviews.ts,
  * Telefon aus kontakt.ts. Nie Zahlen hier hart codieren (UWG, siehe reviews.ts).
  * Die Rauchprobe (tools/smoke/check_build.js) prüft die erzeugte Datei.
+ * Adresse, Öffnungszeiten, 25-€-Beratung und „4-6 Behandlungen" stehen wie auf
+ * den Seiten als Text hier; die Rauchprobe gleicht sie mit layout.tsx und
+ * /preise ab.
  */
 import { kategorien } from '@/lib/prices'
-import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews'
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEWS_FETCHED_AT } from '@/lib/reviews'
 import { TELEFON_ANZEIGE } from '@/lib/kontakt'
 
 export const dynamic = 'force-static'
@@ -41,8 +44,10 @@ function preisZeilen(): string {
 }
 
 export function GET(): Response {
-  const jetzt = new Date()
-  const stand = `${MONATE[jetzt.getMonth()]} ${jetzt.getFullYear()}`
+  // Stand = Monat des letzten Rezensions-Abrufs (UTC), nicht das Build-Datum:
+  // ein Neu-Build allein macht die Angaben nicht aktueller (Nachreview 09.12.).
+  const abruf = new Date(GOOGLE_REVIEWS_FETCHED_AT)
+  const stand = `${MONATE[abruf.getUTCMonth()]} ${abruf.getUTCFullYear()}`
   const note = GOOGLE_RATING.toFixed(1).replace('.', ',')
 
   const text = `# Demon (and) Angel – Laser-Haarentfernung in Frankfurt am Main
