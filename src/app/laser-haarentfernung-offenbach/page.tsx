@@ -42,7 +42,7 @@ const preise = [
 const gruende = [
   'Festpreis pro Sitzung – ohne Abo, ohne Paketzwang',
   'Schmerzfrei dank Kühlung bis −36 °C',
-  'Vier Wellenlängen für alle Hauttypen, auch dunkle und gebräunte Haut',
+  'Vier Wellenlängen für alle Hauttypen, helle und dunkle Haut',
   'Beratung mit Probeschuss bei der ersten Behandlung inklusive',
   'Täglich von 9 bis 22 Uhr geöffnet – Termine auch nach Feierabend',
   'Für Frauen und Männer',

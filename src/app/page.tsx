@@ -24,8 +24,8 @@ const vorteile = [
   },
   {
     icon: Shield,
-    title: 'Sicher auch bei gebräunter Haut',
-    description: 'Sicher auch bei gebräunter Haut durch unsere 4-Wellenlängen-Technologie.',
+    title: 'Für helle und dunkle Haut',
+    description: 'Vier Wellenlängen für alle Hauttypen von I bis VI.',
   },
   {
     icon: Clock,

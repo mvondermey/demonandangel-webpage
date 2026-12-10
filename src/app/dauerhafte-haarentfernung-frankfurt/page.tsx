@@ -96,7 +96,7 @@ const faqSchema = {
       name: 'Kann ich mich auch mit gebräunter Haut behandeln lassen?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ja! Unser 4-Wellenlängen-Diodenlaser mit 755nm, 808nm, 940nm und 1064nm Wellenlängen ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten, um optimale Ergebnisse zu erzielen.'
+        text: 'Auf frischer Bräune behandeln wir nicht, weil das Risiko für Verbrennungen und Flecken höher ist. Mindestens 2 Wochen vorher kein Sonnenbad und kein Solarium. Ist die Haut dann noch sichtbar gebräunt, warten wir, bis die Bräune verblasst ist.'
       }
     }
   ]
@@ -292,7 +292,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             <p className="text-white/80 text-lg leading-relaxed mb-6">
               Die Behandlung ist für <strong>alle Hauttypen (I-VI)</strong> geeignet und kann an fast jeder 
               Körperregion durchgeführt werden. Moderne Lasergeräte wie unser 4-Wellenlängen-System ermöglichen 
-              eine sichere und effektive Behandlung selbst bei empfindlicher Haut oder gebräunter Hauttypen.
+              eine sichere und effektive Behandlung auch bei empfindlicher Haut und dunkleren Hauttypen.
             </p>
 
             <div className="bg-gradient-to-r from-demon-500/20 to-angel-500/20 rounded-2xl p-6 border border-white/10 my-8">
@@ -524,8 +524,8 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             
             <div className="bg-gradient-to-br from-purple-500/20 to-transparent rounded-xl p-6 border border-purple-500/30">
               <Shield className="h-10 w-10 text-purple-400 mb-4" />
-              <h4 className="text-lg font-bold text-white mb-2">Sicher auch bei gebräunter Haut</h4>
-              <p className="text-white/70">Sicher auch bei gebräunter Haut durch intelligente Wellenlängen-Kombination.</p>
+              <h4 className="text-lg font-bold text-white mb-2">Für helle und dunkle Haut</h4>
+              <p className="text-white/70">Vier Wellenlängen für alle Hauttypen von I bis VI.</p>
             </div>
             
             <div className="bg-gradient-to-br from-angel-500/20 to-transparent rounded-xl p-6 border border-angel-500/30">
