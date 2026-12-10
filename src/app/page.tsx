@@ -447,7 +447,7 @@ export default function Home() {
                 <h3 className="text-xl font-semibold text-white mb-3">Vorbereitung auf die Behandlung</h3>
                 <p className="text-white/70 leading-relaxed mb-3">
                   1-2 Tage vor dem Termin rasieren Sie die zu behandelnde Zone. Vermeiden Sie 2 Wochen vorher 
-                  Sonnenbäder, Solarium und Selbstbräuner. 
+                  Sonnenbäder und Solarium. 
                 </p>
                 <p className="text-white/70 leading-relaxed">
                   Am Behandlungstag kommen Sie bitte ohne Make-up, Cremes oder Deodorants in den zu behandelnden 

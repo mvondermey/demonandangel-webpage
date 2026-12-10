@@ -75,7 +75,7 @@ const faqs = [
   },
   {
     q: 'Can I come with a fresh tan?',
-    a: 'No. Freshly tanned skin raises the risk of burns and pigment marks. Please avoid sunbathing, tanning beds and self-tanner for at least 2 weeks before and after each session. If your skin is still visibly tanned, we wait until the tan has faded. Not sure? Send us a photo on WhatsApp and we will tell you.',
+    a: 'No. Freshly tanned skin raises the risk of burns and pigment marks. Please avoid sunbathing and tanning beds for at least 2 weeks before and after each session. If your skin is still visibly tanned, we wait until the tan has faded. Not sure? Send us a photo on WhatsApp and we will tell you.',
   },
   {
     q: 'Is the consultation free?',

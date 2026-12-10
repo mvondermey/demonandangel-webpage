@@ -41,7 +41,7 @@ const faqSchema = {
       name: 'Wie bereite ich mich auf die Behandlung vor?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Rasieren Sie die zu behandelnde Zone 1-2 Tage vor dem Termin. Vermeiden Sie Sonnenbäder und Selbstbräuner 2 Wochen vorher. Wachsen, Epilieren oder Zupfen sollten 4 Wochen vor der Behandlung vermieden werden.'
+        text: 'Rasieren Sie die zu behandelnde Zone 1-2 Tage vor dem Termin. Vermeiden Sie Sonnenbäder und Solarium 2 Wochen vorher. Wachsen, Epilieren oder Zupfen sollten 4 Wochen vor der Behandlung vermieden werden.'
       }
     },
     {
@@ -97,7 +97,7 @@ const faqCategories = [
     faqs: [
       {
         question: 'Wie bereite ich mich auf die Behandlung vor?',
-        answer: 'Rasieren Sie die zu behandelnde Zone 1-2 Tage vor dem Termin. Vermeiden Sie Sonnenbäder und Selbstbräuner 2 Wochen vorher. Wachsen, Epilieren oder Zupfen sollten 4 Wochen vor der Behandlung vermieden werden.',
+        answer: 'Rasieren Sie die zu behandelnde Zone 1-2 Tage vor dem Termin. Vermeiden Sie Sonnenbäder und Solarium 2 Wochen vorher. Wachsen, Epilieren oder Zupfen sollten 4 Wochen vor der Behandlung vermieden werden.',
       },
       {
         question: 'Kann ich mich behandeln lassen, wenn ich gebräunt bin?',

@@ -350,7 +350,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               </h3>
               <p className="text-white/70 leading-relaxed mb-4">
                 1-2 Tage vor der Behandlung rasieren Sie die betroffene Zone. Vermeiden Sie 2 Wochen vorher 
-                Sonnenbäder, Solarium und Selbstbräuner. Kein Wachsen, Epilieren oder Zupfen 4 Wochen vor 
+                Sonnenbäder und Solarium. Kein Wachsen, Epilieren oder Zupfen 4 Wochen vor 
                 der Behandlung.
               </p>
               <p className="text-white/70 leading-relaxed">
