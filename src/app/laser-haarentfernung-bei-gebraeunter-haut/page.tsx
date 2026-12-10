@@ -225,7 +225,7 @@ export default function GebraeunteHautSeite() {
                 </div>
                 <div className="flex justify-between">
                   <span>Stärkere Bräune</span>
-                  <span className="text-orange-400 font-bold">bis sie verblasst ist</span>
+                  <span className="text-orange-400 font-bold text-right">bis sie verblasst ist</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Sonnenbrand</span>
@@ -326,7 +326,7 @@ export default function GebraeunteHautSeite() {
             {[
               { 
                 title: 'Urlaub geplant?', 
-                text: 'Planen Sie Ihre Laser-Behandlungen außerhalb der Urlaubszeit oder warten Sie mindestens 2 Wochen nach dem Urlaub, bis die Bräune verblasst ist. Im Winter behandeln lassen, im Sommer genießen!' 
+                text: 'Planen Sie Ihre Laser-Behandlungen außerhalb der Urlaubszeit oder warten Sie nach dem Urlaub mindestens 2 Wochen und so lange, bis die Bräune verblasst ist. Im Winter behandeln lassen, im Sommer genießen!' 
               },
               { 
                 title: 'Sommer-Behandlung?', 
@@ -372,11 +372,11 @@ export default function GebraeunteHautSeite() {
             {[
               {
                 q: "Kann ich mit gebräunter Haut behandelt werden, wenn ich es riskiere?",
-                a: "Wir empfehlen dringend dagegen. Das Risiko von Verbrennungen und Pigmentstörungen ist zu hoch. Ihre Sicherheit steht an erster Stelle."
+                a: "Nein. Auf frischer Bräune behandeln wir nicht. Das Risiko von Verbrennungen und Pigmentstörungen ist zu hoch. Ihre Sicherheit steht an erster Stelle."
               },
               {
                 q: "Was passiert, wenn ich mich versehentlich in die Sonne begehe?",
-                a: "Keine Panik! Verwenden Sie sofort Sonnencreme LSF 50+. Verschieben Sie die nächste Behandlung um mindestens 2 Wochen, bis die Bräune verblasst ist."
+                a: "Keine Panik! Verwenden Sie sofort Sonnencreme LSF 50+. Verschieben Sie die nächste Behandlung um mindestens 2 Wochen und so lange, bis die Bräune verblasst ist."
               },
               {
                 q: "Funktioniert die Behandlung auch bei dunkler Haut?",

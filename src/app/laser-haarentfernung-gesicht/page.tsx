@@ -237,7 +237,7 @@ export default function GesichtPage() {
               },
               {
                 q: 'Funktioniert die Gesichtslaserung auch bei dunkler Haut?',
-                a: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist für alle Hauttypen geeignet. Auf frischer Bräune behandeln wir nicht: Bitte 2 Wochen vorher kein Sonnenbad und kein Solarium.'
+                a: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist für alle Hauttypen geeignet. Auf frischer Bräune behandeln wir nicht: Bitte mindestens 2 Wochen vorher kein Sonnenbad und kein Solarium. Ist die Haut dann noch sichtbar gebräunt, warten wir, bis die Bräune verblasst ist.'
               },
             ].map((faq, index) => (
               <details key={index} className="card group">
