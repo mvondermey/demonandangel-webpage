@@ -73,7 +73,6 @@ export default function GebraeunteHautSeite() {
               <ul className="space-y-2 text-white/70">
                 <li>• Kein Sonnenbad</li>
                 <li>• Kein Solarium</li>
-                <li>• Kein Selbstbräuner</li>
                 <li>• Sonnencreme mit LSF 50+ verwenden</li>
               </ul>
             </div>
@@ -88,7 +87,6 @@ export default function GebraeunteHautSeite() {
                 <li>• Behandelte Stellen vor Sonne schützen</li>
                 <li>• Sonnencreme mit LSF 50+ verwenden</li>
                 <li>• Kein Solarium</li>
-                <li>• Kein Selbstbräuner auf behandelten Stellen</li>
               </ul>
             </div>
           </div>
@@ -242,14 +240,6 @@ export default function GebraeunteHautSeite() {
                   <span>Solarium</span>
                   <span className="text-purple-400 font-bold">mind. 2 Wochen</span>
                 </div>
-                <div className="flex justify-between">
-                  <span>Selbstbräuner</span>
-                  <span className="text-purple-400 font-bold">1 Woche</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Bräunungs-Spray</span>
-                  <span className="text-purple-400 font-bold">1 Woche</span>
-                </div>
               </div>
             </div>
           </div>
@@ -286,10 +276,6 @@ export default function GebraeunteHautSeite() {
                     <p className="flex items-start gap-2">
                       <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0 mt-0.5" />
                       <span>Kein Solarium</span>
-                    </p>
-                    <p className="flex items-start gap-2">
-                      <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0 mt-0.5" />
-                      <span>Kein Selbstbräuner</span>
                     </p>
                     <p className="flex items-start gap-2">
                       <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0 mt-0.5" />
@@ -331,10 +317,6 @@ export default function GebraeunteHautSeite() {
               { 
                 title: 'Sommer-Behandlung?', 
                 text: 'Auch im Sommer möglich! Planen Sie Behandlungen für Abendstunden und tragen Sie tagsüber immer Sonnencreme LSF 50+ auf behandelten Stellen.' 
-              },
-              { 
-                title: 'Selbstbräuner?', 
-                text: 'Mindestens 1 Woche vor der Behandlung absetzen. Verwenden Sie einen milden Peelingschwamm, um Reste vollständig zu entfernen.' 
               },
               { 
                 title: 'Medikamente?', 
