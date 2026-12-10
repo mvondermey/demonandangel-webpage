@@ -350,7 +350,7 @@ export default function GebraeunteHautSeite() {
               },
               { 
                 title: 'Hauttyp beachten', 
-                text: 'Helle Hauttypen (Typ I-II) benötigen mehr Vorsicht als dunkle Hauttypen (Typ IV-VI). Wir beraten Sie individuell.' 
+                text: 'Dunkle Hauttypen (Typ IV-VI) benötigen mehr Vorsicht als helle: Wir stellen den Laser individuell ein und machen zuerst einen Probeschuss.' 
               },
               { 
                 title: 'Unsicher?', 
@@ -388,7 +388,7 @@ export default function GebraeunteHautSeite() {
               },
               {
                 q: "Funktioniert die Behandlung auch bei dunkler Haut?",
-                a: "Ja! Unsere 4-Wellenlängen-Technologie ist für alle Hauttypen (Fitzpatrick I–VI) geeignet, die KI-Hauterkennung passt die Laser-Parameter in Echtzeit an Haut- und Haartyp an. Bei dunkler Haut sind die Wartezeiten oft kürzer, da die Haut natürlichen Schutz hat."
+                a: "Ja! Unsere 4-Wellenlängen-Technologie ist für alle Hauttypen (Fitzpatrick I–VI) geeignet, die KI-Hauterkennung passt die Laser-Parameter in Echtzeit an Haut- und Haartyp an."
               },
               {
                 q: "Kann ich meine normale Bräune durch Laser entfernen?",
