@@ -27,7 +27,7 @@ const vorteile = [
   'Sofort sichtbare Ergebnisse nach 1-3 Wochen',
   'Dauerhafte Haarentfernung',
   'Keine Wartezeiten zwischen Behandlungen',
-  'Behandlung auch bei gebräunter Haut möglich',
+  'Für helle und dunkle Haut geeignet',
   'Keine eingewachsenen Haare',
   'Präzise Behandlung einzelner Haarfollikel',
   'Schonung der umliegenden Hautbereiche',
@@ -237,7 +237,7 @@ export default function GesichtPage() {
               },
               {
                 q: 'Funktioniert die Gesichtslaserung auch bei dunkler Haut?',
-                a: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist für alle Hauttypen geeignet, auch für gebräunte Haut.'
+                a: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist für alle Hauttypen geeignet. Auf frischer Bräune behandeln wir nicht: Bitte mindestens 2 Wochen vorher kein Sonnenbad und kein Solarium. Ist die Haut dann noch sichtbar gebräunt, warten wir, bis die Bräune verblasst ist.'
               },
             ].map((faq, index) => (
               <details key={index} className="card group">

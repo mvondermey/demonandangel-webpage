@@ -49,7 +49,7 @@ const faqSchema = {
       name: 'Kann ich mich behandeln lassen, wenn ich gebräunt bin?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten.'
+        text: 'Auf frischer Bräune behandeln wir nicht, weil das Risiko für Verbrennungen und Flecken höher ist. Mindestens 2 Wochen vorher kein Sonnenbad und kein Solarium. Ist die Haut dann noch sichtbar gebräunt, warten wir, bis die Bräune verblasst ist.'
       }
     },
     {
@@ -101,7 +101,7 @@ const faqCategories = [
       },
       {
         question: 'Kann ich mich behandeln lassen, wenn ich gebräunt bin?',
-        answer: 'Ja! Unser 4-Wellenlängen-Diodenlaser ist auch für gebräunte Haut geeignet. Bei sehr frischer oder intensiver Bräune empfehlen wir jedoch, 1-2 Wochen zu warten.',
+        answer: 'Auf frischer Bräune behandeln wir nicht, weil das Risiko für Verbrennungen und Flecken höher ist. Mindestens 2 Wochen vorher kein Sonnenbad und kein Solarium. Ist die Haut dann noch sichtbar gebräunt, warten wir, bis die Bräune verblasst ist.',
       },
       {
         question: 'Kostet die Erstberatung etwas?',

@@ -53,7 +53,7 @@ const FAQ = [
   },
   {
     q: 'Was muss ich vor dem Termin beachten?',
-    a: 'Mindestens 4 Wochen vorher kein Sonnenbad, kein Solarium und kein Selbstbräuner. Rasieren Sie die Zone 1–2 Tage vor dem Termin. Lichtempfindlich machende Medikamente (z. B. bestimmte Antibiotika) nennen Sie uns bitte in der Beratung.',
+    a: 'Mindestens 2 Wochen vorher kein Sonnenbad, kein Solarium und kein Selbstbräuner. Rasieren Sie die Zone 1–2 Tage vor dem Termin. Lichtempfindlich machende Medikamente (z. B. bestimmte Antibiotika) nennen Sie uns bitte in der Beratung.',
   },
   {
     q: 'Was mache ich nach der Behandlung?',

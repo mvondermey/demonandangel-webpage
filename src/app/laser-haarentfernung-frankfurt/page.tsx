@@ -67,7 +67,7 @@ const vorteile = [
   {
     icon: Zap,
     titel: '4 Wellenlängen, alle Hauttypen',
-    text: '755, 808, 940 und 1064 nm in einem Gerät. Damit behandeln wir helle und dunkle Haut, auch gebräunt.',
+    text: '755, 808, 940 und 1064 nm in einem Gerät. Damit behandeln wir helle und dunkle Haut.',
   },
   {
     icon: Sparkles,
@@ -131,7 +131,7 @@ const faqs = [
   },
   {
     q: 'Funktioniert der Laser auch bei dunkler oder gebräunter Haut?',
-    a: 'Ja. Mit vier Wellenlängen (755, 808, 940 und 1064 nm) behandeln wir alle Hauttypen von I bis VI, auch gebräunte Haut. Bei frischer, intensiver Bräune empfehlen wir aus Sicherheitsgründen ein bis zwei Wochen Abstand.',
+    a: 'Dunkle Haut: ja. Mit vier Wellenlängen (755, 808, 940 und 1064 nm) behandeln wir alle Hauttypen von I bis VI. Frisch gebräunte Haut: nein. Mindestens 2 Wochen vorher kein Sonnenbad und kein Solarium. Ist die Haut dann noch sichtbar gebräunt, warten wir, bis die Bräune verblasst ist.',
   },
   {
     q: 'Wann bekomme ich einen Termin?',

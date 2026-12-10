@@ -9,7 +9,7 @@ export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-bei-gebraeunter-haut',
   title: 'Laser Haarentfernung bei gebräunter Haut',
   openGraph: { title: 'Laser Haarentfernung bei gebräunter Haut | Demon (And) Angel' },
-  description: 'Frische Bräune erhöht das Verbrennungsrisiko: 4 Wochen vor, 2 Wochen nach der Behandlung keine Sonne. Für alle Hauttypen. So prüfen Sie Ihre Haut selbst.',
+  description: 'Frische Bräune erhöht das Verbrennungsrisiko: 2 Wochen vor und nach der Behandlung keine Sonne. Für alle Hauttypen. So prüfen Sie Ihre Haut selbst.',
   keywords: ['laser haarentfernung gebräunte haut', 'haarentfernung nach urlaub', 'laser nach sonnenbad', 'gebräunt lasern'],
 })
 
@@ -23,7 +23,7 @@ export default function GebraeunteHautSeite() {
         eyebrow="Wichtige Sicherheitsfrage"
         title="Laser Haarentfernung bei gebräunter Haut"
         description="Frische Bräune erhöht das Risiko für Verbrennungen und Pigmentstörungen. Hier sehen Sie, welche Wartezeiten gelten, warum der Hauttyp dabei entscheidet und wie Sie Ihre Haut vorab kostenlos einschätzen lassen."
-        highlights={['Keine Behandlung bei frischer Bräune', 'Klare Wartezeiten: 4 Wochen vorher, 2 Wochen nachher', 'Alle Hauttypen — ehrliche Einschätzung vorab']}
+        highlights={['Keine Behandlung bei frischer Bräune', 'Klare Wartezeiten: 2 Wochen vorher, 2 Wochen nachher', 'Alle Hauttypen — ehrliche Einschätzung vorab']}
         primaryAction={{ label: 'Haut kostenlos einschätzen lassen', href: whatsappHref, kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
       />
@@ -68,7 +68,7 @@ export default function GebraeunteHautSeite() {
               <Sun className="h-12 w-12 text-orange-400 mb-4" />
               <h3 className="text-xl font-bold text-white mb-3">Vor der Behandlung</h3>
               <p className="text-white/80 mb-4">
-                <strong className="text-white">Mindestens 4 Wochen</strong> vor der Laser-Behandlung:
+                <strong className="text-white">Mindestens 2 Wochen</strong> vor der Laser-Behandlung:
               </p>
               <ul className="space-y-2 text-white/70">
                 <li>• Kein Sonnenbad</li>
@@ -220,16 +220,12 @@ export default function GebraeunteHautSeite() {
               <h3 className="text-xl font-bold text-white mb-3">Nach Sonnenexposition</h3>
               <div className="space-y-3 text-white/80">
                 <div className="flex justify-between">
-                  <span>Leichte Bräune (1-2 Tage)</span>
-                  <span className="text-orange-400 font-bold">2 Wochen</span>
+                  <span>Leichte Bräune</span>
+                  <span className="text-orange-400 font-bold">mind. 2 Wochen</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Mittlere Bräune (1 Woche)</span>
-                  <span className="text-orange-400 font-bold">4 Wochen</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Starke Bräune (2+ Wochen)</span>
-                  <span className="text-orange-400 font-bold">6-8 Wochen</span>
+                  <span>Stärkere Bräune</span>
+                  <span className="text-orange-400 font-bold text-right">bis sie verblasst ist</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Sonnenbrand</span>
@@ -243,12 +239,8 @@ export default function GebraeunteHautSeite() {
               <h3 className="text-xl font-bold text-white mb-3">Nach künstlicher Bräune</h3>
               <div className="space-y-3 text-white/80">
                 <div className="flex justify-between">
-                  <span>Solarium (1-2x)</span>
-                  <span className="text-purple-400 font-bold">4 Wochen</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Solarium (regelmäßig)</span>
-                  <span className="text-purple-400 font-bold">6-8 Wochen</span>
+                  <span>Solarium</span>
+                  <span className="text-purple-400 font-bold">mind. 2 Wochen</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Selbstbräuner</span>
@@ -334,7 +326,7 @@ export default function GebraeunteHautSeite() {
             {[
               { 
                 title: 'Urlaub geplant?', 
-                text: 'Planen Sie Ihre Laser-Behandlungen außerhalb der Urlaubszeit oder warten Sie 4 Wochen nach dem Urlaub. Im Winter behandeln lassen, im Sommer genießen!' 
+                text: 'Planen Sie Ihre Laser-Behandlungen außerhalb der Urlaubszeit oder warten Sie nach dem Urlaub mindestens 2 Wochen und so lange, bis die Bräune verblasst ist. Im Winter behandeln lassen, im Sommer genießen!' 
               },
               { 
                 title: 'Sommer-Behandlung?', 
@@ -380,11 +372,11 @@ export default function GebraeunteHautSeite() {
             {[
               {
                 q: "Kann ich mit gebräunter Haut behandelt werden, wenn ich es riskiere?",
-                a: "Wir empfehlen dringend dagegen. Das Risiko von Verbrennungen und Pigmentstörungen ist zu hoch. Ihre Sicherheit steht an erster Stelle."
+                a: "Nein. Auf frischer Bräune behandeln wir nicht. Das Risiko von Verbrennungen und Pigmentstörungen ist zu hoch. Ihre Sicherheit steht an erster Stelle."
               },
               {
                 q: "Was passiert, wenn ich mich versehentlich in die Sonne begehe?",
-                a: "Keine Panik! Verwenden Sie sofort Sonnencreme LSF 50+. Verschieben Sie die nächste Behandlung um 2-4 Wochen, je nach Stärke der Bräune."
+                a: "Keine Panik! Verwenden Sie sofort Sonnencreme LSF 50+. Verschieben Sie die nächste Behandlung um mindestens 2 Wochen und so lange, bis die Bräune verblasst ist."
               },
               {
                 q: "Funktioniert die Behandlung auch bei dunkler Haut?",
