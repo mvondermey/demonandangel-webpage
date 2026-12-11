@@ -28,6 +28,8 @@ export const PREIS = {
   untererRuecken: 69,
   obererRuecken: 69,
   schultern: 59,
+  // CEO-Ja 11.12.2026 (PO-Chat, „37 € wie Hals“): Nacken zum Preis des Halses; Feld 11.12.: removee 39–49, skin 40, MAINSKIN/Haarfreiheit 59, Ärzte- und Laserzentrum 69
+  nacken: 37,
   // Intim & Po
   bikini: 54,
   intimzone: 54,
@@ -113,6 +115,7 @@ export const kategorien: PreisKategorie[] = [
       { zone: 'Unterer Rücken', preis: eur(PREIS.untererRuecken) },
       { zone: 'Oberer Rücken', preis: eur(PREIS.obererRuecken) },
       { zone: 'Schultern', preis: eur(PREIS.schultern) },
+      { zone: 'Nacken', preis: eur(PREIS.nacken) },
     ],
   },
   {
