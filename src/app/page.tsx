@@ -5,6 +5,7 @@ import HeroGallery from '@/components/HeroGallery'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
+import { googleRatingLabel } from '@/lib/reviews'
 import { PREIS } from '@/lib/prices'
 import { waHref, TEL_HREF, WA_VERTRAUEN, WA_TEXTE } from '@/lib/kontakt'
 
@@ -124,7 +125,7 @@ export default function Home() {
               { value: '4', label: 'Behandlungen' },
               { value: 'Schonend', label: 'Mit Kühlung' },
               { value: '4', label: 'Wellenlängen' },
-              { value: '5★', label: 'Bewertungen' },
+              { value: `${googleRatingLabel}★`, label: 'Bewertungen' },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <div className="text-3xl md:text-4xl font-bold gradient-text">{stat.value}</div>
@@ -665,7 +666,7 @@ export default function Home() {
             </div>
             <div className="card">
               <Star className="h-12 w-12 text-yellow-400 mx-auto mb-4" />
-              <h3 className="font-semibold text-white mb-2">5,0 ★ Google</h3>
+              <h3 className="font-semibold text-white mb-2">{googleRatingLabel} ★ Google</h3>
               <p className="text-white/60 text-sm">Top bewertet auf Google</p>
             </div>
             <div className="card">
