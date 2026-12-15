@@ -5,7 +5,7 @@ import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { createAggregateRatingSchema, createBreadcrumbSchema } from '@/lib/schema'
 import GoogleReviews from '@/components/GoogleReviews'
-import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEW_WRITE_URL } from '@/lib/reviews'
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEW_WRITE_URL, googleRatingLabel } from '@/lib/reviews'
 import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
 
 const WA_TEXT = WA_TEXTE['/bewertungen']
@@ -49,7 +49,7 @@ export default function BewertungenPage() {
         eyebrow="Vertrauen durch echte Stimmen"
         title={'Kunden\u00ADbewertungen aus Frankfurt'}
         description="Lesen Sie, wie Kundinnen und Kunden unsere Beratung, Diskretion, Ergebnisse und Studioatmosphäre erlebt haben."
-        highlights={[`${averageRating.toFixed(1)} Sterne`, `${totalReviews} Google Bewertungen`, 'Echte Erfahrungsberichte']}
+        highlights={[`${googleRatingLabel} Sterne`, `${totalReviews} Google Bewertungen`, 'Echte Erfahrungsberichte']}
         primaryAction={{ label: 'Termin per WhatsApp', href: waHref(WA_TEXT), kind: 'whatsapp' }}
         secondaryAction={{ label: 'Lieber anrufen', href: TEL_HREF, kind: 'phone' }}
         supportingLinks={[{ label: 'Preise ansehen', href: '/preise' }]}

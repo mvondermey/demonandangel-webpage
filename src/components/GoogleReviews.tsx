@@ -18,6 +18,7 @@ import { useState } from 'react'
 import { Star, ExternalLink } from 'lucide-react'
 import {
   GOOGLE_RATING,
+  googleRatingLabel,
   GOOGLE_REVIEWS,
   GOOGLE_REVIEW_COUNT,
   GOOGLE_REVIEW_WRITE_URL,
@@ -38,7 +39,7 @@ function GoogleLogo({ className = 'h-8 w-8' }: { className?: string }) {
 
 function Stars({ count, size = 'h-5 w-5' }: { count: number; size?: string }) {
   return (
-    <div className="flex gap-1" aria-label={`${count} von 5 Sternen`}>
+    <div className="flex gap-1" aria-label={`${count.toFixed(1).replace('.', ',')} von 5 Sternen`}>
       {[...Array(Math.max(0, Math.round(count)))].map((_, i) => (
         <Star key={i} className={`${size} fill-yellow-400 text-yellow-400`} />
       ))}
@@ -170,7 +171,7 @@ export default function GoogleReviews({
       <div className="mb-12 text-center">
         <div className="mb-4 inline-flex items-center gap-3">
           <GoogleLogo />
-          <span className="text-2xl font-bold text-white">{GOOGLE_RATING.toFixed(1)}</span>
+          <span className="text-2xl font-bold text-white">{googleRatingLabel}</span>
           <Stars count={GOOGLE_RATING} />
           <span className="text-white/60">({GOOGLE_REVIEW_COUNT} Bewertungen)</span>
         </div>
