@@ -30,6 +30,9 @@ export type GoogleReview = {
 /** Durchschnittsbewertung laut Google-Profil. */
 export const GOOGLE_RATING = data.rating
 
+/** Schnitt in deutscher Schreibweise, z. B. "4,9" - für Fliesstext und Badges. */
+export const googleRatingLabel = GOOGLE_RATING.toFixed(1).replace(".", ",")
+
 /** Anzahl der Google-Rezensionen. */
 export const GOOGLE_REVIEW_COUNT = data.userRatingCount
 

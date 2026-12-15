@@ -5,6 +5,7 @@ import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import GoogleReviews from '@/components/GoogleReviews'
+import { googleRatingLabel } from '@/lib/reviews'
 import { PREIS, eur } from '@/lib/prices'
 import { waHref, WA_TEXTE } from '@/lib/kontakt'
 
@@ -219,7 +220,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
         <div className="mx-auto max-w-4xl px-6">
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
             <div className="bg-white/5 backdrop-blur-lg rounded-xl p-4 border border-white/10">
-              <div className="text-2xl font-bold text-white">5.0 ★</div>
+              <div className="text-2xl font-bold text-white">{googleRatingLabel} ★</div>
               <div className="text-white/60 text-sm">Google Bewertung</div>
             </div>
             <div className="bg-white/5 backdrop-blur-lg rounded-xl p-4 border border-white/10">
@@ -256,7 +257,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
             </div>
             <div className="flex items-center gap-2">
               <Star className="h-6 w-6 text-yellow-400" />
-              <span className="text-white/80 font-semibold">Google 5.0 Sterne</span>
+              <span className="text-white/80 font-semibold">Google {googleRatingLabel} Sterne</span>
             </div>
           </div>
         </div>
@@ -417,7 +418,7 @@ export default function DauerhafteHaarentfernungFrankfurtPage() {
               <div className="text-white/70">Jahre Erfahrung</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl md:text-5xl font-bold text-white mb-2">5,0 ★</div>
+              <div className="text-4xl md:text-5xl font-bold text-white mb-2">{googleRatingLabel} ★</div>
               <div className="text-white/70">Google-Bewertung</div>
             </div>
           </div>
