@@ -33,7 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   return routes.map((route) => ({
-    url: `${baseUrl}${route}`,
+    // trailingSlash: true — jede Sitemap-URL endet auf genau einem Schrägstrich.
+    url: route === '' ? `${baseUrl}/` : `${baseUrl}${route}/`,
     lastModified: new Date(),
     changeFrequency: route === '' ? 'daily' : 'weekly',
     priority: route === '' ? 1 : route === '/preise' ? 0.9 : 0.8,
