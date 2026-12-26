@@ -3,6 +3,8 @@
  *
  * Static export has no server, so attribution lives in localStorage for 90 days.
  * Storage access is wrapped in try/catch for private mode and blocked storage.
+ * When storage is unavailable, a module-level memory copy keeps the click ID
+ * across App Router client navigations for the rest of the session.
  */
 
 export const ATTRIBUTION_STORAGE_KEY = 'da_attribution'
@@ -101,6 +103,17 @@ function compactRecord(
   return record
 }
 
+/** Session fallback when localStorage is blocked, empty, or throws. */
+let memoryAttribution: AttributionRecord | null = null
+
+function readMemoryAttribution(now: number): AttributionRecord | null {
+  if (!memoryAttribution || !isAttributionFresh(memoryAttribution, now)) {
+    memoryAttribution = null
+    return null
+  }
+  return compactRecord(memoryAttribution)
+}
+
 export function captureAttributionFromLocation(
   search: string,
   pathname: string,
@@ -155,7 +168,7 @@ export function nextAttributionRecord(
 export function readStoredAttribution(now: number = Date.now()): AttributionRecord | null {
   try {
     const raw = window.localStorage.getItem(ATTRIBUTION_STORAGE_KEY)
-    if (!raw) return null
+    if (!raw) return readMemoryAttribution(now)
     const parsed = JSON.parse(raw) as AttributionRecord
     if (!isAttributionFresh(parsed, now)) {
       try {
@@ -163,19 +176,22 @@ export function readStoredAttribution(now: number = Date.now()): AttributionReco
       } catch {
         // Restricted storage: ignore cleanup failures.
       }
-      return null
+      return readMemoryAttribution(now)
     }
-    return compactRecord(parsed)
+    const record = compactRecord(parsed)
+    memoryAttribution = record
+    return record
   } catch {
-    return null
+    return readMemoryAttribution(now)
   }
 }
 
 export function writeStoredAttribution(record: AttributionRecord): void {
+  memoryAttribution = compactRecord(record)
   try {
-    window.localStorage.setItem(ATTRIBUTION_STORAGE_KEY, JSON.stringify(record))
+    window.localStorage.setItem(ATTRIBUTION_STORAGE_KEY, JSON.stringify(memoryAttribution))
   } catch {
-    // Private mode / blocked storage: attribution stays in-memory for this page only.
+    // Private mode / blocked storage: the in-memory copy survives client navigations.
   }
 }
 

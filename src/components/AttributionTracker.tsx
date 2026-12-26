@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect } from 'react'
+import { usePathname } from 'next/navigation'
 import {
   appendWhatsAppClickRef,
   persistAttributionFromWindow,
@@ -28,6 +29,12 @@ function currentAttribution() {
  * Static HTML hrefs stay unchanged so the export and smoke probe keep working.
  */
 export default function AttributionTracker() {
+  const pathname = usePathname()
+
+  useEffect(() => {
+    persistAttributionFromWindow()
+  }, [pathname])
+
   useEffect(() => {
     persistAttributionFromWindow()
 
