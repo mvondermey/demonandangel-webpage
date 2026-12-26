@@ -155,6 +155,8 @@ const KLEINE_ZONE_MAX = Math.max(
 const ACHSELN_INTIM_EINZELN = PREIS.achseln + PREIS.intimzone
 const BEINE_EINZELN = PREIS.unterschenkel + PREIS.oberschenkel
 const MAENNER_EINZELN = PREIS.brust + PREIS.bauch + PREIS.obererRuecken + PREIS.untererRuecken
+const GESICHT_EINZELN = PREIS.oberlippe + PREIS.wangen + PREIS.ohren + PREIS.kinnOderKiefer + PREIS.hals
+const GESICHT_ZONEN: ZoneId[] = ['oberlippe', 'wangen', 'ohren', 'kinnOderKiefer', 'hals']
 
 function chipClass(aktiv: boolean) {
   return aktiv
@@ -192,12 +194,15 @@ export default function ZoneConfigurator() {
     zonen.includes('bauch') &&
     zonen.includes('untererRuecken') &&
     zonen.includes('obererRuecken')
+  const hatGesichtZonen = GESICHT_ZONEN.every((id) => zonen.includes(id))
 
   const zeigeKombiAchselnIntim =
     hatAchseln && hatIntim && !kombis.includes('kombiAchselnIntim') && !ganzkoerperAktiv
   const zeigeBeineKomplett =
     hatUnterschenkel && hatOberschenkel && !kombis.includes('beineKomplett') && !ganzkoerperAktiv
   const zeigeMaennerKombi = hatMaennerZonen && !kombis.includes('kombiMaenner') && !ganzkoerperAktiv
+  const zeigeGesichtKomplett =
+    hatGesichtZonen && !kombis.includes('gesichtKomplett') && !ganzkoerperAktiv
   const zeigeGanzkoerperHinweis =
     !ganzkoerperAktiv &&
     (auswahl.gewaehlteZonen.length > 0 || auswahl.gewaehlteKombis.length > 0) &&
@@ -354,6 +359,14 @@ export default function ZoneConfigurator() {
             />
           ) : null}
 
+          {zeigeGesichtKomplett ? (
+            <Hinweis
+              text={`Oberlippe, Wangen, Ohren, Kinn oder Kiefer und Hals gibt es als Gesicht komplett AKTION für ${eur(PREIS.gesichtKomplett)} statt einzeln ${eur(GESICHT_EINZELN)}.`}
+              aktion={`Gesicht komplett für ${eur(PREIS.gesichtKomplett)} wählen`}
+              onClick={() => wechsleZuKombi('gesichtKomplett')}
+            />
+          ) : null}
+
           {zeigeGanzkoerperHinweis ? (
             <p className="mb-3 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2 text-sm text-white/70">
               Ab mehreren Zonen lohnt sich oft unsere Ganzkörper-Aktion für {eur(PREIS.ganzkoerper)} – den genauen
@@ -414,20 +427,26 @@ export default function ZoneConfigurator() {
                       ].join(', ')}
                 </p>
               </div>
-              <p className="text-2xl font-bold gradient-text">{eur(auswahl.summe)}</p>
+              <p className="text-2xl font-bold gradient-text">
+                {auswahl.gewaehlteKombis.length === 0 && auswahl.gewaehlteZonen.length === 0
+                  ? '—'
+                  : eur(auswahl.summe)}
+              </p>
             </div>
-            <a
-              key={href}
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-zone-configurator-cta="true"
-              className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-green-600 px-4 py-3 text-center text-sm font-semibold text-white shadow-lg shadow-green-900/20 transition-all hover:bg-green-700 sm:text-base"
-            >
-              <MessageCircle className="h-5 w-5" aria-hidden="true" />
-              Auswahl per WhatsApp senden
-              <span className="sr-only"> (öffnet neues Fenster)</span>
-            </a>
+            <div className="keep-dark">
+              <a
+                key={href}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-zone-configurator-cta="true"
+                className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-green-600 px-4 py-3 text-center text-sm font-semibold text-white shadow-lg shadow-green-900/20 transition-all hover:bg-green-700 sm:text-base"
+              >
+                <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                Auswahl per WhatsApp senden
+                <span className="sr-only"> (öffnet neues Fenster)</span>
+              </a>
+            </div>
             <p className="mt-2 text-center text-xs text-white/50">{WA_VERTRAUEN}</p>
           </div>
         </div>
