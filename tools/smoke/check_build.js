@@ -393,13 +393,26 @@ if (!fs.existsSync(sitemapPfad)) {
   // offen bleibt allerdings, ob sie ein noindex braucht (Duplikat von /preise).
   const OHNE_SITEMAP = ['/preise-pdf']
   const fehlend = vorhanden.filter((route) => {
-    const url = route === '/' ? 'https://demonandangel.eu' : `https://demonandangel.eu${route}`
+    const url = route === '/' ? 'https://demonandangel.eu/' : `https://demonandangel.eu${route}/`
     return !sitemap.includes(`<loc>${url}</loc>`)
   })
   const echt = fehlend.filter((r) => !OHNE_SITEMAP.includes(r))
   const gewollt = fehlend.filter((r) => OHNE_SITEMAP.includes(r))
   if (echt.length) fehler(`sitemap.xml fuehrt nicht: ${echt.join(', ')}`)
   if (gewollt.length) hinweis(`bewusst nicht in sitemap.xml: ${gewollt.join(', ')}`)
+
+  const locs = [...sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1])
+  geprueft++
+  if (locs.length === 0) {
+    fehler('sitemap.xml enthaelt keine <loc>-Eintraege.')
+  }
+  for (const loc of locs) {
+    geprueft++
+    const ohneSchema = loc.replace(/^https?:\/\//, '')
+    if (!loc.endsWith('/') || ohneSchema.includes('//')) {
+      fehler(`sitemap.xml: <loc>${loc}</loc> endet nicht auf genau einem Schraegstrich.`)
+    }
+  }
 }
 
 // ---------------------------------------------------------------------------

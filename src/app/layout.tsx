@@ -4,6 +4,7 @@ import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import StickyWhatsApp from '@/components/StickyWhatsApp'
+import AttributionTracker from '@/components/AttributionTracker'
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -176,6 +177,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <main className="site-light pt-24 lg:pt-28 2xl:pt-32">{children}</main>
         <Footer />
         <StickyWhatsApp />
+        <AttributionTracker />
       </body>
     </html>
   )
