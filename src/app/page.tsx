@@ -687,10 +687,11 @@ export default function Home() {
               <p className="text-white/60 text-sm">Erstgespräch inkl. Hautanalyse bei der ersten Behandlung</p>
             </div>
             {/* Bestpreis-Zusage sichtbar machen (Vorlage W-04.10., Wortlaut wie /preise, CEO 14.09.) */}
-            <Link href="/preise" className="card block hover:bg-white/10 transition-colors">
+            <Link href="/preise" className="card col-span-2 block hover:bg-white/10 transition-colors md:col-span-1">
               <CheckCircle className="h-12 w-12 text-green-400 mx-auto mb-4" />
               <h3 className="font-semibold text-white mb-2">Bestpreis-Zusage</h3>
               <p className="text-white/60 text-sm">Günstigeres aktuelles, schriftliches Angebot eines Frankfurter Studios für dieselbe Zone mit vergleichbarem medizinischem Laser? Wir unterbieten es.</p>
+              <p className="mt-2 text-white/50 text-xs">Gilt für reguläre, öffentlich gelistete Einzelsitzungs-Preise bei vergleichbarer NiSV-konformer Diodenlaser-Behandlung in Frankfurt am Main (ausgenommen zeitlich begrenzte Gutschein-/Coupon-Aktionen oder Paket-Vorauszahlungen).</p>
             </Link>
           </div>
         </div>
