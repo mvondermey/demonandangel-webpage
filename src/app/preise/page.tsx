@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { CheckCircle, Gift, ArrowRight } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
+import ZoneConfigurator from '@/components/ZoneConfigurator'
 import { createPageMetadata } from '@/lib/seo'
 import { createBreadcrumbSchema, createOfferCatalogSchema } from '@/lib/schema'
 import { PREIS, MIN_PREIS, kategorien } from '@/lib/prices'
@@ -88,6 +89,8 @@ export default function PreisePage() {
         supportingLinks={[{ label: 'Kontakt', href: '/kontakt' }]}
         align="center"
       />
+
+      <ZoneConfigurator />
 
       {/* Preise nach Kategorien */}
       <section className="py-16">
@@ -204,6 +207,7 @@ export default function PreisePage() {
               // Bestpreis-Zusage (CEO 14.09.2026, Variante (i) "bedingt"; 18.09. ohne "vorher zeigen"): Wortlaut steht auch in
               // Google Ads Description 3 und in Anjas Erstantwort (WHATSAPP_VORLAGEN.md Abschnitt 9).
               'Bestpreis-Zusage: Haben Sie für dieselbe Zone ein aktuelles, schriftliches Angebot eines Frankfurter Studios mit vergleichbarem medizinischem Laser (Alexandrit, Diode oder ND:YAG) günstiger vorliegen? Wir unterbieten es.',
+              'Gilt für reguläre, öffentlich gelistete Einzelsitzungs-Preise bei vergleichbarer NiSV-konformer Diodenlaser-Behandlung in Frankfurt am Main (ausgenommen zeitlich begrenzte Gutschein-/Coupon-Aktionen oder Paket-Vorauszahlungen).',
               // Empfehlungsbonus (CEO 26.10.2026, Variante 3 „Zone statt Geld“, ersetzt Vorlage E-18.10. mit 25 € für beide):
               // nur die Werberin, kein Bargeld/Guthaben, kein Rabatt für die Neukundin; Bedingungen ausgeschrieben (Zweit-Review 26.10.:
               // Zugaben im Netz brauchen klare Bedingungen). Nur auf /preise, nicht auf Seiten mit medizinischen Begriffen (HWG-Restrisiko).
