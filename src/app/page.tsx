@@ -69,8 +69,8 @@ export default function Home() {
       {/* Hinweis Schließtage Jahreswechsel (CEO-Ja 21.12.2026) — am 02.01.2027 wieder entfernen */}
       <div className="keep-dark bg-[#1a1033] px-6 pt-3 2xl:pt-12 pb-3 text-center">
         <p className="text-sm md:text-base text-white">
-          Zwischen den Jahren: Am 24., 25. und 26. Dezember sowie am 31. Dezember und 1. Januar bleibt unser Studio
-          geschlossen. An allen anderen Tagen sind wir wie gewohnt von 9 bis 22 Uhr für Sie da.
+          Zwischen den Jahren: Vom 24. Dezember bis einschließlich 1. Januar bleibt unser Studio geschlossen. Ab dem
+          2. Januar sind wir wieder täglich von 9 bis 22 Uhr für Sie da.
         </p>
       </div>
       {/* Hero Section */}
