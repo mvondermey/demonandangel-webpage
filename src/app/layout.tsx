@@ -5,6 +5,13 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import StickyWhatsApp from '@/components/StickyWhatsApp'
 import AttributionTracker from '@/components/AttributionTracker'
+import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews'
+import {
+  STUDIO_LASER_NAME,
+  STUDIO_OEFFNET,
+  STUDIO_SCHLIESST,
+  STUDIO_WELLENLAENGEN,
+} from '@/lib/studio'
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -102,7 +109,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               url: 'https://demonandangel.eu',
               telephone: '+49 152 38228127',
               email: 'info@demonandangel.com',
-              description: 'Professionelle dauerhafte Haarentfernung mit 4-Wellenlängen-Diodenlaser (755/808/940/1064 nm) und KI-Hauterkennung in Frankfurt am Main. Schmerzfrei, effektiv und für alle Hauttypen (Fitzpatrick I–VI) geeignet. NiSV-zertifiziertes Fachpersonal.',
+              description: `Professionelle dauerhafte Haarentfernung mit ${STUDIO_LASER_NAME} (${STUDIO_WELLENLAENGEN.join('/')} nm) und KI-Hauterkennung in Frankfurt am Main. Schmerzfrei, effektiv und für alle Hauttypen (Fitzpatrick I–VI) geeignet. NiSV-zertifiziertes Fachpersonal.`,
               'medicalSpecialty': 'Dermatology',
               'availableService': [
                 {
@@ -136,8 +143,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               openingHoursSpecification: {
                 '@type': 'OpeningHoursSpecification',
                 dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-                opens: '09:00',
-                closes: '22:00',
+                opens: STUDIO_OEFFNET,
+                closes: STUDIO_SCHLIESST,
+              },
+              aggregateRating: {
+                '@type': 'AggregateRating',
+                ratingValue: GOOGLE_RATING,
+                reviewCount: GOOGLE_REVIEW_COUNT,
+                bestRating: 5,
+                worstRating: 1,
               },
               priceRange: '€€',
               areaServed: {
@@ -153,7 +167,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     itemOffered: {
                       '@type': 'Service',
                       name: 'Dauerhafte Laser Haarentfernung',
-                      description: '4-Wellenlängen-Diodenlaser Behandlung',
+                      description: `${STUDIO_LASER_NAME} Behandlung`,
                     },
                   },
                 ],

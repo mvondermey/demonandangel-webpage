@@ -20,7 +20,9 @@ gebauten `out/`. Sie braucht **keine** Abhaengigkeiten, nur node. Geprueft wird:
 | 5 | keine Transliterationen ("fuer", "maenner") im sichtbaren Text | Vertrauensschaden |
 | 6 | Bewertungszahl = `google-reviews.json` | eine zu hohe Zahl ist irrefuehrend (UWG) |
 | 7 | Kernpreise aus `prices.ts` stehen auf `/preise` | falscher Preis = Streit an der Kasse |
-| 8 | `sitemap.xml` deckt alle Seiten ab | Ausnahme: `/preise-pdf` (Druckansicht) |
+| 8 | `sitemap.xml` deckt alle Seiten ab | Ausnahmen: `/preise-pdf` (Druckansicht), `/laser-haarentfernung-frankfurt-preise` (Canonical auf `/preise/`) |
+| 10 | Keine Altwerte `20:00` / `3-Wellenlängen`; Studio-Fakten aus `studio.ts` | Google sonst mit gemischten Snippets |
+| 11 | Canonical von `/laser-haarentfernung-frankfurt-preise/` zeigt auf `/preise/` | sonst Keyword-Kannibalisierung |
 
 **Exit 1 = mindestens ein Befund.** Gedacht als Schritt *vor* `deploy.sh`.
 
@@ -68,7 +70,7 @@ All text content is included:
 
 ### Homepage
 - Hero section with main value proposition
-- Technology explanation (3-Wellenlängen)
+- Technology explanation (4-Wellenlängen)
 - Benefits/Vorteile section
 - Customer reviews/testimonials
 - Treatment areas overview

@@ -14,6 +14,18 @@ type PageMetadataInput = {
   locale?: string
   /** hreflang-Alternativen, z. B. { de: '/preise', en: '/laser-hair-removal-frankfurt' } */
   languages?: Record<string, string>
+  /**
+   * Abweichende Canonical-URL, z. B. '/preise' wenn diese Seite ein Duplikat ist.
+   * Ohne Angabe bleibt die Canonical die eigene pathname.
+   */
+  canonicalPath?: string
+}
+
+/** trailingSlash: true — Canonicals enden wie Sitemap und Live-URLs auf /. */
+function toCanonicalUrl(path: string) {
+  if (path === '/' || path === '') return `${BASE_URL}/`
+  const ohneSlash = path.replace(/\/+$/, '')
+  return `${BASE_URL}${ohneSlash}/`
 }
 
 export function createPageMetadata({
@@ -25,11 +37,12 @@ export function createPageMetadata({
   robots,
   locale = 'de_DE',
   languages,
+  canonicalPath,
 }: PageMetadataInput): Metadata {
-  const canonical = pathname === '/' ? BASE_URL : `${BASE_URL}${pathname}`
+  const canonical = toCanonicalUrl(canonicalPath ?? pathname)
   const languageAlternates = languages
     ? Object.fromEntries(
-        Object.entries(languages).map(([lang, path]) => [lang, path === '/' ? BASE_URL : `${BASE_URL}${path}`])
+        Object.entries(languages).map(([lang, path]) => [lang, toCanonicalUrl(path)])
       )
     : undefined
 

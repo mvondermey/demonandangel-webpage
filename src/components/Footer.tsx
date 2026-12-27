@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ArrowRight, Mail, MapPin, Phone, Facebook, Instagram, Clock, MessageCircle, ShieldCheck, Star } from 'lucide-react'
 import { TEL_HREF } from '@/lib/kontakt'
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '@/lib/reviews'
+import { STUDIO_LASER_NAME, STUDIO_OEFFNUNGSZEITEN } from '@/lib/studio'
 import WhatsAppCta from './WhatsAppCta'
 
 const footerLinks = {
@@ -17,7 +18,7 @@ const footerLinks = {
     { name: 'Für Offenbach', href: '/laser-haarentfernung-offenbach' },
     { name: 'Warum Demon (And) Angel?', href: '/why-demonandangel' },
     { name: 'Preise', href: '/preise' },
-    { name: 'Frankfurt Preise', href: '/laser-haarentfernung-frankfurt-preise' },
+    { name: 'Was kostet das?', href: '/laser-haarentfernung-frankfurt-preise' },
     { name: 'Sitzungen', href: '/wie-viele-sitzungen-laser-haarentfernung' },
     { name: 'Gebräunte Haut', href: '/laser-haarentfernung-bei-gebraeunter-haut' },
     { name: 'Verbrennungsrisiko?', href: '/kann-laser-haarentfernung-verbrennen' },
@@ -86,7 +87,7 @@ export default function Footer() {
               <span className="text-2xl font-bold gradient-text">Demon (And) Angel</span>
             </Link>
             <p className="text-white/60 mb-6 max-w-sm">
-              Professionelle dauerhafte Laser Haarentfernung mit modernster 4-Wellenlängen-Diodenlaser Technologie in Frankfurt am Main.
+              Professionelle dauerhafte Laser Haarentfernung mit modernster {STUDIO_LASER_NAME} Technologie in Frankfurt am Main.
             </p>
             <div className="mb-6 grid gap-3 sm:grid-cols-2">
               <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
@@ -177,7 +178,7 @@ export default function Footer() {
             </span>
             <span className="flex items-center gap-2">
               <Clock className="h-4 w-4" />
-              Täglich 09:00 – 22:00
+              Täglich {STUDIO_OEFFNUNGSZEITEN}
             </span>
           </div>
         </div>

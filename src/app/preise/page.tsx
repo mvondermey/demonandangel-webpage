@@ -24,7 +24,7 @@ export const metadata: Metadata = createPageMetadata({
   pathname: '/preise',
   title: `Laser Haarentfernung Frankfurt Preise ab ${MIN_PREIS}€ | Ganzkörper ${PREIS.ganzkoerper}€`,
   description: `Laser Haarentfernung Preise Frankfurt ⭐ Oberlippe ${PREIS.oberlippe}€ ⭐ Achseln ${PREIS.achseln}€ ⭐ Bikini ${PREIS.bikini}€ ⭐ Ganzkörper nur ${PREIS.ganzkoerper}€ (statt ${PREIS.ganzkoerperAlt}€). Faire Preise, keine versteckten Kosten!`,
-  keywords: ['laser haarentfernung preise', 'haarentfernung kosten', 'dauerhafte haarentfernung preise frankfurt', 'diodenlaser kosten', 'intimbereich lasern preis'],
+  keywords: ['laser haarentfernung frankfurt preise', 'laser haarentfernung preise', 'haarentfernung kosten', 'dauerhafte haarentfernung preise frankfurt', 'diodenlaser kosten', 'intimbereich lasern preis'],
   openGraph: {
     title: 'Preise für Laser Haarentfernung | Demon (And) Angel Frankfurt',
     description: 'Transparente Preise für professionelle dauerhafte Haarentfernung. Alle Körperzonen, faire Konditionen.',

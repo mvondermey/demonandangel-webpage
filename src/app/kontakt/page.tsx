@@ -3,6 +3,7 @@ import { Mail, Phone, MapPin, Clock, MessageCircle } from 'lucide-react'
 import MarketingHero from '@/components/MarketingHero'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
+import { STUDIO_OEFFNUNGSZEITEN } from '@/lib/studio'
 
 const WA_TEXT = WA_TEXTE['/kontakt']
 
@@ -132,15 +133,15 @@ export default function KontaktPage() {
                 <div className="space-y-2 text-white/70">
                   <div className="flex justify-between">
                     <span>Montag - Freitag</span>
-                    <span>09:00 - 22:00 Uhr</span>
+                    <span>{STUDIO_OEFFNUNGSZEITEN} Uhr</span>
                   </div>
                   <div className="flex justify-between">
                     <span>Samstag</span>
-                    <span>09:00 - 22:00 Uhr</span>
+                    <span>{STUDIO_OEFFNUNGSZEITEN} Uhr</span>
                   </div>
                   <div className="flex justify-between">
                     <span>Sonntag</span>
-                    <span>09:00 - 22:00 Uhr</span>
+                    <span>{STUDIO_OEFFNUNGSZEITEN} Uhr</span>
                   </div>
                 </div>
                 <p className="text-white/60 text-sm mt-4">

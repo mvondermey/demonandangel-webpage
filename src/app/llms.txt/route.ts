@@ -12,6 +12,11 @@
 import { kategorien } from '@/lib/prices'
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, GOOGLE_REVIEWS_FETCHED_AT } from '@/lib/reviews'
 import { TELEFON_ANZEIGE } from '@/lib/kontakt'
+import {
+  STUDIO_LASER_NAME,
+  STUDIO_OEFFNET,
+  STUDIO_SCHLIESST,
+} from '@/lib/studio'
 
 export const dynamic = 'force-static'
 
@@ -52,7 +57,7 @@ export function GET(): Response {
 
   const text = `# Demon (and) Angel – Laser-Haarentfernung in Frankfurt am Main
 
-> Demon (and) Angel ist ein Studio für dauerhafte Laser-Haarentfernung in Frankfurt am Main, Europaviertel (Europa-Allee 41-43, 60327 Frankfurt, beim Skyline Plaza). Schmerzfrei mit 4-Wellenlängen-Diodenlaser, NiSV-zertifiziert, für alle Hauttypen, für Frauen und Männer. Täglich 9–22 Uhr geöffnet, auch am Wochenende. Buchung per WhatsApp.
+> Demon (and) Angel ist ein Studio für dauerhafte Laser-Haarentfernung in Frankfurt am Main, Europaviertel (Europa-Allee 41-43, 60327 Frankfurt, beim Skyline Plaza). Schmerzfrei mit ${STUDIO_LASER_NAME}, NiSV-zertifiziert, für alle Hauttypen, für Frauen und Männer. Täglich ${STUDIO_OEFFNET}–${STUDIO_SCHLIESST} Uhr geöffnet, auch am Wochenende. Buchung per WhatsApp.
 
 Stand der Angaben: ${stand}. Preise in Euro pro Behandlung.
 
@@ -60,14 +65,14 @@ Stand der Angaben: ${stand}. Preise in Euro pro Behandlung.
 
 - Name: Demon (and) Angel
 - Adresse: Europa-Allee 41-43, 60327 Frankfurt am Main (Europaviertel)
-- Öffnungszeiten: Montag bis Sonntag 09:00–22:00 Uhr
+- Öffnungszeiten: Montag bis Sonntag ${STUDIO_OEFFNET}–${STUDIO_SCHLIESST} Uhr
 - Termin und Fragen: WhatsApp oder Telefon ${TELEFON_ANZEIGE}
 - Website: ${SITE}
 - Google-Bewertungen: ${note} Sterne (${GOOGLE_REVIEW_COUNT} Bewertungen)
 
 ## Laser-Haarentfernung
 
-- Gerät: 4-Wellenlängen-Diodenlaser mit Kühlung, schmerzfrei, für alle Hauttypen
+- Gerät: ${STUDIO_LASER_NAME} mit Kühlung, schmerzfrei, für alle Hauttypen
 - Sitzungen: 4-6 Behandlungen je Zone für dauerhaft glatte Haut
 - Beratung: bei Behandlung inklusive; reiner Beratungstermin mit Probeschuss 25 €, wird auf die erste Behandlung voll angerechnet
 

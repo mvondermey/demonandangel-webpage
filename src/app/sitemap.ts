@@ -9,7 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/laser-haarentfernung-frankfurt',
     '/laser-haarentfernung-offenbach',
     '/preise',
-    '/laser-haarentfernung-frankfurt-preise',
+    // /laser-haarentfernung-frankfurt-preise bleibt erreichbar, canonicalisiert
+    // aber auf /preise/ — deshalb nicht in der Sitemap (kein Ranking-Split).
     '/kontakt',
     '/faq',
     '/technologie',

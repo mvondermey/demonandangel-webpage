@@ -215,18 +215,19 @@ for (const route of vorhanden) {
 
 // ---------------------------------------------------------------------------
 // 6. Bewertungszahl — zu hoch ist eine irrefuehrende geschaeftliche Handlung
+//     Footer steht auf jeder Seite, deshalb gilt die Pruefung fuer alle Routen.
 // ---------------------------------------------------------------------------
 
-for (const route of ['/', '/bewertungen']) {
-  if (!vorhanden.includes(route)) continue
-  const text = sichtbarerText(fs.readFileSync(htmlPfad(route), 'utf8'))
+for (const route of vorhanden) {
+  const html = fs.readFileSync(htmlPfad(route), 'utf8')
+  const text = sichtbarerText(html)
   // Kein Vorzeichen aus einer Dezimalzahl mitnehmen: "5.0 Google Bewertungen"
   // ist die Sternnote, nicht die Anzahl.
   const zahlen = (text.match(/(?<![\d.,])\d{1,4}\s*(?:Google-?)?\s*(?:Bewertungen|Rezensionen)/gi) || [])
     .map((s) => Number(s.match(/\d+/)[0]))
   geprueft++
-  if (route === '/bewertungen' && zahlen.length === 0) {
-    fehler('/bewertungen: keine Bewertungszahl im Text gefunden.')
+  if ((route === '/bewertungen' || route === '/') && zahlen.length === 0) {
+    fehler(`${route}: keine Bewertungszahl im Text gefunden.`)
   }
   for (const z of zahlen) {
     if (z !== reviews.userRatingCount) {
@@ -236,6 +237,22 @@ for (const route of ['/', '/bewertungen']) {
         `Vor dem Deployment neu bauen.`
       )
     }
+  }
+  geprueft++
+  const schemaCount = html.match(/"reviewCount"\s*:\s*(\d+)/)
+  if (schemaCount && Number(schemaCount[1]) !== reviews.userRatingCount) {
+    fehler(
+      `${route}: Schema reviewCount ${schemaCount[1]}, google-reviews.json sagt ` +
+      `${reviews.userRatingCount}.`
+    )
+  }
+  geprueft++
+  const schemaRating = html.match(/"ratingValue"\s*:\s*([0-9.]+)/)
+  if (schemaRating && Number(schemaRating[1]) !== reviews.rating) {
+    fehler(
+      `${route}: Schema ratingValue ${schemaRating[1]}, google-reviews.json sagt ` +
+      `${reviews.rating}.`
+    )
   }
 }
 
@@ -309,15 +326,23 @@ if (vorhanden.includes('/preise')) {
     }
     // Feste Angaben gegen ihre Quellen: Schema in layout.tsx, Text auf /preise.
     const layoutTs = fs.readFileSync(path.join(SRC, 'app', 'layout.tsx'), 'utf8')
+    const studioTs = fs.readFileSync(path.join(SRC, 'lib', 'studio.ts'), 'utf8')
+    const studioLiteral = (name) => {
+      const m = studioTs.match(new RegExp(`export const ${name}\\s*=\\s*'([^']*)'`))
+      if (!m) throw new Error(`Konstante ${name} nicht gefunden — studio.ts umgebaut?`)
+      return m[1]
+    }
+    const STUDIO_OEFFNET = studioLiteral('STUDIO_OEFFNET')
+    const STUDIO_SCHLIESST = studioLiteral('STUDIO_SCHLIESST')
     const feste = [
       [/streetAddress:\s*'Europa-Allee 41-43'/, 'Europa-Allee 41-43', 'Adresse'],
-      [/opens:\s*'09:00'/, '09:00', 'Oeffnung'],
-      [/closes:\s*'22:00'/, '22:00', 'Schliessung'],
+      [/opens:\s*STUDIO_OEFFNET/, STUDIO_OEFFNET, 'Oeffnung'],
+      [/closes:\s*STUDIO_SCHLIESST/, STUDIO_SCHLIESST, 'Schliessung'],
     ]
     for (const [quelle, imText, name] of feste) {
       geprueft++
       if (!quelle.test(layoutTs) || !llms.includes(imText)) {
-        fehler(`llms.txt: ${name} "${imText}" passt nicht mehr zu layout.tsx - route.ts anpassen.`)
+        fehler(`llms.txt: ${name} "${imText}" passt nicht mehr zu layout.tsx/studio.ts - route.ts anpassen.`)
       }
     }
     geprueft++
@@ -388,10 +413,12 @@ if (!fs.existsSync(sitemapPfad)) {
   fehler('out/sitemap.xml fehlt.')
 } else {
   const sitemap = fs.readFileSync(sitemapPfad, 'utf8')
-  // Bewusst nicht in der Sitemap: /preise-pdf ist die Druckansicht von /preise
-  // (gleicher Inhalt). Steht sie hier, ist das eine Entscheidung, kein Fehler —
-  // offen bleibt allerdings, ob sie ein noindex braucht (Duplikat von /preise).
-  const OHNE_SITEMAP = ['/preise-pdf']
+  // Bewusst nicht in der Sitemap:
+  // - /preise-pdf ist die Druckansicht von /preise (canonical auf /preise).
+  // - /laser-haarentfernung-frankfurt-preise bleibt erreichbar, canonicalisiert
+  //   aber auf /preise/, damit "laser haarentfernung frankfurt preise" nicht
+  //   zwei eigene URLs gegeneinander ranken.
+  const OHNE_SITEMAP = ['/preise-pdf', '/laser-haarentfernung-frankfurt-preise']
   const fehlend = vorhanden.filter((route) => {
     const url = route === '/' ? 'https://demonandangel.eu/' : `https://demonandangel.eu${route}/`
     return !sitemap.includes(`<loc>${url}</loc>`)
@@ -411,6 +438,103 @@ if (!fs.existsSync(sitemapPfad)) {
     const ohneSchema = loc.replace(/^https?:\/\//, '')
     if (!loc.endsWith('/') || ohneSchema.includes('//')) {
       fehler(`sitemap.xml: <loc>${loc}</loc> endet nicht auf genau einem Schraegstrich.`)
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 10. Studio-Fakten: eine Quelle, keine Altwerte im Build
+// ---------------------------------------------------------------------------
+
+{
+  const studioTs = fs.readFileSync(path.join(SRC, 'lib', 'studio.ts'), 'utf8')
+  const oeffnet = (studioTs.match(/export const STUDIO_OEFFNET\s*=\s*'([^']*)'/) || [])[1]
+  const schliesst = (studioTs.match(/export const STUDIO_SCHLIESST\s*=\s*'([^']*)'/) || [])[1]
+  if (!oeffnet || !schliesst) {
+    fehler('studio.ts: STUDIO_OEFFNET/STUDIO_SCHLIESST fehlen.')
+  }
+
+  for (const route of vorhanden) {
+    const html = fs.readFileSync(htmlPfad(route), 'utf8')
+    const text = sichtbarerText(html)
+    geprueft++
+    if (/\b20:00\b/.test(html)) {
+      fehler(`${route}: veraltete Oeffnungszeit 20:00 im Build — aktuell ${schliesst}.`)
+    }
+    geprueft++
+    if (schliesst && !html.includes(schliesst)) {
+      fehler(`${route}: Schliesszeit ${schliesst} fehlt (Header/Footer/Schema).`)
+    }
+    geprueft++
+    if (/3-Wellenlängen/.test(text)) {
+      fehler(`${route}: veraltete Angabe 3-Wellenlängen — aktuell 4-Wellenlängen-Diodenlaser.`)
+    }
+    geprueft++
+    if (/"closes"\s*:\s*"20:00"/.test(html) || /"opens"\s*:\s*"09:00"[^}]*"closes"\s*:\s*"20:00"/.test(html)) {
+      fehler(`${route}: Schema schliesst noch um 20:00.`)
+    }
+  }
+
+  const gebraeunt = '/laser-haarentfernung-bei-gebraeunter-haut'
+  if (vorhanden.includes(gebraeunt)) {
+    const html = fs.readFileSync(htmlPfad(gebraeunt), 'utf8')
+    const text = sichtbarerText(html)
+    geprueft++
+    if (!text.includes('4-Wellenlängen-Diodenlaser')) {
+      fehler(`${gebraeunt}: 4-Wellenlängen-Diodenlaser fehlt im sichtbaren Text.`)
+    }
+    geprueft++
+    if (schliesst && !text.includes(schliesst)) {
+      fehler(`${gebraeunt}: aktuelle Schliesszeit ${schliesst} fehlt im sichtbaren Text.`)
+    }
+    geprueft++
+    if (!text.includes(String(reviews.userRatingCount))) {
+      fehler(`${gebraeunt}: aktuelle Bewertungszahl ${reviews.userRatingCount} fehlt.`)
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 11. Canonicals: /preise ist die Preis-URL, das Kosten-Guide-Duplikat zeigt darauf
+// ---------------------------------------------------------------------------
+
+{
+  const canonicalVon = (route) => {
+    const html = fs.readFileSync(htmlPfad(route), 'utf8')
+    const m = html.match(/<link rel="canonical" href="([^"]+)"/)
+    return m ? m[1] : null
+  }
+  if (vorhanden.includes('/preise')) {
+    geprueft++
+    const c = canonicalVon('/preise')
+    if (c !== 'https://demonandangel.eu/preise/') {
+      fehler(`/preise: Canonical ist ${c || 'nicht gesetzt'}, erwartet https://demonandangel.eu/preise/.`)
+    }
+  }
+  if (vorhanden.includes('/laser-haarentfernung-frankfurt-preise')) {
+    geprueft++
+    const c = canonicalVon('/laser-haarentfernung-frankfurt-preise')
+    if (c !== 'https://demonandangel.eu/preise/') {
+      fehler(
+        `/laser-haarentfernung-frankfurt-preise: Canonical ist ${c || 'nicht gesetzt'}, ` +
+        'erwartet https://demonandangel.eu/preise/.'
+      )
+    }
+    geprueft++
+    const html = fs.readFileSync(htmlPfad('/laser-haarentfernung-frankfurt-preise'), 'utf8')
+    if (!html.includes('href="/preise/"') && !html.includes('href="/preise"')) {
+      fehler('/laser-haarentfernung-frankfurt-preise: interner Link auf /preise fehlt.')
+    }
+  }
+  if (fs.existsSync(sitemapPfad)) {
+    const sitemap = fs.readFileSync(sitemapPfad, 'utf8')
+    geprueft++
+    if (sitemap.includes('<loc>https://demonandangel.eu/laser-haarentfernung-frankfurt-preise/</loc>')) {
+      fehler('sitemap.xml fuehrt die kanonisierte Duplikat-URL /laser-haarentfernung-frankfurt-preise/.')
+    }
+    geprueft++
+    if (!sitemap.includes('<loc>https://demonandangel.eu/preise/</loc>')) {
+      fehler('sitemap.xml fuehrt /preise/ nicht.')
     }
   }
 }
