@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: 'https://demonandangel.eu/preise',
+    canonical: 'https://demonandangel.eu/preise/',
   },
 }
 

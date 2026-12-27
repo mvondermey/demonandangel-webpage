@@ -4,12 +4,18 @@ import MarketingHero from '@/components/MarketingHero'
 import PageCTA from '@/components/PageCTA'
 import { createPageMetadata } from '@/lib/seo'
 import { waHref, TEL_HREF, WA_TEXTE } from '@/lib/kontakt'
+import { GOOGLE_REVIEW_COUNT, googleRatingLabel } from '@/lib/reviews'
+import {
+  STUDIO_LASER_NAME,
+  STUDIO_OEFFNUNGSZEITEN_TAEGLICH,
+  STUDIO_WELLENLAENGEN_LABEL,
+} from '@/lib/studio'
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-bei-gebraeunter-haut',
   title: 'Laser Haarentfernung bei gebräunter Haut',
   openGraph: { title: 'Laser Haarentfernung bei gebräunter Haut | Demon (And) Angel' },
-  description: 'Frische Bräune erhöht das Verbrennungsrisiko: 2 Wochen vor und nach der Behandlung keine Sonne. Für alle Hauttypen. So prüfen Sie Ihre Haut selbst.',
+  description: `Frische Bräune erhöht das Verbrennungsrisiko: 2 Wochen vor und nach der Behandlung keine Sonne. ${STUDIO_LASER_NAME} für alle Hauttypen. ${STUDIO_OEFFNUNGSZEITEN_TAEGLICH}.`,
   keywords: ['laser haarentfernung gebräunte haut', 'haarentfernung nach urlaub', 'laser nach sonnenbad', 'gebräunt lasern'],
 })
 
@@ -103,7 +109,7 @@ export default function GebraeunteHautSeite() {
           <div className="card bg-gradient-to-br from-demon-600/10 to-angel-600/10">
             <div className="space-y-6 text-white/80">
               <p className="text-lg">
-                Unsere moderne <strong className="text-white">4-Wellenlängen-Diodenlaser-Technologie</strong> ist 
+                Unsere moderne <strong className="text-white">{STUDIO_LASER_NAME}-Technologie</strong> ({STUDIO_WELLENLAENGEN_LABEL}) ist 
                 besonders sicher und kann verschiedene Hauttypen behandeln – aber auch wir halten uns 
                 an die Sicherheitsrichtlinien.
               </p>
@@ -378,6 +384,20 @@ export default function GebraeunteHautSeite() {
                 <p className="text-white/70">{faq.a}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Studio-Fakten im Seiteninhalt, damit Google nicht nur Header/Footer crawlt. */}
+      <section className="py-12 bg-white/5">
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="card">
+            <h2 className="text-xl font-bold text-white mb-3">Studio Demon (And) Angel in Frankfurt</h2>
+            <p className="text-white/80 leading-relaxed">
+              Wir behandeln mit einem {STUDIO_LASER_NAME} ({STUDIO_WELLENLAENGEN_LABEL}).
+              {' '}{STUDIO_OEFFNUNGSZEITEN_TAEGLICH} Uhr, Europa-Allee 41-43.
+              {' '}Aktuell {googleRatingLabel} Sterne aus {GOOGLE_REVIEW_COUNT} Google Bewertungen.
+            </p>
           </div>
         </div>
       </section>

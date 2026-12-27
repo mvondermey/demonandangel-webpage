@@ -9,8 +9,9 @@ import { PREIS, MIN_PREIS } from '@/lib/prices'
 import { waHref, WA_TEXTE } from '@/lib/kontakt'
 
 // Diese Seite beantwortet die Kostenfrage ("Was kostet das bei mir?").
-// Die kanonische Preisliste bleibt /preise — hier wird bewusst nicht die
-// vollständige Liste wiederholt, sondern erklärt, wovon der Preis abhängt.
+// Ranking-Autorität für "laser haarentfernung frankfurt preise" liegt auf /preise
+// (kanonische Preisliste + ZoneConfigurator). Diese URL bleibt für bestehende
+// Links erreichbar, canonicalisiert aber auf /preise/ und steht nicht in der Sitemap.
 // CEO-Entscheid 29.08.: KEINE Serien-Gesamtsummen auf der Seite — die Zahl
 // wurde nirgends nachgefragt und macht die Seite auf dem Handy unübersichtlich.
 
@@ -19,13 +20,13 @@ const SITZUNGEN_MAX = 6
 
 export const metadata: Metadata = createPageMetadata({
   pathname: '/laser-haarentfernung-frankfurt-preise',
-  title: `Was kostet Laser Haarentfernung in Frankfurt? Preise ab ${MIN_PREIS} €`,
-  description: `Was kostet Laser Haarentfernung in Frankfurt? Einzelsitzung ab ${MIN_PREIS} €, Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €, Erstberatung inklusive. Alle Preise pro Behandlung, keine versteckten Kosten.`,
+  canonicalPath: '/preise',
+  title: `Was kostet Laser Haarentfernung in Frankfurt? Kosten-Guide ab ${MIN_PREIS} €`,
+  description: `Was kostet Laser Haarentfernung in Frankfurt? Kosten-Guide zu Sitzungen, Zonen und Ablauf. Die verbindliche Preisliste steht auf /preise/: Einzelsitzung ab ${MIN_PREIS} €, Ganzkörper ${PREIS.ganzkoerper} € statt ${PREIS.ganzkoerperAlt} €.`,
   keywords: [
-    'laser haarentfernung frankfurt preise',
+    'was kostet laser haarentfernung frankfurt',
     'laser haarentfernung kosten',
     'haarentfernung kosten frankfurt',
-    'ganzkörper laser haarentfernung kosten',
     'haarentfernung laser kosten pro sitzung',
     'dauerhafte haarentfernung kosten',
   ],
@@ -179,9 +180,9 @@ export default function PreiseSeite() {
           <div className="text-center mb-12">
             <h2 className="section-heading">Die häufigsten Zonen im Überblick</h2>
             <p className="text-white/60 max-w-2xl mx-auto">
-              Ein Auszug. Die vollständige Liste aller Zonen finden Sie auf der{' '}
+              Ein Auszug. Die verbindliche Preisliste mit allen Zonen und dem Sitzungsrechner finden Sie auf{' '}
               <Link href="/preise" className="text-purple-400 underline underline-offset-4">
-                Preisseite
+                Laser Haarentfernung Frankfurt Preise
               </Link>
               .
             </p>
